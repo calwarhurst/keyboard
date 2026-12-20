@@ -29,12 +29,13 @@ def "main flash" [] {
   }
 }
 
-# Draw every layer of the keymap to keymap-drawer/go60.svg
+# Draw every layer of the keymap to keymap-drawer/go60.svg, with the labels in keymap-drawer/config.yaml
 def "main draw" [] {
   let out = ($dir | path join keymap-drawer)
-  mkdir $out
-  ^$keymap parse --zmk-keymap ($dir | path join go60 go60.keymap) | save --force ($out | path join go60.yaml)
-  ^$keymap draw ($out | path join go60.yaml) | save --force ($out | path join go60.svg)
+  let config = ($out | path join config.yaml)
+  ^$keymap --config $config parse --zmk-keymap ($dir | path join go60 go60.keymap) | save --force ($out | path join go60.yaml)
+  # Keys only: combos drawn between keys cover the key labels
+  ^$keymap --config $config draw --keys-only ($out | path join go60.yaml) | save --force ($out | path join go60.svg)
   $out | path join go60.svg
 }
 

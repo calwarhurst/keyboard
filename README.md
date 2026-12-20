@@ -35,6 +35,7 @@ Each push also builds the firmware on GitHub Actions: download `go60.uf2` from t
 
 - `go60/go60.keymap`: layers, behaviours, combos, macros and touchpad settings ([ZMK docs](https://zmk.dev/docs/keymaps))
 - `go60/go60.conf`: firmware settings (Kconfig) for both halves
+- `keymap-drawer/`: `kb draw`'s output (`go60.svg`), and `config.yaml` with the labels it uses for TailorKey's keys, macros and modifiers
 - `go60/info.json`: physical key positions, for tools that draw or edit the layout
 - `layouts/`: the original TailorKey export from MoErgo's layout editor, kept for reference when TailorKey updates. For the training tools, use `kb export` instead: it has your edits
 - `nix/firmware.nix`: the firmware build

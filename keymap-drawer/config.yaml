@@ -1,0 +1,158 @@
+# keymap-drawer settings for `kb draw`: readable labels for TailorKey's keys, macros and modifiers. Docs: https://github.com/caksoylar/keymap-drawer/blob/main/CONFIGURATION.md
+parse_config:
+  # Exact bindings drawn with a custom label
+  raw_binding_map:
+    "&magic LAYER_Magic 0": "Magic"
+    "&td_LAYER_Keypad": {t: "Keypad", h: "layer"}
+    "&sk LG(LA(LC(LSHFT)))": {t: "Hyper", h: "one-shot"}
+    "&sys_reset": "Reset"
+    "&bootloader": "Boot-loader"
+    "&bt_0": "BT 0"
+    "&bt_1": "BT 1"
+    "&bt_2": "BT 2"
+    "&bt_3": "BT 3"
+    "&mod_tab_v2_TKZ LGUI": "Cmd Tab"
+    "&mstr1_v1_TKZ": {t: "Macro", h: "sample"}
+    "&symb_dotdot_v1_TKZ": ".."
+    "&cur_SELECT_NONE_v1_TKZ": "Select none"
+    "&cur_SELECT_WORD_macos_v1_TKZ": "Select word"
+    "&cur_SELECT_LINE_macos_v1_TKZ": "Select line"
+    "&cur_EXTEND_WORD_macos_v1_TKZ": "Extend word"
+    "&cur_EXTEND_LINE_macos_v1_TKZ": "Extend line"
+    "&mkp LCLK": "L click"
+    "&mkp RCLK": "R click"
+    "&mkp MCLK": "M click"
+    "&mkp MB4": "Back"
+    "&mkp MB5": "Fwd"
+    "&mmv MOVE_UP": "Mouse ↑"
+    "&mmv MOVE_DOWN": "Mouse ↓"
+    "&mmv MOVE_LEFT": "Mouse ←"
+    "&mmv MOVE_RIGHT": "Mouse →"
+    "&msc SCRL_UP": "Scroll ↑"
+    "&msc SCRL_DOWN": "Scroll ↓"
+    "&msc SCRL_LEFT": "Scroll ←"
+    "&msc SCRL_RIGHT": "Scroll →"
+    # Autoshift layer: tap types the key, hold types it shifted
+    "&AS_v1_TKZ A": {t: "A", h: "shifted"}
+    "&AS_v1_TKZ B": {t: "B", h: "shifted"}
+    "&AS_v1_TKZ BSLH": {t: "\\", h: "shifted"}
+    "&AS_v1_TKZ C": {t: "C", h: "shifted"}
+    "&AS_v1_TKZ COMMA": {t: ",", h: "shifted"}
+    "&AS_v1_TKZ D": {t: "D", h: "shifted"}
+    "&AS_v1_TKZ DOT": {t: ".", h: "shifted"}
+    "&AS_v1_TKZ E": {t: "E", h: "shifted"}
+    "&AS_v1_TKZ EQUAL": {t: "=", h: "shifted"}
+    "&AS_v1_TKZ F": {t: "F", h: "shifted"}
+    "&AS_v1_TKZ FSLH": {t: "/", h: "shifted"}
+    "&AS_v1_TKZ G": {t: "G", h: "shifted"}
+    "&AS_v1_TKZ H": {t: "H", h: "shifted"}
+    "&AS_v1_TKZ I": {t: "I", h: "shifted"}
+    "&AS_v1_TKZ J": {t: "J", h: "shifted"}
+    "&AS_v1_TKZ K": {t: "K", h: "shifted"}
+    "&AS_v1_TKZ L": {t: "L", h: "shifted"}
+    "&AS_v1_TKZ LBKT": {t: "[", h: "shifted"}
+    "&AS_v1_TKZ M": {t: "M", h: "shifted"}
+    "&AS_v1_TKZ MINUS": {t: "-", h: "shifted"}
+    "&AS_v1_TKZ N": {t: "N", h: "shifted"}
+    "&AS_v1_TKZ N0": {t: "0", h: "shifted"}
+    "&AS_v1_TKZ N1": {t: "1", h: "shifted"}
+    "&AS_v1_TKZ N2": {t: "2", h: "shifted"}
+    "&AS_v1_TKZ N3": {t: "3", h: "shifted"}
+    "&AS_v1_TKZ N4": {t: "4", h: "shifted"}
+    "&AS_v1_TKZ N5": {t: "5", h: "shifted"}
+    "&AS_v1_TKZ N6": {t: "6", h: "shifted"}
+    "&AS_v1_TKZ N7": {t: "7", h: "shifted"}
+    "&AS_v1_TKZ N8": {t: "8", h: "shifted"}
+    "&AS_v1_TKZ N9": {t: "9", h: "shifted"}
+    "&AS_v1_TKZ O": {t: "O", h: "shifted"}
+    "&AS_v1_TKZ P": {t: "P", h: "shifted"}
+    "&AS_v1_TKZ Q": {t: "Q", h: "shifted"}
+    "&AS_v1_TKZ R": {t: "R", h: "shifted"}
+    "&AS_v1_TKZ S": {t: "S", h: "shifted"}
+    "&AS_v1_TKZ SEMI": {t: ";", h: "shifted"}
+    "&AS_v1_TKZ SQT": {t: "'", h: "shifted"}
+    "&AS_v1_TKZ T": {t: "T", h: "shifted"}
+    "&AS_v1_TKZ U": {t: "U", h: "shifted"}
+    "&AS_v1_TKZ V": {t: "V", h: "shifted"}
+    "&AS_v1_TKZ W": {t: "W", h: "shifted"}
+    "&AS_v1_TKZ X": {t: "X", h: "shifted"}
+    "&AS_v1_TKZ Y": {t: "Y", h: "shifted"}
+    "&AS_v1_TKZ Z": {t: "Z", h: "shifted"}
+  # Layer names as shown on layer keys
+  layer_legend_map:
+    HRM_macOS: "Base"
+  # Key names drawn as these labels
+  zmk_keycode_map:
+    EQUAL: "="
+    MINUS: "-"
+    BSLH: "\\"
+    SEMI: ";"
+    SQT: "'"
+    COMMA: ","
+    DOT: "."
+    FSLH: "/"
+    BSPC: "Bksp"
+    DEL: "Del"
+    RET: "Enter"
+    SPACE: "Space"
+    TAB: "Tab"
+    ESC: "Esc"
+    LEFT: "←"
+    RIGHT: "→"
+    UP: "↑"
+    DOWN: "↓"
+    HOME: "Home"
+    END: "End"
+    GRAVE: "`"
+    LBKT: "["
+    RBKT: "]"
+    "LS(GRAVE)": "~"
+    "LS(N1)": "!"
+    "LS(N2)": "@"
+    "LS(N3)": "#"
+    "LS(N4)": "$"
+    "LS(N5)": "%"
+    "LS(N6)": "^"
+    "LS(N7)": "&"
+    "LS(N8)": "*"
+    "LS(N9)": "("
+    "LS(N0)": ")"
+    "LS(MINUS)": "_"
+    "LS(EQUAL)": "+"
+    "LS(LBKT)": "{"
+    "LS(RBKT)": "}"
+    "LS(BSLH)": "|"
+    "LS(SEMI)": ":"
+    "LS(SQT)": "\""
+    SINGLE_QUOTE: "'"
+    "LS(SINGLE_QUOTE)": "\""
+    "LS(COMMA)": "<"
+    "LS(DOT)": ">"
+    "LS(FSLH)": "?"
+    LSHFT: "Shift"
+    RSHFT: "Shift"
+    LCTRL: "Ctrl"
+    RCTRL: "Ctrl"
+    LALT: "Opt"
+    RALT: "Opt"
+    LGUI: "Cmd"
+    RGUI: "Cmd"
+  # Shortcuts like LS(LG(Z)) drawn as "Shift+Cmd+Z"
+  modifier_fn_map:
+    left_ctrl: "Ctrl"
+    right_ctrl: "Ctrl"
+    left_shift: "Shift"
+    right_shift: "Shift"
+    left_alt: "Opt"
+    right_alt: "Opt"
+    left_gui: "Cmd"
+    right_gui: "Cmd"
+    keycode_combiner: "{mods}+{key}"
+    mod_combiner: "{mod_1}+{mod_2}"
+    special_combinations:
+      left_ctrl+left_alt+left_gui+left_shift: "Hyper"
+      left_ctrl+left_alt+left_shift: "Meh"
+draw_config:
+  key_w: 64
+  key_h: 60
+  dark_mode: false
