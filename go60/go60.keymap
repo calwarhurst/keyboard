@@ -233,19 +233,20 @@
     };
 };
 
+// Right touchpad pointer speed: TailorKey's MouseFast speed (4x) is the normal speed here. MouseSlow is TailorKey's old normal speed (1x), MouseFast is its old MouseWarp (6x) and MouseWarp is 12x.
 &cirque_rh_listener {
-    input-processors = <&zip_temp_layer LAYER_Mouse 250>;
+    input-processors = <&zip_xy_scaler 4 1>, <&zip_temp_layer LAYER_Mouse 250>;
     layer_MouseSlow {
         layers = <LAYER_MouseSlow>;
         input-processors = <&zip_xy_scaler 1 1>;
     };
     layer_MouseFast {
         layers = <LAYER_MouseFast>;
-        input-processors = <&zip_xy_scaler 4 1>;
+        input-processors = <&zip_xy_scaler 6 1>;
     };
     layer_MouseWarp {
         layers = <LAYER_MouseWarp>;
-        input-processors = <&zip_xy_scaler 6 1>;
+        input-processors = <&zip_xy_scaler 12 1>;
     };
 };
 
