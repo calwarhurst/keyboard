@@ -4,7 +4,9 @@ parse_config:
   raw_binding_map:
     "&magic LAYER_Magic 0": "Magic"
     "&td_LAYER_Keypad": {t: "Keypad", h: "layer"}
-    "&sk LG(LA(LC(LSHFT)))": {t: "Hyper", h: "one-shot"}
+    "&hyper_key 0 0": {t: "Hyper", h: "tap or hold"}
+    "&hyper_sticky": {t: "Hyper", h: "one-shot"}
+    "&meh_sticky": {t: "Meh", h: "one-shot"}
     "&sys_reset": "Reset"
     "&bootloader": "Boot-loader"
     "&bt_0": "BT 0"
