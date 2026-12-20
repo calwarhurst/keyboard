@@ -4,6 +4,9 @@
 let
   cfg = config.keyboard;
 
+  keypeek = pkgs.callPackage ./keypeek.nix { };
+  keypeekApp = "${keypeek}/Applications/KeyPeek.app";
+
   # `kb` works on the local checkout, so changes can be built and flashed before they're committed or pushed
   # keymap-drawer is called by store path, not added to PATH with a wrapper, so `kb --help` shows `kb`
   kb = pkgs.writers.writeNuBin "kb" (
@@ -14,15 +17,69 @@ let
   );
 in
 {
-  options.keyboard.configDir = lib.mkOption {
-    type = lib.types.str;
-    default = "${config.home.homeDirectory}/userdata/config/keyboard";
-    description = "Local checkout of the keyboard repo, which `kb` builds from and writes to.";
+  options.keyboard = {
+    configDir = lib.mkOption {
+      type = lib.types.str;
+      default = "${config.home.homeDirectory}/userdata/config/keyboard";
+      description = "Local checkout of the keyboard repo, which `kb` builds from and writes to.";
+    };
+
+    keypeek = {
+      startAtLogin = lib.mkOption {
+        type = lib.types.bool;
+        default = true;
+        description = "Open KeyPeek when you log in.";
+      };
+
+      settings = lib.mkOption {
+        type = with lib.types; attrsOf (oneOf [ str int bool float ]);
+        default = {
+          position = "Bottom Right"; # Center, Top, Bottom, Top Left, Top Right, Bottom Left or Bottom Right
+          margin = 45; # "Distance from screen edge", in pixels
+          size = 50; # "Key unit size", in pixels
+        };
+        description = ''
+          KeyPeek settings, written into the [settings] section of its settings.ini on each switch. Only these keys are set: anything else changed in KeyPeek's Settings window is kept. The names are the keys KeyPeek writes to the file (`cat ~/Library/Application\ Support/dev.srwi.KeyPeek/settings.ini`).
+        '';
+      };
+    };
   };
 
-  config.home.packages = [
-    (pkgs.callPackage ./keypeek.nix { }) # On-screen overlay of the active layers, and a keymap editor that changes the keyboard directly
-    pkgs.keymap-drawer # Draws the keymap's layers as an SVG (`keymap`; `kb draw` runs it)
-    kb # Build, flash and draw this config
-  ];
+  config = {
+    home.packages = [
+      keypeek # On-screen overlay of the active layers, and a keymap editor that changes the keyboard directly
+      pkgs.keymap-drawer # Draws the keymap's layers as an SVG (`keymap`; `kb draw` runs it)
+      kb # Build, flash and draw this config
+    ];
+
+    # `open` starts it as a normal app (it stays running in the menu bar), so launchd only has to run it once at login
+    launchd.agents.keypeek = lib.mkIf cfg.keypeek.startAtLogin {
+      enable = true;
+      config = {
+        ProgramArguments = [ "/usr/bin/open" "-a" keypeekApp ];
+        RunAtLoad = true;
+      };
+    };
+
+    # Not a home.file link: KeyPeek saves the whole file whenever a setting is changed in its window, which a read-only link would make fail
+    home.activation.keypeekSettings = lib.hm.dag.entryAfter [ "writeBoundary" ] (
+      let
+        crudini = lib.getExe pkgs.crudini;
+        set = key: value: ''run ${crudini} --ini-options=nospace --set "$ini" settings ${lib.escapeShellArg key} ${lib.escapeShellArg (toString value)}'';
+      in
+      ''
+        ini="$HOME/Library/Application Support/dev.srwi.KeyPeek/settings.ini"
+        run mkdir -p "$(dirname "$ini")"
+        before="$(cat "$ini" 2>/dev/null || true)"
+        ${lib.concatStringsSep "\n" (lib.mapAttrsToList set cfg.keypeek.settings)}
+
+        # KeyPeek reads the file only at launch, and would save its old settings back over it on the next change, so restart it if it's running and something changed
+        if [ "$before" != "$(cat "$ini")" ] && /usr/bin/pgrep -x keypeek >/dev/null; then
+          run /usr/bin/pkill -x keypeek || true
+          run /bin/sleep 1
+          run /usr/bin/open -a ${keypeekApp}
+        fi
+      ''
+    );
+  };
 }
