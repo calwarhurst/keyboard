@@ -1,3 +1,6 @@
 # `nix build` and `kb build` output
 result
 result-*
+
+# `kb export` output
+export

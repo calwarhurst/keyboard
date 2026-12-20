@@ -13,7 +13,19 @@ The Home Manager module (below) installs these.
 | `kb flash` | Build the firmware from this checkout, then flash both halves: put each half in bootloader mode when asked |
 | `kb build` | Build only. The firmware is `result/go60.uf2` |
 | `kb draw` | Draw every layer to `keymap-drawer/go60.svg` |
+| `kb export` | Write the keymap's layers to `export/go60.json`, in the MoErgo layout editor's JSON format, for the training tools below |
 | KeyPeek (app) | On-screen overlay of the active layers. Its editor changes the keyboard directly, so copy changes you keep into `go60.keymap` |
+
+## Training tools
+
+[moosytype](https://moosylog.github.io/moosytype/?kb=go60), [GridFlux](https://moosylog.github.io/gridflux/?kb=go60), [CORTEX](https://moosylog.github.io/cortex/?kb=go60) and [Galactic Keystroke](https://moosylog.github.io/galactic/?kb=go60) (from the [TailorKey site](https://sites.google.com/view/keyboards/learn)) train you on your own layout if you upload it as MoErgo JSON. Run `kb export` and upload `export/go60.json`:
+
+- moosytype: settings, the target layout's JSON upload
+- GridFlux: "MoErgo layout JSON"
+- CORTEX: the Keyboard tab's import (it reads the letters of the first layer)
+- Galactic Keystroke: "Upload MoErgo json", then pick the layer to train
+
+The export reads the keymap directly, so it includes your edits. For TailorKey's unedited layout it matches MoErgo's own JSON key for key. It keeps only the keys, not MoErgo's colours or the macros' definitions, which the tools don't use.
 
 `kb build` and `kb flash` include uncommitted changes to tracked files, so you can try a change before committing it. A new file must be `git add`ed first, or Nix won't see it.
 
@@ -24,7 +36,7 @@ Each push also builds the firmware on GitHub Actions: download `go60.uf2` from t
 - `go60/go60.keymap`: layers, behaviours, combos, macros and touchpad settings ([ZMK docs](https://zmk.dev/docs/keymaps))
 - `go60/go60.conf`: firmware settings (Kconfig) for both halves
 - `go60/info.json`: physical key positions, for tools that draw or edit the layout
-- `layouts/`: the original TailorKey export from MoErgo's layout editor, kept for reference when TailorKey updates
+- `layouts/`: the original TailorKey export from MoErgo's layout editor, kept for reference when TailorKey updates. For the training tools, use `kb export` instead: it has your edits
 - `nix/firmware.nix`: the firmware build
 - `nix/home-module.nix`: the Home Manager module; `nix/kb.nu` is the `kb` command and `nix/keypeek.nix` packages KeyPeek
 
