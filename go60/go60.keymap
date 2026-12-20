@@ -216,20 +216,20 @@
     };
 };
 
-// Left touchpad scroll speed: TailorKey sent its movement to scroll unscaled, which scrolls far too fast on macOS. Everything below is divided by about 6 (base 1/6, MouseSlow 1/16, MouseFast 1/4, MouseWarp 3/4, keeping TailorKey's order slow < base < fast < warp). Raise or lower the base 1 6 to tune it.
+// Left touchpad scroll speed: TailorKey sent its movement to scroll unscaled, which scrolls far too fast on macOS. Everything below is divided by about 8, MoErgo's own default for the Go60 (base 1/8, MouseSlow 1/20, MouseFast 3/16, MouseWarp 9/16, keeping TailorKey's order slow < base < fast < warp). Change the base 1 8 to tune it: a bigger second number scrolls slower.
 &cirque_lh_listener {
-    input-processors = <&zip_xy_scaler 1 6>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_Mouse 250>;
+    input-processors = <&zip_xy_scaler 1 8>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_Mouse 250>;
     layer_MouseSlow {
         layers = <LAYER_MouseSlow>;
-        input-processors = <&zip_xy_scaler 1 16>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_xy_scaler 1 20>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
     };
     layer_MouseFast {
         layers = <LAYER_MouseFast>;
-        input-processors = <&zip_xy_scaler 1 4>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_xy_scaler 3 16>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
     };
     layer_MouseWarp {
         layers = <LAYER_MouseWarp>;
-        input-processors = <&zip_xy_scaler 3 4>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_xy_scaler 9 16>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
     };
 };
 
