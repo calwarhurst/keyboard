@@ -13,7 +13,7 @@ layers:
   - '9'
   - '0'
   - '-'
-  - TAB
+  - Tab
   - Q
   - W
   - E
@@ -25,19 +25,19 @@ layers:
   - O
   - P
   - \
-  - ESC
-  - {t: A, h: LCTRL}
-  - {t: S, h: LALT}
-  - {t: D, h: LGUI}
-  - {t: F, h: LSHFT}
+  - Esc
+  - {t: A, h: Ctrl}
+  - {t: S, h: Opt}
+  - {t: D, h: Cmd}
+  - {t: F, h: Shift}
   - G
   - H
-  - {t: J, h: RSHFT}
-  - {t: K, h: RGUI}
-  - {t: L, h: RALT}
-  - {t: ;, h: RCTRL}
+  - {t: J, h: Shift}
+  - {t: K, h: Cmd}
+  - {t: L, h: Opt}
+  - {t: ;, h: Ctrl}
   - ''''
-  - {t: '&rgb_ug_status_macro', h: Magic}
+  - Magic
   - Z
   - X
   - C
@@ -48,19 +48,19 @@ layers:
   - ','
   - .
   - /
-  - '&td_LAYER_Keypad'
-  - HOME
-  - LEFT
-  - RIGHT
-  - UP
-  - DOWN
-  - END
-  - {t: BSPC, h: Cursor}
-  - {t: DEL, h: Keypad}
-  - LSHFT
-  - RALT
-  - {t: RET, h: Mouse}
-  - {t: SPACE, h: Symbol}
+  - {t: Keypad, h: layer}
+  - Home
+  - ←
+  - →
+  - ↑
+  - ↓
+  - End
+  - {t: Bksp, h: Cursor}
+  - {t: Del, h: Keypad}
+  - Shift
+  - Opt
+  - {t: Enter, h: Mouse}
+  - {t: Space, h: Symbol}
   Typing:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -98,7 +98,7 @@ layers:
   - L
   - ;
   - {t: ▽, type: trans}
-  - {t: '&rgb_ug_status_macro', h: Magic}
+  - Magic
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -123,60 +123,60 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Autoshift:
-  - '&AS_v1_TKZ EQUAL'
-  - '&AS_v1_TKZ N1'
-  - '&AS_v1_TKZ N2'
-  - '&AS_v1_TKZ N3'
-  - '&AS_v1_TKZ N4'
-  - '&AS_v1_TKZ N5'
-  - '&AS_v1_TKZ N6'
-  - '&AS_v1_TKZ N7'
-  - '&AS_v1_TKZ N8'
-  - '&AS_v1_TKZ N9'
-  - '&AS_v1_TKZ N0'
-  - '&AS_v1_TKZ MINUS'
+  - {t: '=', h: shifted}
+  - {t: '1', h: shifted}
+  - {t: '2', h: shifted}
+  - {t: '3', h: shifted}
+  - {t: '4', h: shifted}
+  - {t: '5', h: shifted}
+  - {t: '6', h: shifted}
+  - {t: '7', h: shifted}
+  - {t: '8', h: shifted}
+  - {t: '9', h: shifted}
+  - {t: '0', h: shifted}
+  - {t: '-', h: shifted}
   - {t: ▽, type: trans}
-  - '&AS_v1_TKZ Q'
-  - '&AS_v1_TKZ W'
-  - '&AS_v1_TKZ E'
-  - '&AS_v1_TKZ R'
-  - '&AS_v1_TKZ T'
-  - '&AS_v1_TKZ Y'
-  - '&AS_v1_TKZ U'
-  - '&AS_v1_TKZ I'
-  - '&AS_v1_TKZ O'
-  - '&AS_v1_TKZ P'
-  - '&AS_v1_TKZ BSLH'
+  - {t: Q, h: shifted}
+  - {t: W, h: shifted}
+  - {t: E, h: shifted}
+  - {t: R, h: shifted}
+  - {t: T, h: shifted}
+  - {t: Y, h: shifted}
+  - {t: U, h: shifted}
+  - {t: I, h: shifted}
+  - {t: O, h: shifted}
+  - {t: P, h: shifted}
+  - {t: \, h: shifted}
   - {t: ▽, type: trans}
-  - '&AS_v1_TKZ A'
-  - '&AS_v1_TKZ S'
-  - '&AS_v1_TKZ D'
-  - '&AS_v1_TKZ F'
-  - '&AS_v1_TKZ G'
-  - '&AS_v1_TKZ H'
-  - '&AS_v1_TKZ J'
-  - '&AS_v1_TKZ K'
-  - '&AS_v1_TKZ L'
-  - '&AS_v1_TKZ SEMI'
-  - '&AS_v1_TKZ SQT'
-  - {t: '&rgb_ug_status_macro', h: Magic}
-  - '&AS_v1_TKZ Z'
-  - '&AS_v1_TKZ X'
-  - '&AS_v1_TKZ C'
-  - '&AS_v1_TKZ V'
-  - '&AS_v1_TKZ B'
-  - '&AS_v1_TKZ N'
-  - '&AS_v1_TKZ M'
-  - '&AS_v1_TKZ COMMA'
-  - '&AS_v1_TKZ DOT'
-  - '&AS_v1_TKZ FSLH'
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: A, h: shifted}
+  - {t: S, h: shifted}
+  - {t: D, h: shifted}
+  - {t: F, h: shifted}
+  - {t: G, h: shifted}
+  - {t: H, h: shifted}
+  - {t: J, h: shifted}
+  - {t: K, h: shifted}
+  - {t: L, h: shifted}
+  - {t: ;, h: shifted}
+  - {t: '''', h: shifted}
+  - Magic
+  - {t: Z, h: shifted}
+  - {t: X, h: shifted}
+  - {t: C, h: shifted}
+  - {t: V, h: shifted}
+  - {t: B, h: shifted}
+  - {t: N, h: shifted}
+  - {t: M, h: shifted}
+  - {t: ',', h: shifted}
+  - {t: ., h: shifted}
+  - {t: /, h: shifted}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&AS_v1_TKZ LBKT'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '[', h: shifted}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -185,10 +185,10 @@ layers:
   - {t: ▽, type: trans}
   Cursor:
   - ''
-  - ESC
+  - Esc
   - INS
-  - Sft+TAB
-  - DEL
+  - Shift+Tab
+  - Del
   - ''
   - ''
   - ''
@@ -197,58 +197,58 @@ layers:
   - SLCK
   - ''
   - CAPS
-  - RET
-  - Sft+Gui+Z
-  - Gui+Z
-  - BSPC
-  - Gui+X
-  - Gui+X
-  - Sft+TAB
-  - Gui+Z
-  - Sft+Gui+Z
-  - TAB
+  - Enter
+  - Shift+Cmd+Z
+  - Cmd+Z
+  - Bksp
+  - Cmd+X
+  - Cmd+X
+  - Shift+Tab
+  - Cmd+Z
+  - Shift+Cmd+Z
+  - Tab
   - PSCRN
-  - {t: LSHFT, h: sticky}
-  - LCTRL
-  - LALT
-  - LGUI
-  - LSHFT
-  - Gui+C
-  - Gui+C
-  - LEFT
-  - UP
-  - DOWN
-  - RIGHT
-  - {t: RSHFT, h: sticky}
-  - Gui+L
-  - Gui+A
-  - '&cur_SELECT_LINE_macos_v1_TKZ'
-  - '&cur_SELECT_WORD_macos_v1_TKZ'
-  - Gui+F
-  - Gui+V
-  - Gui+V
-  - HOME
+  - {t: Shift, h: sticky}
+  - Ctrl
+  - Opt
+  - Cmd
+  - Shift
+  - Cmd+C
+  - Cmd+C
+  - ←
+  - ↑
+  - ↓
+  - →
+  - {t: Shift, h: sticky}
+  - Cmd+L
+  - Cmd+A
+  - Select line
+  - Select word
+  - Cmd+F
+  - Cmd+V
+  - Cmd+V
+  - Home
   - PG UP
   - PG DN
-  - END
-  - Gui+L
+  - End
+  - Cmd+L
   - ''
-  - Sft+Gui+G
-  - Gui+G
-  - Gui+F
-  - Sft+Gui+G
-  - Gui+G
+  - Shift+Cmd+G
+  - Cmd+G
+  - Cmd+F
+  - Shift+Cmd+G
+  - Cmd+G
   - {type: held}
-  - '&mod_tab_v2_TKZ LGUI'
-  - Gui+F3
-  - '&cur_SELECT_NONE_v1_TKZ'
-  - '&cur_EXTEND_LINE_macos_v1_TKZ'
-  - '&cur_EXTEND_WORD_macos_v1_TKZ'
+  - Cmd Tab
+  - Cmd+F3
+  - Select none
+  - Extend line
+  - Extend word
   Symbol:
   - '`'
   - ','
-  - Sft+9
-  - Sft+0
+  - (
+  - )
   - ;
   - .
   - ''
@@ -257,56 +257,56 @@ layers:
   - ''
   - ''
   - ''
-  - Sft+1
+  - '!'
   - '['
-  - Sft+[
-  - Sft+]
+  - '{'
+  - '}'
   - ']'
-  - Sft+/
+  - '?'
   - '`'
-  - DEL
-  - Sft+TAB
+  - Del
+  - Shift+Tab
   - INS
-  - ESC
+  - Esc
   - ''
-  - Sft+3
-  - Sft+6
+  - '#'
+  - ^
   - '='
-  - Sft+-
-  - Sft+4
-  - Sft+8
-  - Sft+'
-  - BSPC
-  - TAB
-  - SPACE
-  - RET
+  - _
+  - $
+  - '*'
+  - '"'
+  - Bksp
+  - Tab
+  - Space
+  - Enter
   - ''
-  - Sft+`
-  - Sft+,
-  - Sft+\
+  - '~'
+  - <
+  - '|'
   - '-'
-  - Sft+.
+  - '>'
   - /
   - ''''
-  - {t: LSHFT, h: sticky}
-  - {t: LGUI, h: sticky}
-  - {t: LALT, h: sticky}
-  - {t: LCTRL, h: sticky}
+  - {t: Shift, h: sticky}
+  - {t: Cmd, h: sticky}
+  - {t: Opt, h: sticky}
+  - {t: Ctrl, h: sticky}
   - ''
   - ''''
-  - Sft+'
-  - Sft+=
+  - '"'
+  - +
   - \
-  - Sft+7
-  - '&symb_dotdot_v1_TKZ'
-  - Sft+5
-  - Sft+;
-  - Sft+2
+  - '&'
+  - ..
+  - '%'
+  - ':'
+  - '@'
   - ''
   - ''
   - {type: held}
-  Gaming: [ESC, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '-', RET, TAB, Q, W, E, R, Y, U, I, O, P, Sft+=, '`', LSHFT, A, S, D, F, H, J, K, L, ;, Sft+', B,
-    LCTRL, Z, X, C, V, N, M, UP, 'Sft+,', Sft+., LGUI, LALT, T, G, LEFT, DOWN, RIGHT, SPACE, LSHFT, LCTRL, BSPC, LALT, RET]
+  Gaming: [Esc, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '-', Enter, Tab, Q, W, E, R, Y, U, I, O, P, +, '`', Shift, A, S, D, F, H, J, K, L, ;, '"', B, Ctrl,
+    Z, X, C, V, N, M, ↑, <, '>', Cmd, Opt, T, G, ←, ↓, →, Space, Shift, Ctrl, Bksp, Opt, Enter]
   Keypad:
   - ''
   - F1
@@ -320,11 +320,11 @@ layers:
   - F9
   - F10
   - F11
-  - TAB
+  - Tab
   - ''
-  - HOME
-  - UP
-  - END
+  - Home
+  - ↑
+  - End
   - PG UP
   - KP 7
   - KP 8
@@ -332,11 +332,11 @@ layers:
   - KP MINUS
   - KP SLASH
   - F12
-  - ESC
-  - Gui+Sft+Z
-  - LEFT
-  - DOWN
-  - RIGHT
+  - Esc
+  - Cmd+Shift+Z
+  - ←
+  - ↓
+  - →
   - PG DN
   - KP 4
   - KP 5
@@ -344,18 +344,18 @@ layers:
   - KP PLUS
   - KP MULTIPLY
   - KP NUM
-  - {t: '&rgb_ug_status_macro', h: Magic}
-  - Gui+Z
-  - Gui+X
-  - Gui+C
-  - Gui+V
-  - Sft+Gui+V
+  - Magic
+  - Cmd+Z
+  - Cmd+X
+  - Cmd+C
+  - Cmd+V
+  - Shift+Cmd+V
   - KP 1
   - KP 2
   - KP 3
   - KP ENTER
   - '='
-  - {t: HRM_macOS, h: toggle}
+  - {t: Base, h: toggle}
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -383,52 +383,52 @@ layers:
   - ''
   - ''
   - ''
-  - '&msc SCRL_LEFT'
-  - '&mmv MOVE_UP'
-  - '&msc SCRL_RIGHT'
+  - Scroll ←
+  - Mouse ↑
+  - Scroll →
   - ''
   - ''
-  - {t: RSHFT, h: sticky}
-  - {t: RCTRL, h: sticky}
-  - {t: RALT, h: sticky}
-  - {t: RGUI, h: sticky}
+  - {t: Shift, h: sticky}
+  - {t: Ctrl, h: sticky}
+  - {t: Opt, h: sticky}
+  - {t: Cmd, h: sticky}
   - ''
   - ''
-  - '&msc SCRL_UP'
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_RIGHT'
-  - '&msc SCRL_UP'
-  - '&msc SCRL_UP'
+  - Scroll ↑
+  - Mouse ←
+  - Mouse ↓
+  - Mouse →
+  - Scroll ↑
+  - Scroll ↑
   - MouseFast
   - MouseWarp
   - MouseSlow
-  - '&mkp LCLK'
-  - '&mkp MB4'
+  - L click
+  - Back
   - ''
-  - '&msc SCRL_DOWN'
+  - Scroll ↓
   - MouseSlow
   - MouseWarp
   - MouseFast
-  - '&msc SCRL_DOWN'
-  - '&msc SCRL_DOWN'
-  - '&msc SCRL_LEFT'
-  - '&mmv MOVE_UP'
-  - '&msc SCRL_RIGHT'
-  - '&mkp RCLK'
-  - '&mkp MB5'
-  - Gui+X
-  - Gui+C
-  - Gui+V
-  - '&mmv MOVE_LEFT'
-  - '&mmv MOVE_DOWN'
-  - '&mmv MOVE_RIGHT'
-  - '&mkp LCLK'
-  - '&mkp RCLK'
-  - '&mkp MB4'
-  - '&mkp LCLK'
+  - Scroll ↓
+  - Scroll ↓
+  - Scroll ←
+  - Mouse ↑
+  - Scroll →
+  - R click
+  - Fwd
+  - Cmd+X
+  - Cmd+C
+  - Cmd+V
+  - Mouse ←
+  - Mouse ↓
+  - Mouse →
+  - L click
+  - R click
+  - Back
+  - L click
   - {t: Mouse, h: toggle, type: held}
-  - '&mkp RCLK'
+  - R click
   MouseSlow:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -613,7 +613,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   Magic:
-  - '&mstr1_v1_TKZ'
+  - {t: Macro, h: sample}
   - BRI DN
   - BRI UP
   - PREV
@@ -625,7 +625,7 @@ layers:
   - ''
   - BT CLR
   - BT CLR ALL
-  - '&bootloader'
+  - Boot-loader
   - RGB SPI
   - RGB SAI
   - RGB HUI
@@ -636,8 +636,8 @@ layers:
   - ''
   - ''
   - ''
-  - '&bootloader'
-  - '&sys_reset'
+  - Boot-loader
+  - Reset
   - RGB SPD
   - RGB SAD
   - RGB HUD
@@ -648,13 +648,13 @@ layers:
   - ''
   - ''
   - ''
-  - '&sys_reset'
-  - {type: held}
+  - Reset
   - ''
-  - '&bt_0'
-  - '&bt_1'
-  - '&bt_2'
-  - '&bt_3'
+  - ''
+  - BT 0
+  - BT 1
+  - BT 2
+  - BT 3
   - ''
   - ''
   - ''
@@ -667,7 +667,7 @@ layers:
   - ''
   - ''
   - ''
-  - {t: HRM_macOS, h: toggle}
+  - {t: Base, h: toggle}
   - ''
   - {t: Autoshift, h: toggle}
   - ''
@@ -713,10 +713,10 @@ combos:
   k: F9
   l: [HRM_macOS, Typing, Autoshift]
 - p: [51, 43]
-  k: {t: Gui+Alt+Ctl+LSHFT, h: sticky}
+  k: {t: Hyper, h: one-shot}
   l: [HRM_macOS, Autoshift, Typing]
 - p: [52, 44]
-  k: {t: Alt+Ctl+LSHFT, h: sticky}
+  k: {t: Opt+Ctrl+Shift, h: sticky}
   l: [HRM_macOS, Autoshift, Typing]
 - p: [54, 59]
   k: CAPS
