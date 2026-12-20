@@ -1,0 +1,29 @@
+# Agent instructions
+
+## Git workflow
+
+- Never push to `main`, and never commit directly on it.
+- Before making changes, check out a new branch from the latest `main`.
+- Push that branch and open a pull request into `main`. A human reviews and merges it.
+- Never force-push to `main` or rewrite its history.
+
+## Code style
+
+- Never hard-wrap comments. Write each comment on one line, however long, and let the editor soft-wrap it.
+
+## Keymap
+
+- Check ZMK syntax and options against the pinned MoErgo ZMK release (`moergo-zmk` in `flake.lock`), not memory: ZMK changes often.
+- After changing `go60/go60.keymap` or `go60/go60.conf`, build the firmware (`nix build .#firmware`; on Linux add `--option sandbox false`, see the README) and run `kb draw` or `keymap parse`/`keymap draw`, so a wrong key position shows up in the drawing.
+
+## Nix
+
+- Don't patch or override a package (`overrideAttrs`, overlays, source patches) without approval. Present it as an option first, with its cost.
+
+## Nushell
+
+Older Nushell syntax is common in training data, so double-check anything you write in Nushell (`nix/kb.nu`).
+
+- Use `str lowercase`, never `str downcase`.
+- Use `$nu.home-dir`, never `$nu.home-path`.
+- Confirm every command, flag and `$nu` field you use exists in the latest Nushell release (`help <command>` with the installed `nu`, or https://www.nushell.sh/commands/). If you can't confirm something, say so instead of guessing.

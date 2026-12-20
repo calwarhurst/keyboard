@@ -1,0 +1,52 @@
+# keyboard
+
+Declarative config for my MoErgo Go60, and the tools to manage it. Cloned to `~/userdata/config/keyboard`, next to the Home Manager config.
+
+The keymap starts from [TailorKey](https://sites.google.com/view/tailorkey) 4.2m macOS (Standard home-row mods) by @moosy, exported from [MoErgo's layout editor](https://my.moergo.com/go60/#/layout/user/65d83019-c714-4b3b-9172-23fad8be19f6). From here on, `go60/go60.keymap` is the source of truth, not the layout editor.
+
+## Commands
+
+The Home Manager module (below) installs these.
+
+| Command | Effect |
+|---|---|
+| `kb flash` | Build the firmware from this checkout, then flash both halves: put each half in bootloader mode when asked |
+| `kb build` | Build only. The firmware is `result/go60.uf2` |
+| `kb draw` | Draw every layer to `keymap-drawer/go60.svg` |
+| KeyPeek (app) | On-screen overlay of the active layers. Its editor changes the keyboard directly, so copy changes you keep into `go60.keymap` |
+
+`kb build` and `kb flash` include uncommitted changes to tracked files, so you can try a change before committing it. A new file must be `git add`ed first, or Nix won't see it.
+
+Each push also builds the firmware on GitHub Actions: download `go60.uf2` from the run's artifacts.
+
+## Layout
+
+- `go60/go60.keymap`: layers, behaviours, combos, macros and touchpad settings ([ZMK docs](https://zmk.dev/docs/keymaps))
+- `go60/go60.conf`: firmware settings (Kconfig) for both halves
+- `go60/info.json`: physical key positions, for tools that draw or edit the layout
+- `layouts/`: the original TailorKey export from MoErgo's layout editor, kept for reference when TailorKey updates
+- `nix/firmware.nix`: the firmware build
+- `nix/home-module.nix`: the Home Manager module; `nix/kb.nu` is the `kb` command and `nix/keypeek.nix` packages KeyPeek
+
+## Firmware
+
+The firmware is built with [MoErgo's ZMK fork](https://github.com/moergo-sc/zmk), which has the Go60 board, using MoErgo's own Nix build. The release is pinned in `flake.nix` (`moergo-zmk`); to update, change its tag and run `nix flake update moergo-zmk`.
+
+The left half also gets two modules for [KeyPeek](https://github.com/srwi/keypeek)'s live overlay ([zmk-raw-hid](https://github.com/zzeneg/zmk-raw-hid) and [zmk-keypeek-layer-notifier](https://github.com/srwi/zmk-keypeek-layer-notifier)), plus ZMK Studio. If the Go60 was paired over Bluetooth before KeyPeek support was flashed, re-pair it so KeyPeek can connect over Bluetooth.
+
+On Linux, building with ZMK Studio needs Nix's sandbox off (`--option sandbox false`): its code generator starts with `#!/usr/bin/env python3`, which the Linux sandbox doesn't have. CI does this. macOS's Nix doesn't sandbox builds by default.
+
+## Home Manager
+
+Import the module in the Home Manager flake:
+
+```nix
+inputs.keyboard = {
+  url = "git+https://github.com/calwarhurst/keyboard";
+};
+
+# in the modules list
+keyboard.homeManagerModules.default
+```
+
+`keyboard.configDir` sets where the checkout is (default `~/userdata/config/keyboard`). `kb` builds from that checkout, so keymap changes don't need a Home Manager switch. Changes to the module itself (`nix/`) reach Home Manager once pushed and `nix flake update keyboard` is run in the Home Manager config.

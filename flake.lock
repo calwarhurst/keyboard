@@ -1,0 +1,65 @@
+{
+  "nodes": {
+    "moergo-zmk": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1790846940,
+        "narHash": "sha256-dm/wCNTJblGUdgvFsh5NEQv5xP+a+P/idBNw2un3Enk=",
+        "ref": "refs/tags/v26.09",
+        "rev": "ce69e85f585c724142aae37ddf8a7e019ff19e93",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/moergo-sc/zmk"
+      },
+      "original": {
+        "ref": "refs/tags/v26.09",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/moergo-sc/zmk"
+      }
+    },
+    "root": {
+      "inputs": {
+        "moergo-zmk": "moergo-zmk",
+        "zmk-keypeek-layer-notifier": "zmk-keypeek-layer-notifier",
+        "zmk-raw-hid": "zmk-raw-hid"
+      }
+    },
+    "zmk-keypeek-layer-notifier": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792602320,
+        "narHash": "sha256-ZBAfd+UFXh1+A/9NcGUeTbcegSwK0ze3nNmHJcpv35I=",
+        "ref": "refs/heads/master",
+        "rev": "23a9e46287e083a66d1d6f1939f68efb1f0f5295",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/srwi/zmk-keypeek-layer-notifier"
+      },
+      "original": {
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/srwi/zmk-keypeek-layer-notifier"
+      }
+    },
+    "zmk-raw-hid": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1787601905,
+        "narHash": "sha256-r4EpCQqbxLMRbPieopBImNWtYBXfV91P9yDsHsqnVLI=",
+        "ref": "refs/heads/main",
+        "rev": "6a37765dfab6197292e7a9f47305dcf87386d56a",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/zzeneg/zmk-raw-hid"
+      },
+      "original": {
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/zzeneg/zmk-raw-hid"
+      }
+    }
+  },
+  "root": "root",
+  "version": 7
+}

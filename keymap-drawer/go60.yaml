@@ -1,0 +1,729 @@
+layout: {zmk_keyboard: go60}
+layers:
+  HRM_macOS:
+  - '='
+  - '1'
+  - '2'
+  - '3'
+  - '4'
+  - '5'
+  - '6'
+  - '7'
+  - '8'
+  - '9'
+  - '0'
+  - '-'
+  - TAB
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - \
+  - ESC
+  - {t: A, h: LCTRL}
+  - {t: S, h: LALT}
+  - {t: D, h: LGUI}
+  - {t: F, h: LSHFT}
+  - G
+  - H
+  - {t: J, h: RSHFT}
+  - {t: K, h: RGUI}
+  - {t: L, h: RALT}
+  - {t: ;, h: RCTRL}
+  - ''''
+  - {t: '&rgb_ug_status_macro', h: Magic}
+  - Z
+  - X
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - .
+  - /
+  - '&td_LAYER_Keypad'
+  - HOME
+  - LEFT
+  - RIGHT
+  - UP
+  - DOWN
+  - END
+  - {t: BSPC, h: Cursor}
+  - {t: DEL, h: Keypad}
+  - LSHFT
+  - RALT
+  - {t: RET, h: Mouse}
+  - {t: SPACE, h: Symbol}
+  Typing:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - A
+  - S
+  - D
+  - F
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - J
+  - K
+  - L
+  - ;
+  - {t: ▽, type: trans}
+  - {t: '&rgb_ug_status_macro', h: Magic}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Autoshift:
+  - '&AS_v1_TKZ EQUAL'
+  - '&AS_v1_TKZ N1'
+  - '&AS_v1_TKZ N2'
+  - '&AS_v1_TKZ N3'
+  - '&AS_v1_TKZ N4'
+  - '&AS_v1_TKZ N5'
+  - '&AS_v1_TKZ N6'
+  - '&AS_v1_TKZ N7'
+  - '&AS_v1_TKZ N8'
+  - '&AS_v1_TKZ N9'
+  - '&AS_v1_TKZ N0'
+  - '&AS_v1_TKZ MINUS'
+  - {t: ▽, type: trans}
+  - '&AS_v1_TKZ Q'
+  - '&AS_v1_TKZ W'
+  - '&AS_v1_TKZ E'
+  - '&AS_v1_TKZ R'
+  - '&AS_v1_TKZ T'
+  - '&AS_v1_TKZ Y'
+  - '&AS_v1_TKZ U'
+  - '&AS_v1_TKZ I'
+  - '&AS_v1_TKZ O'
+  - '&AS_v1_TKZ P'
+  - '&AS_v1_TKZ BSLH'
+  - {t: ▽, type: trans}
+  - '&AS_v1_TKZ A'
+  - '&AS_v1_TKZ S'
+  - '&AS_v1_TKZ D'
+  - '&AS_v1_TKZ F'
+  - '&AS_v1_TKZ G'
+  - '&AS_v1_TKZ H'
+  - '&AS_v1_TKZ J'
+  - '&AS_v1_TKZ K'
+  - '&AS_v1_TKZ L'
+  - '&AS_v1_TKZ SEMI'
+  - '&AS_v1_TKZ SQT'
+  - {t: '&rgb_ug_status_macro', h: Magic}
+  - '&AS_v1_TKZ Z'
+  - '&AS_v1_TKZ X'
+  - '&AS_v1_TKZ C'
+  - '&AS_v1_TKZ V'
+  - '&AS_v1_TKZ B'
+  - '&AS_v1_TKZ N'
+  - '&AS_v1_TKZ M'
+  - '&AS_v1_TKZ COMMA'
+  - '&AS_v1_TKZ DOT'
+  - '&AS_v1_TKZ FSLH'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - '&AS_v1_TKZ LBKT'
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  Cursor:
+  - ''
+  - ESC
+  - INS
+  - Sft+TAB
+  - DEL
+  - ''
+  - ''
+  - ''
+  - APP
+  - PAUSE BREAK
+  - SLCK
+  - ''
+  - CAPS
+  - RET
+  - Sft+Gui+Z
+  - Gui+Z
+  - BSPC
+  - Gui+X
+  - Gui+X
+  - Sft+TAB
+  - Gui+Z
+  - Sft+Gui+Z
+  - TAB
+  - PSCRN
+  - {t: LSHFT, h: sticky}
+  - LCTRL
+  - LALT
+  - LGUI
+  - LSHFT
+  - Gui+C
+  - Gui+C
+  - LEFT
+  - UP
+  - DOWN
+  - RIGHT
+  - {t: RSHFT, h: sticky}
+  - Gui+L
+  - Gui+A
+  - '&cur_SELECT_LINE_macos_v1_TKZ'
+  - '&cur_SELECT_WORD_macos_v1_TKZ'
+  - Gui+F
+  - Gui+V
+  - Gui+V
+  - HOME
+  - PG UP
+  - PG DN
+  - END
+  - Gui+L
+  - ''
+  - Sft+Gui+G
+  - Gui+G
+  - Gui+F
+  - Sft+Gui+G
+  - Gui+G
+  - {type: held}
+  - '&mod_tab_v2_TKZ LGUI'
+  - Gui+F3
+  - '&cur_SELECT_NONE_v1_TKZ'
+  - '&cur_EXTEND_LINE_macos_v1_TKZ'
+  - '&cur_EXTEND_WORD_macos_v1_TKZ'
+  Symbol:
+  - '`'
+  - ','
+  - Sft+9
+  - Sft+0
+  - ;
+  - .
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - Sft+1
+  - '['
+  - Sft+[
+  - Sft+]
+  - ']'
+  - Sft+/
+  - '`'
+  - DEL
+  - Sft+TAB
+  - INS
+  - ESC
+  - ''
+  - Sft+3
+  - Sft+6
+  - '='
+  - Sft+-
+  - Sft+4
+  - Sft+8
+  - Sft+'
+  - BSPC
+  - TAB
+  - SPACE
+  - RET
+  - ''
+  - Sft+`
+  - Sft+,
+  - Sft+\
+  - '-'
+  - Sft+.
+  - /
+  - ''''
+  - {t: LSHFT, h: sticky}
+  - {t: LGUI, h: sticky}
+  - {t: LALT, h: sticky}
+  - {t: LCTRL, h: sticky}
+  - ''
+  - ''''
+  - Sft+'
+  - Sft+=
+  - \
+  - Sft+7
+  - '&symb_dotdot_v1_TKZ'
+  - Sft+5
+  - Sft+;
+  - Sft+2
+  - ''
+  - ''
+  - {type: held}
+  Gaming: [ESC, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '-', RET, TAB, Q, W, E, R, Y, U, I, O, P, Sft+=, '`', LSHFT, A, S, D, F, H, J, K, L, ;, Sft+', B,
+    LCTRL, Z, X, C, V, N, M, UP, 'Sft+,', Sft+., LGUI, LALT, T, G, LEFT, DOWN, RIGHT, SPACE, LSHFT, LCTRL, BSPC, LALT, RET]
+  Keypad:
+  - ''
+  - F1
+  - F2
+  - F3
+  - F4
+  - F5
+  - F6
+  - F7
+  - F8
+  - F9
+  - F10
+  - F11
+  - TAB
+  - ''
+  - HOME
+  - UP
+  - END
+  - PG UP
+  - KP 7
+  - KP 8
+  - KP 9
+  - KP MINUS
+  - KP SLASH
+  - F12
+  - ESC
+  - Gui+Sft+Z
+  - LEFT
+  - DOWN
+  - RIGHT
+  - PG DN
+  - KP 4
+  - KP 5
+  - KP 6
+  - KP PLUS
+  - KP MULTIPLY
+  - KP NUM
+  - {t: '&rgb_ug_status_macro', h: Magic}
+  - Gui+Z
+  - Gui+X
+  - Gui+C
+  - Gui+V
+  - Sft+Gui+V
+  - KP 1
+  - KP 2
+  - KP 3
+  - KP ENTER
+  - '='
+  - {t: HRM_macOS, h: toggle}
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - KP 0
+  - KP DOT
+  - KP ENTER
+  - ''
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - KP 0
+  Mouse:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '&msc SCRL_LEFT'
+  - '&mmv MOVE_UP'
+  - '&msc SCRL_RIGHT'
+  - ''
+  - ''
+  - {t: RSHFT, h: sticky}
+  - {t: RCTRL, h: sticky}
+  - {t: RALT, h: sticky}
+  - {t: RGUI, h: sticky}
+  - ''
+  - ''
+  - '&msc SCRL_UP'
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - '&msc SCRL_UP'
+  - '&msc SCRL_UP'
+  - MouseFast
+  - MouseWarp
+  - MouseSlow
+  - '&mkp LCLK'
+  - '&mkp MB4'
+  - ''
+  - '&msc SCRL_DOWN'
+  - MouseSlow
+  - MouseWarp
+  - MouseFast
+  - '&msc SCRL_DOWN'
+  - '&msc SCRL_DOWN'
+  - '&msc SCRL_LEFT'
+  - '&mmv MOVE_UP'
+  - '&msc SCRL_RIGHT'
+  - '&mkp RCLK'
+  - '&mkp MB5'
+  - Gui+X
+  - Gui+C
+  - Gui+V
+  - '&mmv MOVE_LEFT'
+  - '&mmv MOVE_DOWN'
+  - '&mmv MOVE_RIGHT'
+  - '&mkp LCLK'
+  - '&mkp RCLK'
+  - '&mkp MB4'
+  - '&mkp LCLK'
+  - {t: Mouse, h: toggle, type: held}
+  - '&mkp RCLK'
+  MouseSlow:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  MouseFast:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  MouseWarp:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: held}
+  - {t: ▽, type: trans}
+  Magic:
+  - '&mstr1_v1_TKZ'
+  - BRI DN
+  - BRI UP
+  - PREV
+  - NEXT
+  - PP
+  - MUTE
+  - VOL DN
+  - VOL UP
+  - ''
+  - BT CLR
+  - BT CLR ALL
+  - '&bootloader'
+  - RGB SPI
+  - RGB SAI
+  - RGB HUI
+  - RGB BRI
+  - RGB TOG
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '&bootloader'
+  - '&sys_reset'
+  - RGB SPD
+  - RGB SAD
+  - RGB HUD
+  - RGB BRD
+  - RGB EFF
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - '&sys_reset'
+  - {type: held}
+  - ''
+  - '&bt_0'
+  - '&bt_1'
+  - '&bt_2'
+  - '&bt_3'
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - OUT USB
+  - ''
+  - {t: Typing, h: toggle}
+  - ''
+  - ''
+  - ''
+  - {t: HRM_macOS, h: toggle}
+  - ''
+  - {t: Autoshift, h: toggle}
+  - ''
+  - ''
+  - ''
+combos:
+- p: [41, 50]
+  k: {t: Gaming, h: toggle}
+- p: [1, 13]
+  k: F1
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [10, 22]
+  k: F10
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [11, 23]
+  k: F11
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [10, 11]
+  k: F12
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [14, 2]
+  k: F2
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [15, 3]
+  k: F3
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [16, 4]
+  k: F4
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [17, 5]
+  k: F5
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [6, 18]
+  k: F6
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [7, 19]
+  k: F7
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [8, 20]
+  k: F8
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [9, 21]
+  k: F9
+  l: [HRM_macOS, Typing, Autoshift]
+- p: [51, 43]
+  k: {t: Gui+Alt+Ctl+LSHFT, h: sticky}
+  l: [HRM_macOS, Autoshift, Typing]
+- p: [52, 44]
+  k: {t: Alt+Ctl+LSHFT, h: sticky}
+  l: [HRM_macOS, Autoshift, Typing]
+- p: [54, 59]
+  k: CAPS
+  l: [HRM_macOS, Autoshift, Typing]
+- p: [40, 50]
+  k: '&mod_tab_chord_v2_TKZ LCTRL 3'
+  l: [HRM_macOS, Autoshift, Typing]
+- p: [54, 41]
+  k: '&mod_tab_chord_v2_TKZ LGUI 3'
+  l: [HRM_macOS, Autoshift, Typing]
