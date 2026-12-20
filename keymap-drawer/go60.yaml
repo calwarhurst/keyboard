@@ -58,7 +58,7 @@ layers:
   - {t: Bksp, h: Cursor}
   - {t: Del, h: Keypad}
   - Shift
-  - Opt
+  - {t: Hyper, h: tap or hold}
   - {t: Enter, h: Mouse}
   - {t: Space, h: Symbol}
   Typing:
@@ -716,7 +716,7 @@ combos:
   k: {t: Hyper, h: one-shot}
   l: [HRM_macOS, Autoshift, Typing]
 - p: [52, 44]
-  k: {t: Opt+Ctrl+Shift, h: sticky}
+  k: {t: Meh, h: one-shot}
   l: [HRM_macOS, Autoshift, Typing]
 - p: [54, 59]
   k: CAPS
