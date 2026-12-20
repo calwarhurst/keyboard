@@ -869,6 +869,7 @@
         compatible = "zmk,keymap";
 
 
+        // Inner right thumb (was Right Option): one-shot Hyper (⌘⌃⌥⇧) for app and window hotkeys. Tap it, then the letter (Hyper + J); holding it works like a held Hyper.
         layer_HRM_macOS {
             bindings = <
             &kp EQUAL                          &kp N1                        &kp N2                         &kp N3                          &kp N4  &kp N5                                                                                                                                                         &kp N6                           &kp N7                          &kp N8                         &kp N9                              &kp N0         &kp MINUS
@@ -876,7 +877,7 @@
               &kp ESC  &HRM_left_pinky_v1_TKZ LCTRL A  &HRM_left_ring_v1_TKZ LALT S  &HRM_left_middy_v1_TKZ LGUI D  &HRM_left_index_v1_TKZ LSHFT F   &kp G                                                                                                                                                          &kp H  &HRM_right_index_v1_TKZ RSHFT J  &HRM_right_middy_v1_TKZ RGUI K  &HRM_right_ring_v1_TKZ RALT L  &HRM_right_pinky_v1_TKZ RCTRL SEMI           &kp SQT
  &magic LAYER_Magic 0                           &kp Z                         &kp X                          &kp C                           &kp V   &kp B                                                                                                                                                          &kp N                            &kp M                       &kp COMMA                        &kp DOT                            &kp FSLH  &td_LAYER_Keypad
                                                                            &kp HOME                       &kp LEFT                       &kp RIGHT                                                                                                                                                                                                  &kp UP                        &kp DOWN                        &kp END
-                                                                                                                                                            &thumb_v2_TKZ LAYER_Cursor BSPC  &thumb_v2_TKZ LAYER_Keypad DEL  &kp LSHFT  &kp RALT  &thumb_v2_TKZ LAYER_Mouse RET  &space_v3_TKZ LAYER_Symbol SPACE
+                                                                                                                                                            &thumb_v2_TKZ LAYER_Cursor BSPC  &thumb_v2_TKZ LAYER_Keypad DEL  &kp LSHFT  &sk LG(LA(LC(LSHFT)))  &thumb_v2_TKZ LAYER_Mouse RET  &space_v3_TKZ LAYER_Symbol SPACE
             >;
         };
 
