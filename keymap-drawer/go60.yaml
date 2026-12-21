@@ -1,18 +1,18 @@
 layout: {zmk_keyboard: go60}
 layers:
   HRM_macOS:
-  - ''
-  - {t: '1', s: '!'}
-  - {t: '2', s: '@'}
-  - {t: '3', s: '#'}
-  - {t: '4', s: $}
-  - {t: '5', s: '%'}
-  - {t: '6', s: ^}
-  - {t: '7', s: '&'}
-  - {t: '8', s: '*'}
-  - {t: '9', s: (}
-  - {t: '0', s: )}
-  - ''
+  - {type: none}
+  - {t: '1', s: '!', type: num}
+  - {t: '2', s: '@', type: num}
+  - {t: '3', s: '#', type: num}
+  - {t: '4', s: $, type: num}
+  - {t: '5', s: '%', type: num}
+  - {t: '6', s: ^, type: num}
+  - {t: '7', s: '&', type: num}
+  - {t: '8', s: '*', type: num}
+  - {t: '9', s: (, type: num}
+  - {t: '0', s: ), type: num}
+  - {type: none}
   - {t: '=', s: +}
   - Q
   - W
@@ -37,7 +37,7 @@ layers:
   - {t: L, h: Opt}
   - {t: ;, h: Ctrl, s: ':'}
   - {t: '''', s: '"'}
-  - ''
+  - {type: none}
   - Z
   - X
   - C
@@ -48,19 +48,19 @@ layers:
   - {t: ',', s: <}
   - {t: ., s: '>'}
   - {t: /, s: '?'}
-  - ''
-  - ←
-  - →
-  - {t: Bksp, s: Del}
+  - {type: none}
+  - {t: ←, type: nav}
+  - {t: →, type: nav}
+  - {t: Bksp, s: Del, type: edit}
   - Tab
-  - ↑
-  - ↓
-  - {t: Esc, h: Keypad}
-  - {t: Launcher, h: Magic}
-  - ''
-  - {t: Hyper, h: tap or hold}
-  - {t: Enter, h: Mouse}
-  - {t: Space, h: Symbol}
+  - {t: ↑, type: nav}
+  - {t: ↓, type: nav}
+  - {t: Esc, h: Keypad, type: layer}
+  - {t: Launcher, h: Magic, type: layer}
+  - {type: none}
+  - {t: Hyper, h: tap or hold, type: mod}
+  - {t: Enter, h: Mouse, type: layer}
+  - {t: Space, h: Symbol, type: layer}
   Typing:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -124,16 +124,16 @@ layers:
   - {t: ▽, type: trans}
   Autoshift:
   - {t: ▽, type: trans}
-  - {t: '1', h: shifted}
-  - {t: '2', h: shifted}
-  - {t: '3', h: shifted}
-  - {t: '4', h: shifted}
-  - {t: '5', h: shifted}
-  - {t: '6', h: shifted}
-  - {t: '7', h: shifted}
-  - {t: '8', h: shifted}
-  - {t: '9', h: shifted}
-  - {t: '0', h: shifted}
+  - {t: '1', h: shifted, type: num}
+  - {t: '2', h: shifted, type: num}
+  - {t: '3', h: shifted, type: num}
+  - {t: '4', h: shifted, type: num}
+  - {t: '5', h: shifted, type: num}
+  - {t: '6', h: shifted, type: num}
+  - {t: '7', h: shifted, type: num}
+  - {t: '8', h: shifted, type: num}
+  - {t: '9', h: shifted, type: num}
+  - {t: '0', h: shifted, type: num}
   - {t: ▽, type: trans}
   - {t: '=', h: shifted}
   - {t: Q, h: shifted}
@@ -184,19 +184,19 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Symbol:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - '`'
   - <
   - '>'
@@ -206,9 +206,9 @@ layers:
   - '{'
   - '}'
   - $
-  - ''
-  - ''
-  - {t: Lock, s: Symbol}
+  - {type: none}
+  - {type: none}
+  - {t: Lock, s: Symbol, type: layer}
   - '!'
   - '*'
   - /
@@ -219,8 +219,8 @@ layers:
   - )
   - ;
   - '"'
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
   - '~'
   - +
   - '['
@@ -231,202 +231,202 @@ layers:
   - ','
   - .
   - ''''
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - \
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - '?'
   - _
-  - ''
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Gaming:
-  - ''
-  - {t: '1', s: '!'}
-  - {t: '2', s: '@'}
-  - {t: '3', s: '#'}
-  - {t: '4', s: $}
-  - {t: '5', s: '%'}
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {t: '1', s: '!', type: num}
+  - {t: '2', s: '@', type: num}
+  - {t: '3', s: '#', type: num}
+  - {t: '4', s: $, type: num}
+  - {t: '5', s: '%', type: num}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - Tab
   - Q
   - W
   - E
   - R
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Shift
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: Shift, type: mod}
   - A
   - S
   - D
   - F
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - Z
   - X
   - C
   - V
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - G
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - Space
-  - Ctrl
+  - {t: Ctrl, type: mod}
   - Esc
-  - ''
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
   Keypad:
-  - ''
-  - F1
-  - F2
-  - F3
-  - F4
-  - F5
-  - F6
-  - F7
-  - F8
-  - F9
-  - F10
-  - ''
+  - {type: none}
+  - {t: F1, type: fn}
+  - {t: F2, type: fn}
+  - {t: F3, type: fn}
+  - {t: F4, type: fn}
+  - {t: F5, type: fn}
+  - {t: F6, type: fn}
+  - {t: F7, type: fn}
+  - {t: F8, type: fn}
+  - {t: F9, type: fn}
+  - {t: F10, type: fn}
+  - {type: none}
   - Tab
-  - ''
-  - Home
-  - ↑
-  - End
-  - PgUp
-  - '7'
-  - '8'
-  - '9'
-  - $$mdi:minus$$
-  - $$mdi:division$$
-  - F11
-  - {t: Lock, s: Keypad}
-  - ⇧⌘Z
-  - ←
-  - ↓
-  - →
-  - PgDn
-  - '4'
-  - '5'
-  - '6'
-  - $$mdi:plus$$
-  - $$mdi:multiplication$$
-  - F12
-  - ''
-  - ⌘Z
-  - ⌘X
-  - ⌘C
-  - ⌘V
-  - ⇧⌘V
-  - '1'
-  - '2'
-  - '3'
-  - $$mdi:keyboard-return$$
+  - {type: none}
+  - {t: Home, type: nav}
+  - {t: ↑, type: nav}
+  - {t: End, type: nav}
+  - {t: PgUp, type: nav}
+  - {t: '7', type: num}
+  - {t: '8', type: num}
+  - {t: '9', type: num}
+  - {t: '$$mdi:minus$$', type: num}
+  - {t: '$$mdi:division$$', type: num}
+  - {t: F11, type: fn}
+  - {t: Lock, s: Keypad, type: layer}
+  - {t: ⇧⌘Z, type: edit}
+  - {t: ←, type: nav}
+  - {t: ↓, type: nav}
+  - {t: →, type: nav}
+  - {t: PgDn, type: nav}
+  - {t: '4', type: num}
+  - {t: '5', type: num}
+  - {t: '6', type: num}
+  - {t: '$$mdi:plus$$', type: num}
+  - {t: '$$mdi:multiplication$$', type: num}
+  - {t: F12, type: fn}
+  - {type: none}
+  - {t: ⌘Z, type: edit}
+  - {t: ⌘X, type: edit}
+  - {t: ⌘C, type: edit}
+  - {t: ⌘V, type: edit}
+  - {t: ⇧⌘V, type: edit}
+  - {t: '1', type: num}
+  - {t: '2', type: num}
+  - {t: '3', type: num}
+  - {t: '$$mdi:keyboard-return$$', type: num}
   - {t: '=', s: +}
-  - ''
-  - Num Lock
+  - {type: none}
+  - {t: Num Lock, type: num}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '0'
-  - .
-  - $$mdi:keyboard-return$$
-  - ''
+  - {type: none}
+  - {t: ., type: num}
+  - {type: none}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '0'
+  - {t: '0', type: num}
   Mouse:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Scroll ←
-  - Mouse ↑
-  - Scroll →
-  - ''
-  - ''
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: Scroll ←, type: mouse}
+  - {t: Mouse ↑, type: mouse}
+  - {t: Scroll →, type: mouse}
+  - {type: none}
+  - {type: none}
   - {t: Shift, h: sticky}
   - {t: Ctrl, h: sticky}
   - {t: Opt, h: sticky}
   - {t: Cmd, h: sticky}
-  - Fwd
-  - {t: Lock, s: Mouse}
-  - Scroll ↑
-  - Mouse ←
-  - Mouse ↓
-  - Mouse →
-  - Scroll ↑
-  - Scroll ↑
-  - MouseFast
-  - MouseWarp
-  - MouseSlow
-  - L click
-  - Back
-  - ''
-  - Scroll ↓
-  - MouseSlow
-  - MouseWarp
-  - MouseFast
-  - Scroll ↓
-  - Scroll ↓
-  - Scroll ←
-  - Mouse ↑
-  - Scroll →
-  - R click
-  - ''
-  - ⌘X
-  - ⌘C
-  - ⌘V
-  - Mouse ←
-  - Mouse ↓
-  - Mouse →
-  - L click
-  - R click
-  - Back
-  - L click
+  - {t: Fwd, type: mouse}
+  - {t: Lock, s: Mouse, type: layer}
+  - {t: Scroll ↑, type: mouse}
+  - {t: Mouse ←, type: mouse}
+  - {t: Mouse ↓, type: mouse}
+  - {t: Mouse →, type: mouse}
+  - {t: Scroll ↑, type: mouse}
+  - {t: Scroll ↑, type: mouse}
+  - {t: Fast, h: speed, type: mouse}
+  - {t: Warp, h: speed, type: mouse}
+  - {t: Slow, h: speed, type: mouse}
+  - {t: L click, type: mouse}
+  - {t: Back, type: mouse}
+  - {type: none}
+  - {t: Scroll ↓, type: mouse}
+  - {t: Slow, h: speed, type: mouse}
+  - {t: Warp, h: speed, type: mouse}
+  - {t: Fast, h: speed, type: mouse}
+  - {t: Scroll ↓, type: mouse}
+  - {t: Scroll ↓, type: mouse}
+  - {t: Scroll ←, type: mouse}
+  - {t: Mouse ↑, type: mouse}
+  - {t: Scroll →, type: mouse}
+  - {t: R click, type: mouse}
+  - {type: none}
+  - {t: ⌘X, type: edit}
+  - {t: ⌘C, type: edit}
+  - {t: ⌘V, type: edit}
+  - {t: Mouse ←, type: mouse}
+  - {t: Mouse ↓, type: mouse}
+  - {t: Mouse →, type: mouse}
+  - {t: L click, type: mouse}
+  - {t: R click, type: mouse}
+  - {t: Back, type: mouse}
+  - {t: L click, type: mouse}
   - {t: ▽, type: trans}
-  - R click
+  - {t: R click, type: mouse}
   MouseSlow:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -461,7 +461,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -520,7 +520,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -582,7 +582,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {type: held}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -611,66 +611,66 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Magic:
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - Boot-loader
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: $$kbd_up$$, h: on/off}
-  - ''
-  - $$bright_dn$$
-  - $$bright_up$$
-  - {t: $$kbd_up$$, s: $$kbd_dn$$}
-  - Boot-loader
-  - Reset
-  - Ctrl
-  - Opt
-  - Cmd
-  - Shift
-  - ''
-  - ''
-  - $$mdi:skip-previous$$
-  - $$mdi:volume-minus$$
-  - $$mdi:volume-plus$$
-  - $$mdi:skip-next$$
-  - Reset
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - ''
-  - {t: USB/BT, s: USB}
-  - {t: BT 0, s: clear}
-  - {t: BT 1, s: clear}
-  - {t: BT 2, s: clear}
-  - {t: BT 3, s: clear}
-  - ''
-  - ''
-  - BT CLR ALL
-  - {t: Typing, h: toggle}
-  - {t: Base, h: toggle}
-  - ''
-  - ''
-  - {t: Autoshift, s: lock}
-  - ''
-  - ''
-  - ''
-  - $$mdi:volume-off$$
-  - $$mdi:play-pause$$
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: Boot-loader, type: system}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: $$kbd_up$$, h: on/off, type: media}
+  - {type: none}
+  - {t: $$bright_dn$$, type: media}
+  - {t: $$bright_up$$, type: media}
+  - {t: $$kbd_up$$, s: $$kbd_dn$$, type: media}
+  - {t: Boot-loader, type: system}
+  - {t: Reset, type: system}
+  - {t: Ctrl, type: mod}
+  - {t: Opt, type: mod}
+  - {t: Cmd, type: mod}
+  - {t: Shift, type: mod}
+  - {type: none}
+  - {type: none}
+  - {t: '$$mdi:skip-previous$$', type: media}
+  - {t: '$$mdi:volume-minus$$', type: media}
+  - {t: '$$mdi:volume-plus$$', type: media}
+  - {t: '$$mdi:skip-next$$', type: media}
+  - {t: Reset, type: system}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: USB/BT, s: USB, type: system}
+  - {t: BT 0, s: clear, type: system}
+  - {t: BT 1, s: clear, type: system}
+  - {t: BT 2, s: clear, type: system}
+  - {t: BT 3, s: clear, type: system}
+  - {type: none}
+  - {type: none}
+  - {t: BT clear all, type: system}
+  - {t: Typing, h: toggle, type: layer}
+  - {t: Base, h: toggle, type: layer}
+  - {type: none}
+  - {type: none}
+  - {t: Autoshift, s: lock, type: layer}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: '$$mdi:volume-off$$', type: media}
+  - {t: '$$mdi:play-pause$$', type: media}
   SymbolHold:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1045,46 +1045,46 @@ combos:
   k: {t: Gaming, h: toggle}
   l: [Gaming]
 - p: [1, 13]
-  k: F1
+  k: {t: F1, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [10, 22]
-  k: F10
+  k: {t: F10, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [11, 23]
-  k: F11
+  k: {t: F11, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [10, 11]
-  k: F12
+  k: {t: F12, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [14, 2]
-  k: F2
+  k: {t: F2, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [15, 3]
-  k: F3
+  k: {t: F3, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [16, 4]
-  k: F4
+  k: {t: F4, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [17, 5]
-  k: F5
+  k: {t: F5, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [6, 18]
-  k: F6
+  k: {t: F6, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [7, 19]
-  k: F7
+  k: {t: F7, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [8, 20]
-  k: F8
+  k: {t: F8, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [9, 21]
-  k: F9
+  k: {t: F9, type: fn}
   l: [HRM_macOS, Typing, Autoshift]
 - p: [51, 43]
-  k: {t: Hyper, h: one-shot}
+  k: {t: Hyper, h: one-shot, type: mod}
   l: [HRM_macOS, Autoshift, Typing]
 - p: [52, 44]
-  k: {t: Meh, h: one-shot}
+  k: {t: Meh, h: one-shot, type: mod}
   l: [HRM_macOS, Autoshift, Typing]
 - p: [54, 59]
   k: CAPS

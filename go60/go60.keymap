@@ -924,7 +924,7 @@
               &kp TAB          &none   &kp HOME     &kp UP    &kp END      &kp PG_UP                                                     &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp KP_MINUS     &kp KP_SLASH              &kp F11
               &tog LAYER_KeypadLock  &kp LG(LS(Z))   &kp LEFT   &kp DOWN  &kp RIGHT      &kp PG_DN                                                     &kp KP_N4  &kp KP_N5   &kp KP_N6   &kp KP_PLUS  &kp KP_MULTIPLY           &kp F12
  &none      &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LS(LG(V))                                                     &kp KP_N1  &kp KP_N2   &kp KP_N3  &kp KP_ENTER        &kp EQUAL  &none
-                                          &kp KP_NUM     &trans     &trans                                                                               &kp KP_N0  &kp KP_DOT  &kp KP_ENTER
+                                          &kp KP_NUM     &trans     &trans                                                                               &none  &kp KP_DOT  &none
                                                                                        &none  &trans  &trans  &trans  &trans  &kp KP_N0
             >;
         };

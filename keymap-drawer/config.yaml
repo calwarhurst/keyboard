@@ -3,15 +3,15 @@ parse_config:
   # Exact bindings drawn with a custom label
   raw_binding_map:
     "&magic LAYER_Magic 0": "Magic"
-    "&hyper_key 0 0": {t: "Hyper", h: "tap or hold"}
-    "&thumb_v2_TKZ LAYER_Magic LG(SPACE)": {t: "Launcher", h: "Magic"}
-    "&thumb_v2_TKZ LAYER_KeypadHold ESC": {t: "Esc", h: "Keypad"}
-    "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse"}
-    "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol"}
-    "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol"}
-    "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad"}
-    "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse"}
-    "&bspc_del": {t: "Bksp", s: "Del"}
+    "&hyper_key 0 0": {t: "Hyper", h: "tap or hold", type: mod}
+    "&thumb_v2_TKZ LAYER_Magic LG(SPACE)": {t: "Launcher", h: "Magic", type: layer}
+    "&thumb_v2_TKZ LAYER_KeypadHold ESC": {t: "Esc", h: "Keypad", type: layer}
+    "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: layer}
+    "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol", type: layer}
+    "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol", type: layer}
+    "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad", type: layer}
+    "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse", type: layer}
+    "&bspc_del": {t: "Bksp", s: "Del", type: edit}
     # Symbol layer keys that ignore Shift: no Shift label
     "&ns_grave": "`"
     "&ns_minus": "-"
@@ -24,38 +24,38 @@ parse_config:
     "&ns_dot": "."
     "&ns_sqt": "'"
     "&ns_bslh": "\\"
-    "&bt_m_0": {t: "BT 0", s: "clear"}
-    "&bt_m_1": {t: "BT 1", s: "clear"}
-    "&bt_m_2": {t: "BT 2", s: "clear"}
-    "&bt_m_3": {t: "BT 3", s: "clear"}
-    "&out_m": {t: "USB/BT", s: "USB"}
-    "&rgb_bri_m": {t: "$$kbd_up$$", s: "$$kbd_dn$$"}
-    "&rgb_ug RGB_TOG": {t: "$$kbd_up$$", h: "on/off"}
-    "&to LAYER_Autoshift": {t: "Autoshift", s: "lock"}
-    "&hyper_sticky": {t: "Hyper", h: "one-shot"}
-    "&meh_sticky": {t: "Meh", h: "one-shot"}
-    "&sys_reset": "Reset"
-    "&bootloader": "Boot-loader"
-    "&bt_0": "BT 0"
-    "&bt_1": "BT 1"
-    "&bt_2": "BT 2"
-    "&bt_3": "BT 3"
+    "&bt_m_0": {t: "BT 0", s: "clear", type: system}
+    "&bt_m_1": {t: "BT 1", s: "clear", type: system}
+    "&bt_m_2": {t: "BT 2", s: "clear", type: system}
+    "&bt_m_3": {t: "BT 3", s: "clear", type: system}
+    "&out_m": {t: "USB/BT", s: "USB", type: system}
+    "&rgb_bri_m": {t: "$$kbd_up$$", s: "$$kbd_dn$$", type: media}
+    "&rgb_ug RGB_TOG": {t: "$$kbd_up$$", h: "on/off", type: media}
+    "&to LAYER_Autoshift": {t: "Autoshift", s: "lock", type: layer}
+    "&hyper_sticky": {t: "Hyper", h: "one-shot", type: mod}
+    "&meh_sticky": {t: "Meh", h: "one-shot", type: mod}
+    "&sys_reset": {t: "Reset", type: system}
+    "&bootloader": {t: "Boot-loader", type: system}
+    "&bt_0": {t: "BT 0", type: system}
+    "&bt_1": {t: "BT 1", type: system}
+    "&bt_2": {t: "BT 2", type: system}
+    "&bt_3": {t: "BT 3", type: system}
     "&mod_tab_v2_TKZ LGUI": "Cmd Tab"
     "&mstr1_v1_TKZ": {t: "Macro", h: "sample"}
     "&symb_dotdot_v1_TKZ": ".."
-    "&mkp LCLK": "L click"
-    "&mkp RCLK": "R click"
-    "&mkp MCLK": "M click"
-    "&mkp MB4": "Back"
-    "&mkp MB5": "Fwd"
-    "&mmv MOVE_UP": "Mouse ↑"
-    "&mmv MOVE_DOWN": "Mouse ↓"
-    "&mmv MOVE_LEFT": "Mouse ←"
-    "&mmv MOVE_RIGHT": "Mouse →"
-    "&msc SCRL_UP": "Scroll ↑"
-    "&msc SCRL_DOWN": "Scroll ↓"
-    "&msc SCRL_LEFT": "Scroll ←"
-    "&msc SCRL_RIGHT": "Scroll →"
+    "&mkp LCLK": {t: "L click", type: mouse}
+    "&mkp RCLK": {t: "R click", type: mouse}
+    "&mkp MCLK": {t: "M click", type: mouse}
+    "&mkp MB4": {t: "Back", type: mouse}
+    "&mkp MB5": {t: "Fwd", type: mouse}
+    "&mmv MOVE_UP": {t: "Mouse ↑", type: mouse}
+    "&mmv MOVE_DOWN": {t: "Mouse ↓", type: mouse}
+    "&mmv MOVE_LEFT": {t: "Mouse ←", type: mouse}
+    "&mmv MOVE_RIGHT": {t: "Mouse →", type: mouse}
+    "&msc SCRL_UP": {t: "Scroll ↑", type: mouse}
+    "&msc SCRL_DOWN": {t: "Scroll ↓", type: mouse}
+    "&msc SCRL_LEFT": {t: "Scroll ←", type: mouse}
+    "&msc SCRL_RIGHT": {t: "Scroll →", type: mouse}
     # Autoshift layer: tap types the key, hold types it shifted
     "&AS_v1_TKZ A": {t: "A", h: "shifted"}
     "&AS_v1_TKZ B": {t: "B", h: "shifted"}
@@ -78,16 +78,16 @@ parse_config:
     "&AS_v1_TKZ M": {t: "M", h: "shifted"}
     "&AS_v1_TKZ MINUS": {t: "-", h: "shifted"}
     "&AS_v1_TKZ N": {t: "N", h: "shifted"}
-    "&AS_v1_TKZ N0": {t: "0", h: "shifted"}
-    "&AS_v1_TKZ N1": {t: "1", h: "shifted"}
-    "&AS_v1_TKZ N2": {t: "2", h: "shifted"}
-    "&AS_v1_TKZ N3": {t: "3", h: "shifted"}
-    "&AS_v1_TKZ N4": {t: "4", h: "shifted"}
-    "&AS_v1_TKZ N5": {t: "5", h: "shifted"}
-    "&AS_v1_TKZ N6": {t: "6", h: "shifted"}
-    "&AS_v1_TKZ N7": {t: "7", h: "shifted"}
-    "&AS_v1_TKZ N8": {t: "8", h: "shifted"}
-    "&AS_v1_TKZ N9": {t: "9", h: "shifted"}
+    "&AS_v1_TKZ N0": {t: "0", h: "shifted", type: num}
+    "&AS_v1_TKZ N1": {t: "1", h: "shifted", type: num}
+    "&AS_v1_TKZ N2": {t: "2", h: "shifted", type: num}
+    "&AS_v1_TKZ N3": {t: "3", h: "shifted", type: num}
+    "&AS_v1_TKZ N4": {t: "4", h: "shifted", type: num}
+    "&AS_v1_TKZ N5": {t: "5", h: "shifted", type: num}
+    "&AS_v1_TKZ N6": {t: "6", h: "shifted", type: num}
+    "&AS_v1_TKZ N7": {t: "7", h: "shifted", type: num}
+    "&AS_v1_TKZ N8": {t: "8", h: "shifted", type: num}
+    "&AS_v1_TKZ N9": {t: "9", h: "shifted", type: num}
     "&AS_v1_TKZ O": {t: "O", h: "shifted"}
     "&AS_v1_TKZ P": {t: "P", h: "shifted"}
     "&AS_v1_TKZ Q": {t: "Q", h: "shifted"}
@@ -102,31 +102,52 @@ parse_config:
     "&AS_v1_TKZ X": {t: "X", h: "shifted"}
     "&AS_v1_TKZ Y": {t: "Y", h: "shifted"}
     "&AS_v1_TKZ Z": {t: "Z", h: "shifted"}
+    # Keys with no mapping, drawn gray
+    "&none": {t: "", type: none}
+    "&to LAYER_Typing": {t: "Typing", h: "toggle", type: layer}
+    "&to LAYER_HRM_macOS": {t: "Base", h: "toggle", type: layer}
+    "&mo LAYER_MouseSlow": {t: "Slow", h: "speed", type: mouse}
+    "&mo LAYER_MouseFast": {t: "Fast", h: "speed", type: mouse}
+    "&mo LAYER_MouseWarp": {t: "Warp", h: "speed", type: mouse}
+    "&bt BT_CLR_ALL": {t: "BT clear all", type: system}
   # Layer names as shown on layer keys
   layer_legend_map:
     HRM_macOS: "Base"
   # Key names drawn as these labels
   zmk_keycode_map:
     # Media (Magic layer): Material Design icons, which keymap-drawer downloads once and caches
-    C_VOL_DN: "$$mdi:volume-minus$$"
-    C_VOL_UP: "$$mdi:volume-plus$$"
-    C_MUTE: "$$mdi:volume-off$$"
-    C_PREV: "$$mdi:skip-previous$$"
-    C_NEXT: "$$mdi:skip-next$$"
-    C_PP: "$$mdi:play-pause$$"
-    C_BRI_DN: "$$bright_dn$$"
-    C_BRI_UP: "$$bright_up$$"
+    C_VOL_DN: {t: "$$mdi:volume-minus$$", type: media}
+    C_VOL_UP: {t: "$$mdi:volume-plus$$", type: media}
+    C_MUTE: {t: "$$mdi:volume-off$$", type: media}
+    C_PREV: {t: "$$mdi:skip-previous$$", type: media}
+    C_NEXT: {t: "$$mdi:skip-next$$", type: media}
+    C_PP: {t: "$$mdi:play-pause$$", type: media}
+    C_BRI_DN: {t: "$$bright_dn$$", type: media}
+    C_BRI_UP: {t: "$$bright_up$$", type: media}
+    # Function keys
+    F1: {t: "F1", type: fn}
+    F2: {t: "F2", type: fn}
+    F3: {t: "F3", type: fn}
+    F4: {t: "F4", type: fn}
+    F5: {t: "F5", type: fn}
+    F6: {t: "F6", type: fn}
+    F7: {t: "F7", type: fn}
+    F8: {t: "F8", type: fn}
+    F9: {t: "F9", type: fn}
+    F10: {t: "F10", type: fn}
+    F11: {t: "F11", type: fn}
+    F12: {t: "F12", type: fn}
     # Digits: s = what Shift types, drawn small at the top of the key
-    N1: {t: "1", s: "!"}
-    N2: {t: "2", s: "@"}
-    N3: {t: "3", s: "#"}
-    N4: {t: "4", s: "$"}
-    N5: {t: "5", s: "%"}
-    N6: {t: "6", s: "^"}
-    N7: {t: "7", s: "&"}
-    N8: {t: "8", s: "*"}
-    N9: {t: "9", s: "("}
-    N0: {t: "0", s: ")"}
+    N1: {t: "1", s: "!", type: num}
+    N2: {t: "2", s: "@", type: num}
+    N3: {t: "3", s: "#", type: num}
+    N4: {t: "4", s: "$", type: num}
+    N5: {t: "5", s: "%", type: num}
+    N6: {t: "6", s: "^", type: num}
+    N7: {t: "7", s: "&", type: num}
+    N8: {t: "8", s: "*", type: num}
+    N9: {t: "9", s: "(", type: num}
+    N0: {t: "0", s: ")", type: num}
     # Named symbol keycodes (Symbol layer); unshifted symbols carry their Shift symbol as s
     QMARK: "?"
     EXCL: '!'
@@ -157,18 +178,18 @@ parse_config:
     COMMA: {t: ",", s: "<"}
     DOT: {t: ".", s: ">"}
     FSLH: {t: "/", s: "?"}
-    BSPC: "Bksp"
-    DEL: "Del"
+    BSPC: {t: "Bksp", type: edit}
+    DEL: {t: "Del", type: edit}
     RET: "Enter"
     SPACE: "Space"
     TAB: "Tab"
     ESC: "Esc"
-    LEFT: "←"
-    RIGHT: "→"
-    UP: "↑"
-    DOWN: "↓"
-    HOME: "Home"
-    END: "End"
+    LEFT: {t: "←", type: nav}
+    RIGHT: {t: "→", type: nav}
+    UP: {t: "↑", type: nav}
+    DOWN: {t: "↓", type: nav}
+    HOME: {t: "Home", type: nav}
+    END: {t: "End", type: nav}
     GRAVE: {t: "`", s: "~"}
     LBKT: {t: "[", s: "{"}
     RBKT: {t: "]", s: "}"}
@@ -196,39 +217,39 @@ parse_config:
     "LS(DOT)": ">"
     "LS(FSLH)": "?"
     # Keypad layer: numbers without the "KP" prefix, operators as icons; edit shortcuts as the Mac menu writes them (⌘C)
-    KP_N0: "0"
-    KP_N1: "1"
-    KP_N2: "2"
-    KP_N3: "3"
-    KP_N4: "4"
-    KP_N5: "5"
-    KP_N6: "6"
-    KP_N7: "7"
-    KP_N8: "8"
-    KP_N9: "9"
-    KP_DOT: "."
-    KP_NUM: "Num Lock"
-    KP_PLUS: "$$mdi:plus$$"
-    KP_MINUS: "$$mdi:minus$$"
-    KP_MULTIPLY: "$$mdi:multiplication$$"
-    KP_SLASH: "$$mdi:division$$"
-    KP_ENTER: "$$mdi:keyboard-return$$"
-    PG_UP: "PgUp"
-    PG_DN: "PgDn"
-    "LG(Z)": "⌘Z"
-    "LG(LS(Z))": "⇧⌘Z"
-    "LG(X)": "⌘X"
-    "LG(C)": "⌘C"
-    "LG(V)": "⌘V"
-    "LS(LG(V))": "⇧⌘V"
-    LSHFT: "Shift"
-    RSHFT: "Shift"
-    LCTRL: "Ctrl"
-    RCTRL: "Ctrl"
-    LALT: "Opt"
-    RALT: "Opt"
-    LGUI: "Cmd"
-    RGUI: "Cmd"
+    KP_N0: {t: "0", type: num}
+    KP_N1: {t: "1", type: num}
+    KP_N2: {t: "2", type: num}
+    KP_N3: {t: "3", type: num}
+    KP_N4: {t: "4", type: num}
+    KP_N5: {t: "5", type: num}
+    KP_N6: {t: "6", type: num}
+    KP_N7: {t: "7", type: num}
+    KP_N8: {t: "8", type: num}
+    KP_N9: {t: "9", type: num}
+    KP_DOT: {t: ".", type: num}
+    KP_NUM: {t: "Num Lock", type: num}
+    KP_PLUS: {t: "$$mdi:plus$$", type: num}
+    KP_MINUS: {t: "$$mdi:minus$$", type: num}
+    KP_MULTIPLY: {t: "$$mdi:multiplication$$", type: num}
+    KP_SLASH: {t: "$$mdi:division$$", type: num}
+    KP_ENTER: {t: "$$mdi:keyboard-return$$", type: num}
+    PG_UP: {t: "PgUp", type: nav}
+    PG_DN: {t: "PgDn", type: nav}
+    "LG(Z)": {t: "⌘Z", type: edit}
+    "LG(LS(Z))": {t: "⇧⌘Z", type: edit}
+    "LG(X)": {t: "⌘X", type: edit}
+    "LG(C)": {t: "⌘C", type: edit}
+    "LG(V)": {t: "⌘V", type: edit}
+    "LS(LG(V))": {t: "⇧⌘V", type: edit}
+    LSHFT: {t: "Shift", type: mod}
+    RSHFT: {t: "Shift", type: mod}
+    LCTRL: {t: "Ctrl", type: mod}
+    RCTRL: {t: "Ctrl", type: mod}
+    LALT: {t: "Opt", type: mod}
+    RALT: {t: "Opt", type: mod}
+    LGUI: {t: "Cmd", type: mod}
+    RGUI: {t: "Cmd", type: mod}
   # Shortcuts like LS(LG(Z)) drawn as "Shift+Cmd+Z"
   modifier_fn_map:
     left_ctrl: "Ctrl"
@@ -252,6 +273,18 @@ draw_config:
     kbd_dn: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.2 17 A2.8 2.8 0 0 1 14.8 17 Z" fill="currentColor"/><line x1="1.5" y1="19.6" x2="22.5" y2="19.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="17.20" y1="17.00" x2="18.40" y2="17.00"/><line x1="15.68" y1="13.32" x2="16.53" y2="12.47"/><line x1="12.00" y1="11.80" x2="12.00" y2="10.60"/><line x1="8.32" y1="13.32" x2="7.47" y2="12.47"/><line x1="6.80" y1="17.00" x2="5.60" y2="17.00"/></g></svg>'
     kbd_up: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.6 17 A4.4 4.4 0 0 1 16.4 17 Z" fill="currentColor"/><line x1="1.5" y1="19.6" x2="22.5" y2="19.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="19.20" y1="17.00" x2="23.20" y2="17.00"/><line x1="17.09" y1="11.91" x2="19.92" y2="9.08"/><line x1="12.00" y1="9.80" x2="12.00" y2="5.80"/><line x1="6.91" y1="11.91" x2="4.08" y2="9.08"/><line x1="4.80" y1="17.00" x2="0.80" y2="17.00"/></g></svg>'
     bright_up: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.8" fill="currentColor"/><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="19.80" y1="12.00" x2="23.40" y2="12.00"/><line x1="17.52" y1="17.52" x2="20.06" y2="20.06"/><line x1="12.00" y1="19.80" x2="12.00" y2="23.40"/><line x1="6.48" y1="17.52" x2="3.94" y2="20.06"/><line x1="4.20" y1="12.00" x2="0.60" y2="12.00"/><line x1="6.48" y1="6.48" x2="3.94" y2="3.94"/><line x1="12.00" y1="4.20" x2="12.00" y2="0.60"/><line x1="17.52" y1="6.48" x2="20.06" y2="3.94"/></g></svg>'
+  # Key colours by group (the type set on each label above); unmapped keys are gray with no border
+  svg_extra_style: |
+    rect.key.none { fill: #d0d4d9; stroke: #d0d4d9; }
+    rect.key.num { fill: #fff1b3; }
+    rect.key.fn { fill: #e4d9ff; }
+    rect.key.nav { fill: #c8efd2; }
+    rect.key.edit { fill: #ffd9bf; }
+    rect.key.mod { fill: #cfe0ff; }
+    rect.key.layer { fill: #f9cdec; }
+    rect.key.media { fill: #c4eeee; }
+    rect.key.system { fill: #e6d3c0; }
+    rect.key.mouse { fill: #e7f2b8; }
   glyph_tap_size: 26
   glyph_shifted_size: 14
   key_w: 64

@@ -68,7 +68,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Keypad
 
-- Right hand: 7 8 9 / 4 5 6 / 1 2 3 with 0 and . below, plus − + / * Enter and =.
+- Right hand: 7 8 9 / 4 5 6 / 1 2 3, . below 2, 0 on the right outer thumb, plus − + / * Enter (next to 3) and =.
 - Left hand: Home ↑ End PgUp / ← ↓ → PgDn, Tab, and undo, redo, cut, copy, paste, paste-and-match-style.
 - F1–F10 on the number row, F11 and F12 on the right outer column. Num Lock on the left lower-row outer key.
 
@@ -91,10 +91,29 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 | Esc (left outer thumb) + B | Cmd-Tab switcher |
 | B + the left inner thumb | Gaming on (on the Gaming layer, V + G turns it off) |
 
+### Drawing colours
+
+Gray: unmapped. Yellow: numbers and numpad operators. Lavender: F-keys. Green: navigation. Orange: editing (Backspace, ⌘Z/X/C/V). Blue: modifiers and Hyper. Pink: layer keys. Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. White: letters and symbols.
+
 ### Firmware settings
 
 - Backlight starts solid red, full saturation, minimum brightness (2%), off at power-on. A lighting state saved on the keyboard overrides this until settings are reset.
 - ZMK Studio and KeyPeek's live layer overlay are enabled on the left half.
+
+## Principles
+
+Derived from the changes below; new changes should follow them, or update them.
+
+1. **Reach decides placement.** The three outer keys of each thumb row (outer thumb, middle thumb, lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; fill them first and the inner thumb last. The four corner keys are hard to reach, so they stay empty. (Changes 6, 23)
+2. **Remove what isn't used.** Delete keys, layers and features I don't use rather than keep them just in case: the Cursor layer, lighting effects, hue and saturation keys, Home and End, Gaming's right half. (4, 10, 14, 18, 19)
+3. **One place for each thing.** Don't duplicate a key on the same layer or across Base without a reason: Tab only on the thumb, one 0 and one Enter on Keypad, and Shift doesn't reach symbols that already have their own key on the Symbol layer. (13, 21, 25)
+4. **One way to do each thing.** Locking a layer is always the same key (left outer home-row key while holding the layer); returning to Base is always Magic + the same key. (16)
+5. **Group by concept, mirror what I know.** Related keys sit together and follow familiar patterns: media mirrors the arrow keys, Bluetooth keys are together on one row, F-keys sit over the numbers, navigation and editing on the left of Keypad with the numbers on the right. (8, 12, 15)
+6. **Follow proven designs.** Borrow from established layouts (TailorKey, Getreuer's symbol layer, Miryoku's media layer, Sunaku's home-row mods) instead of inventing, and note the source. (7, 15)
+7. **macOS first.** Use macOS conventions (Cmd + arrows instead of Home/End, Cmd + Space for the launcher) until Windows or NixOS support is worth the work.
+8. **Comfortable defaults.** Fast actions shouldn't be twitchy: slow scrolling by default, dim red backlight at startup. (2, 10)
+9. **Drawings show what I think, not what the firmware calls it.** Label keys as I conceptualise them (⌘C, not Cmd+C or a clipboard icon), use icons where they're clearer than words (volume, media, brightness, operators), drop clutter (no "KP"), show what Shift does, gray out unmapped keys and colour groups of keys. (24, 26)
+10. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 
 ## Changes from TailorKey, and why
 
@@ -124,6 +143,8 @@ In order. PR numbers are in this repo.
 22. **Launcher on the left inner thumb, Tab under M (#9).** The inner thumb taps Cmd + Space, Vicinae's toggle shortcut, and still holds Magic. Tab moved to the empty right lower-row key under M. A keyboard can only send keystrokes, so the launcher is reached through its shortcut; the shortcut is set in Vicinae's config in home-manager-config. The M + that key combo (one-shot Hyper) is now M + Tab.
 23. **Primary thumb keys (#9).** The three outer keys of each thumb row (outer thumb, middle thumb, and the lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; the inner thumb is the hardest. On every layer where the lower-row inner key was free and the inner thumb was used, the thumb keys moved one key outward. Base left: launcher/Magic to the middle thumb, Esc/Keypad to the outer thumb, Backspace to the lower-row inner key, inner thumb empty. Symbol left: `_` to the middle thumb, `?` to the outer thumb, `\` to the lower-row inner key. Magic right: mute to the middle thumb, play/pause to the outer thumb, Base to the key under M (so Magic + Tab returns to Base). Other layers already used the lower-row inner key or had nothing on the inner thumb. Combos stay on the same physical keys, so Caps Lock is now Esc + Space and Cmd-Tab is Esc + B; Ctrl-Tab (V + …) and the Gaming toggle (B + …) moved from the lower-row inner key to the emptied inner thumb, so they don't delay Backspace, and V + G still turns Gaming off on that layer. Backspace's new key was added to the left home-row mods' hold-trigger keys, so home-row Shift + Backspace still gives Delete.
 24. **Keypad drawing (#9).** The keypad keys are drawn without the "KP" prefix, the operators (+ − × ÷) and Enter are drawn as icons, and the edit shortcuts are drawn the way the Mac menus write them (⌘Z ⇧⌘Z ⌘X ⌘C ⌘V ⇧⌘V), since that is how I think of them.
+25. **One 0 and one Enter on Keypad (#9).** TailorKey copied a real numpad: a second 0 under 1 (the wide 0 key) and a second Enter below the first (the tall Enter key). Only the thumb 0 and the Enter next to 3 are left.
+26. **Coloured drawings (#9).** Each key's colour shows its group: gray for unmapped keys, then numbers (and the numpad's operators), F-keys, navigation, editing, modifiers, layer keys, media and lighting, Bluetooth and system, and mouse. Letters and symbols stay white. The groups are set as a `type` on each label in `keymap-drawer/config.yaml`, coloured by `svg_extra_style`.
 
 ## Open questions
 
