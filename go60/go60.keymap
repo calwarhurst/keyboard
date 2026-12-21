@@ -870,14 +870,14 @@
             >;
         };
 
-        // Function layer (hold Tab, the right lower-row inner key): F-keys on the left hand, laid out like the Keypad's numbers on the same fingers (middle, index, inner index) and in reading order, F7 F8 F9 / F4 F5 F6 / F1 F2 F3, with F10 F11 F12 down the pinky column (Q A Z on Base). Lock on the left outer home-row key, as on every lockable layer.
+        // Function layer (hold Tab, the right lower-row inner key): F-keys on the left hand, a 3×3 grid in reading order, F7 F8 F9 / F4 F5 F6 / F1 F2 F3, on the ring, middle and index fingers, right next to F10 F11 F12 down the pinky column (Q A Z on Base), as in Miryoku's function layer. The inner index column is empty. Lock on the left outer home-row key, as on every lockable layer.
         layer_Function {
             bindings = <
   &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none
-  &none      &kp F10      &none      &kp F7      &kp F8      &kp F9      &none      &none      &none      &none      &none      &none
-  &tog LAYER_FunctionLock  &kp F11      &none      &kp F4      &kp F5      &kp F6      &none      &none      &none      &none      &none      &none
-  &none      &kp F12      &none      &kp F1      &kp F2      &kp F3      &none      &none      &none      &none      &none      &none
-  &none      &none      &none      &trans      &none      &none
+  &none      &kp F10    &kp F7     &kp F8     &kp F9     &none      &none      &none      &none      &none      &none      &none
+  &tog LAYER_FunctionLock  &kp F11    &kp F4     &kp F5     &kp F6     &none      &none      &none      &none      &none      &none      &none
+  &none      &kp F12    &kp F1     &kp F2     &kp F3     &none      &none      &none      &none      &none      &none      &none
+  &none      &none      &none      &trans     &none      &none
   &none      &none      &none      &none      &none      &none
             >;
         };

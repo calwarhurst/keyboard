@@ -13,7 +13,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
 | Keypad | Hold Backspace (left home thumb) | Number pad on the right hand; the left hand is empty |
-| Function | Hold Tab (right lower-row inner key) | F1–F12 on the left hand, laid out like the number pad |
+| Function | Hold Tab (right lower-row inner key) | F1–F12 on the left hand |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Gaming | Nothing for now (the toggle was removed, 37); the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
@@ -92,13 +92,13 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Function
 
-Hold Tab (right lower-row inner key). The F-keys sit on the left hand like the Keypad's numbers, on the same fingers (middle, index, inner index) and in reading order, with F10–F12 down the pinky column:
+Hold Tab (right lower-row inner key). The F-keys sit on the left hand: a 3×3 grid in reading order on the ring, middle and index fingers, continuous with F10–F12 down the pinky column, as in [Miryoku's function layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference):
 
 ```
           pinky  ring  middle  index  inner
-top:      F10    —     F7      F8     F9
-home:     F11    —     F4      F5     F6
-bottom:   F12    —     F1      F2     F3
+top:      F10    F7    F8      F9     —
+home:     F11    F4    F5      F6     —
+bottom:   F12    F1    F2      F3     —
 ```
 
 Lock on the left outer home-row key; everything else is empty.
@@ -188,6 +188,7 @@ In order. PR numbers are in this repo.
 40. **No Enter on Keypad (#9).** The Enter next to 3 went: the right middle thumb is transparent on Keypad, so Base's Enter already works there. It sends Enter rather than the numpad's Enter, which macOS apps treat the same.
 41. **Esc counts as a thumb key in the drawings (#9).** The lower-row inner key (4th from the inner end) is a thumb key, so on Base Esc is pink like the other thumb keys instead of modifier blue, matching Tab on the right.
 42. **Function layer on the left, held from Tab; Keypad's left half emptied; no inner thumbs (#9).** The F-keys moved off Keypad to their own Function layer (with its own Hold and Lock flag layers), held from Tab, the right lower-row inner key (`thumb_v2_TKZ`: tap Tab, hold Function). They sit on the left hand like the Keypad's numbers, in reading order, with F10–F12 down the pinky column. Keypad lost everything on the left hand (navigation, ⌘Z/X/C/V shortcuts, Tab, Num Lock, F1–F5), so it is only the number pad; because its left middle thumb is no longer transparent, Magic + Tab no longer leaves a locked Keypad, so tap Lock again instead. To try a three-thumb-key layout, the inner thumbs stay empty on every layer: Mouse's back button and left click on the inner thumbs went (both are also elsewhere on the layer). Gaming still has Esc on its left inner thumb; it can't be reached for now.
+43. **F-key grid next to the pinky column (#9).** The 3×3 F1–F9 grid moved one column outward onto the ring, middle and index fingers, so it runs straight on from F10–F12 on the pinky column with no gap, the same shape as Miryoku's function layer. The inner index column is now empty.
 
 ## Open questions
 
@@ -202,5 +203,6 @@ Sources pointed to while designing the layout:
 - [Designing a symbol layer](https://getreuer.info/posts/keyboards/symbol-layer/index.html#some-existing-designs) by Pascal Getreuer: the Symbol layer
 - Sunaku's home-row mods (asked about in comparison with TailorKey's): [Home row mods](https://sunaku.github.io/home-row-mods.html)
 - [Miryoku media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media) by Manna Harbour: the Magic layer's right hand
+- [Miryoku function layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference) by Manna Harbour: the Function layer's shape, a 3×3 F-key grid next to a pinky column of F10–F12 (Miryoku puts F12 on top; here F10 is)
 - [Miryoku layer drawings](https://github.com/manna-harbour/miryoku/tree/master/data/layers): hand-made in [keyboard-layout-editor](http://www.keyboard-layout-editor.com/) (`miryoku-kle-*.json`); Getreuer's look the same. The keycap style here imitates them
 - [MoErgo layout editor](https://my.moergo.com/): where the TailorKey export came from
