@@ -17,7 +17,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Gaming | Nothing for now (the toggle was removed, 37); the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
 
-Typing (Base without home-row mods), Autoshift (hold a key for its shifted character) and Gaming are still in the keymap, but nothing switches to them since their Magic keys and the Gaming combo were removed (37).
+Typing (Base without home-row mods), Autoshift (hold a key for its shifted character) and Gaming are still in the keymap, but nothing switches to them since their Magic keys and the Gaming combo were removed (37). They're kept on purpose, for later.
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
@@ -169,7 +169,6 @@ In order. PR numbers are in this repo.
 
 ## Open questions
 
-- Typing, Autoshift and Gaming can no longer be reached. Delete the layers, or keep them for later?
 
 ## External references
 
