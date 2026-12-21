@@ -3,8 +3,15 @@ parse_config:
   # Exact bindings drawn with a custom label
   raw_binding_map:
     "&magic LAYER_Magic 0": "Magic"
-    "&td_LAYER_Keypad": {t: "Keypad", h: "layer"}
     "&hyper_key 0 0": {t: "Hyper", h: "tap or hold"}
+    "&thumb_v2_TKZ LAYER_Magic ESC": {t: "Esc", h: "Magic"}
+    "&thumb_v2_TKZ LAYER_KeypadHold TAB": {t: "Tab", h: "Keypad"}
+    "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse"}
+    "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol"}
+    "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol"}
+    "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad"}
+    "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse"}
+    "&to LAYER_KeypadLock": {t: "Keypad", s: "lock"}
     "&bspc_del": {t: "Bksp", s: "Del"}
     "&hyper_sticky": {t: "Hyper", h: "one-shot"}
     "&meh_sticky": {t: "Meh", h: "one-shot"}
@@ -81,7 +88,17 @@ parse_config:
     HRM_macOS: "Base"
   # Key names drawn as these labels
   zmk_keycode_map:
+    # Media (Magic layer)
+    C_VOL_DN: "Vol −"
+    C_VOL_UP: "Vol +"
+    C_MUTE: "Mute"
+    C_PREV: "Prev"
+    C_NEXT: "Next"
+    C_PP: "Play"
+    C_BRI_DN: "Bright −"
+    C_BRI_UP: "Bright +"
     # Named symbol keycodes (Symbol layer)
+    QMARK: "?"
     EXCL: '!'
     AT: '@'
     HASH: '#'
