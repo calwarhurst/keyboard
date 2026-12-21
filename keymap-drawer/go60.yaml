@@ -561,8 +561,8 @@ layers:
   - ''
   - ''
   - ''
-  - BT CLR ALL
-  - BT CLR
+  - ''
+  - ''
   - ''
   - Boot-loader
   - ''
@@ -589,7 +589,7 @@ layers:
   - ''
   - Reset
   - ''
-  - ''
+  - BT CLR
   - BT 0
   - BT 1
   - BT 2
@@ -601,7 +601,7 @@ layers:
   - ''
   - ''
   - OUT USB
-  - ''
+  - BT CLR ALL
   - {t: Typing, h: toggle}
   - ''
   - ''
