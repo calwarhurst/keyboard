@@ -12,12 +12,12 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 |---|---|---|
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
-| Keypad | Hold Tab (left middle thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
+| Keypad | Hold Esc (left middle thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
-| Magic | Hold Esc (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
-| Typing | Magic + → (left lower row) | Base without home-row mods |
+| Magic | Hold Tab (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
+| Typing | Magic + the left lower-row inner key | Base without home-row mods |
 | Autoshift | Magic + Backspace | Tap a key for it, hold it for its shifted character |
-| Gaming | Combo: B + → (again to turn it off) | Left half only, for playing with a mouse in the right hand |
+| Gaming | Combo: B + the left lower-row inner key (again to turn it off) | Left half only, for playing with a mouse in the right hand |
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
@@ -28,9 +28,9 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 ### Base
 
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
-- Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: Home ← → on the left, ↑ ↓ End on the right.
+- Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the four corner keys.
-- Left thumbs, outside in: Backspace (Shift + Backspace = Delete), Tab (hold: Keypad), Esc (hold: Magic).
+- Left thumbs, outside in: Backspace (Shift + Backspace = Delete), Esc (hold: Keypad), Tab (hold: Magic).
 - Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
 
 ### Symbol
@@ -80,12 +80,12 @@ thumbs:   Mute, Play/Pause, Base (Space)
 | A number-row key + the key below it (1+Q … 0+P) | F1–F10 |
 | Top-right corner + `\` | F11 |
 | 0 + top-right corner | F12 |
-| M + ↑ | One-shot Hyper |
-| , + ↓ | One-shot Meh |
+| M + the key below it | One-shot Hyper |
+| , + the key below it (↑) | One-shot Meh |
 | Backspace + Space (both outer thumbs) | Caps Lock |
-| V + → | Ctrl-Tab switcher |
+| V + the key below it | Ctrl-Tab switcher |
 | Backspace + B | Cmd-Tab switcher |
-| B + → | Toggle Gaming (on the Gaming layer these keys are V and G) |
+| B + the left lower-row inner key | Toggle Gaming (on the Gaming layer these keys are V and G) |
 
 ### Firmware settings
 
@@ -113,10 +113,11 @@ In order. PR numbers are in this repo.
 15. **Magic's right hand follows Miryoku's media layer (#9).** Media on the home row mirrors the arrow keys (previous / volume down / volume up / next, index to pinky), Bluetooth profiles and output on the bottom row, lighting on the top row, play/pause and mute on the thumbs. Shift selects each key's second action (clear a profile, force USB, lower the backlight), so one key does both and the BT Clear key went. Modifiers on the left home row make Shift reachable. Screen brightness took the free top-row keys. Autoshift moved to the left outer thumb (Backspace) to free the right thumbs; Magic + Space still returns to Base.
 16. **One way to lock a layer (#9).** Locking is always the left outer home-row key while holding the layer key (Symbol, Keypad, Mouse). The extra locks (Magic + Tab for Keypad, and a lock on the Mouse layer's Enter thumb) were removed. Autoshift and Typing aren't held layers, so Magic + Backspace and Magic + → still switch to them.
 17. **= and - on the left pinky (#9).** TailorKey had them in the corners, which were removed, leaving them only on the Symbol layer. They're now on the left pinky's outer column, `-` directly left of A and `=` above it, in the keys freed by Tab and Magic. Autoshift gets the same keys with hold-to-shift. On Symbol, Keypad and Mouse the `-` key is still the layer lock.
+18. **Arrows outward, no Home/End, Esc and Tab swapped (#9).** Home and End went (Cmd + ← / → does the same on macOS), and the arrows moved one key outward into their places: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. The combos stay on the same physical keys, so some now use the emptied inner lower-row keys. Autoshift's `[` on the right lower row was removed so ↓ shows through. Esc and Tab swapped thumbs (Esc on the middle thumb, Tab on the inner one); the holds stayed put, so Esc's thumb still holds Keypad and Tab's holds Magic.
 
 ## Open questions
 
-- The Typing layer has no Shift: its left inner thumb is Esc/Magic from Base.
+- The Typing layer has no Shift: its left inner thumb is Tab/Magic from Base.
 
 ## External references
 

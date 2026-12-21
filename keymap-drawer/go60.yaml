@@ -49,15 +49,15 @@ layers:
   - {t: ., s: '>'}
   - {t: /, s: '?'}
   - ''
-  - Home
   - ←
   - →
+  - ''
+  - ''
   - ↑
   - ↓
-  - End
   - {t: Bksp, s: Del}
-  - {t: Tab, h: Keypad}
-  - {t: Esc, h: Magic}
+  - {t: Esc, h: Keypad}
+  - {t: Tab, h: Magic}
   - {t: Hyper, h: tap or hold}
   - {t: Enter, h: Mouse}
   - {t: Space, h: Symbol}
@@ -176,7 +176,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: '[', h: shifted}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
