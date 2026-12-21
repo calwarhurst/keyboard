@@ -1220,7 +1220,6 @@ path.combo {
 </g>
 <g transform="translate(30, 144)" class="key keypos-12">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Enter</text>
 </g>
 <g transform="translate(90, 144)" class="key keypos-13">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -1240,7 +1239,6 @@ path.combo {
 </g>
 <g transform="translate(330, 105)" class="key keypos-17">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">R</text>
 </g>
 <g transform="translate(690, 105)" class="key keypos-18">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -1305,7 +1303,6 @@ path.combo {
 </g>
 <g transform="translate(30, 264)" class="key keypos-36">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">B</text>
 </g>
 <g transform="translate(90, 264)" class="key keypos-37">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -1325,7 +1322,6 @@ path.combo {
 </g>
 <g transform="translate(330, 225)" class="key keypos-41">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">V</text>
 </g>
 <g transform="translate(690, 225)" class="key keypos-42">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -1347,15 +1343,13 @@ path.combo {
 </g>
 <g transform="translate(150, 285)" class="key keypos-48">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Opt</text>
 </g>
 <g transform="translate(210, 270)" class="key keypos-49">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">T</text>
 </g>
 <g transform="translate(270, 279)" class="key keypos-50">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">G</text>
+<text x="0" y="0" class="key tap">Enter</text>
 </g>
 <g transform="translate(750, 279)" class="key keypos-51">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -1372,11 +1366,11 @@ path.combo {
 </g>
 <g transform="translate(398, 319) rotate(30.0)" class="key keypos-55">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Shift</text>
+<text x="0" y="0" class="key tap">R</text>
 </g>
 <g transform="translate(450, 360) rotate(45.0)" class="key keypos-56">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Ctrl</text>
+<text x="0" y="0" class="key tap">G</text>
 </g>
 <g transform="translate(570, 360) rotate(-45.0)" class="key keypos-57">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
