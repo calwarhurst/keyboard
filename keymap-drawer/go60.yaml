@@ -629,11 +629,11 @@ layers:
   - ''
   - ''
   - ''
-  - Light on/off
+  - {t: $$kbd_up$$, h: on/off}
   - ''
   - $$bright_dn$$
   - $$bright_up$$
-  - {t: Light +, s: Light −}
+  - {t: $$kbd_up$$, s: $$kbd_dn$$}
   - Boot-loader
   - Reset
   - Ctrl
