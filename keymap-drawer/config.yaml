@@ -5,7 +5,7 @@ parse_config:
     "&magic LAYER_Magic 0": "Magic"
     "&hyper_key 0 0": {t: "Hyper", h: "tap or hold", type: mod}
     "&thumb_v2_TKZ LAYER_Magic LG(SPACE)": {t: "Launcher", h: "Magic", type: layer}
-    "&thumb_v2_TKZ LAYER_KeypadHold ESC": {t: "Esc", h: "Keypad", type: layer}
+    "&thumb_bspc LAYER_KeypadHold 0": {t: "Bksp", s: "Del", h: "Keypad", type: text}
     "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: text}
     "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol", type: text}
     "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol", type: layer}

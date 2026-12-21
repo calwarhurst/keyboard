@@ -469,13 +469,11 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key nav"/>
 <text x="0" y="-4" class="key nav tap">→</text>
 </g>
-<g transform="translate(270, 279)" class="key layer keypos-50">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key layer"/>
-<text x="0" y="-4" class="key layer tap">Esc</text>
-<a href="#Keypad">
-<text x="0" y="26" class="key layer hold layer-activator">Keypad</text>
-</a></g>
+<g transform="translate(270, 279)" class="key keypos-50">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
+<text x="0" y="-4" class="key tap">Esc</text>
+</g>
 <g transform="translate(750, 279)" class="key text keypos-51">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
@@ -495,7 +493,9 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
 <text x="0" y="-4" class="key text tap">Bksp</text>
-<text x="0" y="-26" class="key text shifted">Del</text>
+<a href="#Keypad">
+<text x="0" y="26" class="key text hold layer-activator">Keypad</text>
+</a><text x="0" y="-26" class="key text shifted">Del</text>
 </g>
 <g transform="translate(398, 319) rotate(30.0)" class="key layer keypos-55">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>

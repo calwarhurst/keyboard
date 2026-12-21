@@ -12,7 +12,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 |---|---|---|
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
-| Keypad | Hold Esc (left lower-row inner key) | Number pad on the right hand, navigation and editing on the left, F-keys |
+| Keypad | Hold Backspace (left home thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Typing | Magic + the left lower-row inner key | Base without home-row mods |
@@ -26,7 +26,7 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 | Layer | From Base | Back to Base |
 |---|---|---|
 | Symbol | Hold Space (right outer thumb) | Let go. If locked: tap Lock again |
-| Keypad | Hold Esc (left lower-row inner key) | Let go. If locked: tap Lock again, or Magic + Tab |
+| Keypad | Hold Backspace (left home thumb) | Let go. If locked: tap Lock again, or Magic + Tab |
 | Mouse | Hold Enter (right middle thumb), or touch a touchpad (on for 250 ms after the last touch) | Let go / stop touching. If locked: tap Lock again |
 | MouseSlow/Fast/Warp | Hold a home-row key while on Mouse | Let go |
 | Magic | Hold Launcher (left middle thumb) | Let go |
@@ -47,7 +47,7 @@ Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mous
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the four corner keys.
-- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete), Esc on the lower-row inner key (hold: Keypad). Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
+- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Keypad; tap then hold repeats Backspace), plain Esc on the lower-row inner key. Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
 - Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
 
 ### Symbol
@@ -108,7 +108,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = . Enter, Num Lock). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace. Slate: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (Esc/Keypad and Launcher/Magic thumbs, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = . Enter, Num Lock). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace. Slate: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -168,6 +168,7 @@ In order. PR numbers are in this repo.
 31. **Backspace back on the left home thumb (#9).** Change 23 moved it to the lower-row inner key, which was not asked for: Backspace always belongs on the left home thumb (the outer thumb). It swapped back with Esc (hold: Keypad), which now sits on the lower-row inner key. Caps Lock is Backspace + Space again and Cmd-Tab is Backspace + B. On Keypad, the home thumb now passes Backspace through.
 32. **Text keys and Base symbols coloured (#9).** Tab and Backspace now share Space and Enter's pink as the text keys, so the layer keys moved to salmon; Base's symbols have their own slate colour so they stand apart from the letters.
 33. **Numpad's non-number keys share one colour (#9).** On Keypad, − + × ÷ = . Enter and Num Lock are all green, so the numbers stand out.
+34. **Keypad held from the Backspace thumb (#9).** Holding Keypad moved from the Esc key (lower-row inner) to the left home thumb, which is easier to hold while the right hand types numbers. Backspace keeps Shift + Backspace = Delete through a hold-tap (`thumb_bspc`) whose tap is `&bspc_del`. Holding Backspace no longer repeats it: tap, then press and hold within 300 ms to repeat (quick-tap). Esc is now a plain key.
 
 ## Open questions
 
