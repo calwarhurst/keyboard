@@ -12,7 +12,8 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 |---|---|---|
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
-| Keypad | Hold Backspace (left home thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
+| Keypad | Hold Backspace (left home thumb) | Number pad on the right hand; the left hand is empty |
+| Function | Hold Tab (right lower-row inner key) | F1–F12 on the left hand, laid out like the number pad |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Gaming | Nothing for now (the toggle was removed, 37); the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
@@ -26,28 +27,29 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 | Layer | From Base | Back to Base |
 |---|---|---|
 | Symbol | Hold Space (right outer thumb) | Let go. If locked: tap Lock again |
-| Keypad | Hold Backspace (left home thumb) | Let go. If locked: tap Lock again, or Magic + Tab |
+| Keypad | Hold Backspace (left home thumb) | Let go. If locked: tap Lock again |
+| Function | Hold Tab (right lower-row inner key) | Let go. If locked: tap Lock again |
 | Mouse | Hold Enter (right middle thumb), or touch a touchpad (on for 250 ms after the last touch) | Let go / stop touching. If locked: tap Lock again |
 | MouseSlow/Fast/Warp | Hold a home-row key while on Mouse | Let go |
 | Magic | Hold Launcher (left middle thumb) | Let go |
 | Gaming | No way in for now | Right outer thumb (Space's key on Base) |
 
-Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Shift), so those have their own way back.
+Lock is the left outer home-row key, tapped while holding Symbol, Keypad, Mouse or Function. Magic + Tab only works from Base: every other layer covers the left middle thumb, so each has its own way back.
 
 **Thumb keys:** each hand has four: the three keys of the thumb row plus the lower-row inner key next to them, which is the 4th thumb key counting from the inner end (Esc on the left, Tab on the right on Base). It is pressed with the thumb, so it counts as a thumb key everywhere: in layouts, in the drawings' colours and in these notes.
 
 **Home thumb:** the outer thumb key on each hand (third from the inner end of the thumb row) is the home thumb, where the thumb rests: Backspace on the left, Space on the right. Backspace always stays on the left home thumb.
 
-**Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys come last. A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
+**Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys are left empty for now (see Principle 2). A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
 
-**Layer lock:** while holding Symbol, Keypad or Mouse, tap the left outer home-row key to keep the layer on. Tap it again to unlock.
+**Layer lock:** while holding Symbol, Keypad, Mouse or Function, tap the left outer home-row key to keep the layer on. Tap it again to unlock.
 
 ### Base
 
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the four corner keys.
-- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Keypad; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Hyper). Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
+- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Keypad; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Hyper). Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M (hold: Function).
 - Right thumbs, inside out: empty inner thumb, Enter (hold: Mouse), Space (hold: Symbol).
 - Hyper (⌘⌃⌥⇧, for app and window hotkeys): hold Esc (left lower-row inner key) and tap the letter.
 
@@ -86,13 +88,25 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 ### Keypad
 
 - Right hand: 7 8 9 / 4 5 6 / 1 2 3, . below 2, 0 on the right outer thumb, plus − + / * and = (Shift does nothing on it, as on the Symbol layer). Enter is Base's Enter, which shows through on the right middle thumb.
-- Left hand: Home ↑ End PgUp / ← ↓ → PgDn, Tab, and undo, redo, cut, copy, paste, paste-and-match-style.
-- F1–F10 on the number row, F11 and F12 on the right outer column. Num Lock on the left lower-row outer key.
+- Left hand: empty, apart from the lock key and the held Backspace thumb.
+
+### Function
+
+Hold Tab (right lower-row inner key). The F-keys sit on the left hand like the Keypad's numbers, on the same fingers (middle, index, inner index) and in reading order, with F10–F12 down the pinky column:
+
+```
+          pinky  ring  middle  index  inner
+top:      F10    —     F7      F8     F9
+home:     F11    —     F4      F5     F6
+bottom:   F12    —     F1      F2     F3
+```
+
+Lock on the left outer home-row key; everything else is empty.
 
 ### Mouse
 
 - The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
-- Clicks on the thumbs and right pinky; back and forward buttons; hold a home-row key for slow, fast or warp speed; sticky modifiers on the right top row; cut, copy and paste on the left lower row.
+- Clicks on the thumbs (not the inner ones) and right pinky; back and forward buttons; hold a home-row key for slow, fast or warp speed; sticky modifiers on the right top row; cut, copy and paste on the left lower row.
 
 ### Combos (on Base)
 
@@ -104,7 +118,7 @@ Drawn in `keymap-drawer/combos.svg`.
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = . and Num Lock). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = .). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -117,6 +131,7 @@ Derived from the changes below; new changes should follow them, or update them.
 
 1. **Backspace and Space live on the home thumbs.** The outer thumb key on each hand is where the thumb rests; Backspace is always on the left one and Space on the right one. Rearranging other thumb keys never moves them. (31)
 2. **Reach decides placement.** The three outer keys of each thumb row (outer thumb, middle thumb, lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; fill them first and the inner thumb last. The four corner keys are hard to reach, so they stay empty, except for a rarely used, destructive key where a hard reach guards against accidents (BT clear all on Magic). (Changes 6, 23, 37)
+   - **For now, never use the inner thumb keys.** I'm trying a three-thumb-key layout (outer thumb, middle thumb, lower-row inner key on each hand) to see if it works, so nothing goes on the inner thumbs on any layer until I say otherwise. (42)
 3. **Remove what isn't used.** Delete keys, layers and features I don't use rather than keep them just in case: the Cursor layer, lighting effects, hue and saturation keys, Home and End, Gaming's right half. (4, 10, 14, 18, 19)
 4. **One place for each thing.** Don't duplicate a key on the same layer or across Base without a reason: Tab only on the thumb, one 0 on Keypad and Enter only on its thumb, and Shift doesn't reach symbols that already have their own key on the Symbol layer. (13, 21, 25)
 5. **One way to do each thing.** Locking a layer is always the same key (left outer home-row key while holding the layer); returning to Base is always Magic + the same key. (16)
@@ -172,10 +187,11 @@ In order. PR numbers are in this repo.
 39. **Base symbols bright orange (#9).** The slate colour was too close to the gray of unused keys, so Base's symbols are now a bright orange.
 40. **No Enter on Keypad (#9).** The Enter next to 3 went: the right middle thumb is transparent on Keypad, so Base's Enter already works there. It sends Enter rather than the numpad's Enter, which macOS apps treat the same.
 41. **Esc counts as a thumb key in the drawings (#9).** The lower-row inner key (4th from the inner end) is a thumb key, so on Base Esc is pink like the other thumb keys instead of modifier blue, matching Tab on the right.
+42. **Function layer on the left, held from Tab; Keypad's left half emptied; no inner thumbs (#9).** The F-keys moved off Keypad to their own Function layer (with its own Hold and Lock flag layers), held from Tab, the right lower-row inner key (`thumb_v2_TKZ`: tap Tab, hold Function). They sit on the left hand like the Keypad's numbers, in reading order, with F10–F12 down the pinky column. Keypad lost everything on the left hand (navigation, ⌘Z/X/C/V shortcuts, Tab, Num Lock, F1–F5), so it is only the number pad; because its left middle thumb is no longer transparent, Magic + Tab no longer leaves a locked Keypad, so tap Lock again instead. To try a three-thumb-key layout, the inner thumbs stay empty on every layer: Mouse's back button and left click on the inner thumbs went (both are also elsewhere on the layer). Gaming still has Esc on its left inner thumb; it can't be reached for now.
 
 ## Open questions
 
-None right now.
+- Gaming has Esc on its left inner thumb, against the no-inner-thumbs trial. Move it when Gaming comes back.
 
 ## External references
 

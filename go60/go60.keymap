@@ -166,6 +166,9 @@
 #define LAYER_SymbolLock 14
 #define LAYER_KeypadLock 15
 #define LAYER_MouseLock 16
+#define LAYER_Function 17
+#define LAYER_FunctionHold 18
+#define LAYER_FunctionLock 19
 
 /* To deal with the situation where there is no Lower layer, to keep &lower happy */
 #ifndef LAYER_Lower
@@ -674,7 +677,7 @@
     keymap {
         compatible = "zmk,keymap";
 
-        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Left, inside out: inner thumb empty, launcher (Cmd + Space, Vicinae; hold: Magic), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: Keypad; Backspace is always here), Esc on the lower-row inner key (hold: Hyper). Lower row: Tab under M; ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers; no Home or End (Cmd + ← / → on macOS). The four corner keys are unused on every layer except Gaming's left side. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
+        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Inner thumbs are unused for now, to try a three-thumb-key layout. Left, inside out: inner thumb empty, launcher (Cmd + Space, Vicinae; hold: Magic), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: Keypad; Backspace is always here), Esc on the lower-row inner key (hold: Hyper). Lower row: Tab under M (hold: Function); ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers; no Home or End (Cmd + ← / → on macOS). The four corner keys are unused on every layer except Gaming's left side. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
         // Inner right thumb (was Right Option, then Hyper): empty. Hyper (⌘⌃⌥⇧) for app and window hotkeys is held on the left Esc key (&esc_hyper).
         layer_HRM_macOS {
             bindings = <
@@ -682,8 +685,8 @@
               &kp EQUAL                           &kp Q                         &kp W                          &kp E                           &kp R   &kp T                                                                                                                                                          &kp Y                            &kp U                           &kp I                          &kp O                               &kp P          &kp BSLH
               &kp MINUS  &HRM_left_pinky_v1_TKZ LCTRL A  &HRM_left_ring_v1_TKZ LALT S  &HRM_left_middy_v1_TKZ LGUI D  &HRM_left_index_v1_TKZ LSHFT F   &kp G                                                                                                                                                          &kp H  &HRM_right_index_v1_TKZ RSHFT J  &HRM_right_middy_v1_TKZ RGUI K  &HRM_right_ring_v1_TKZ RALT L  &HRM_right_pinky_v1_TKZ RCTRL SEMI           &kp SQT
  &none                           &kp Z                         &kp X                          &kp C                           &kp V   &kp B                                                                                                                                                          &kp N                            &kp M                       &kp COMMA                        &kp DOT                            &kp FSLH  &none
-                                                                           &kp LEFT                       &kp RIGHT                       &esc_hyper 0 ESC                                                                                                                                                                                                  &kp TAB                        &kp UP                        &kp DOWN
-                                                                                                                                                            &thumb_bspc LAYER_KeypadHold 0                         &thumb_v2_TKZ LAYER_Magic LG(SPACE)  &none  &none         &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolHold SPACE
+                                                                           &kp LEFT                       &kp RIGHT                       &esc_hyper 0 ESC                                                                                                                                                                                                  &thumb_v2_TKZ LAYER_FunctionHold TAB                        &kp UP                        &kp DOWN
+                                                                                                                                                            &thumb_bspc LAYER_KeypadHold 0                         &thumb_v2_TKZ LAYER_Magic LG(SPACE)  &none                   &none         &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolHold SPACE
             >;
         };
 
@@ -733,14 +736,15 @@
             >;
         };
 
+        // Keypad layer (hold Backspace, the left home thumb): right hand only, 7 8 9 / 4 5 6 / 1 2 3 with − + on the ring column, ÷ × = on the pinky column, . below 2 and 0 on the right outer thumb; Enter shows through from Base on the right middle thumb. The left hand is empty apart from the lock key and the held Backspace thumb.
         layer_Keypad {
             bindings = <
-                &none         &kp F1     &kp F2     &kp F3     &kp F4         &kp F5                                                        &kp F6     &kp F7      &kp F8        &kp F9          &kp F10              &none
-              &kp TAB          &none   &kp HOME     &kp UP    &kp END      &kp PG_UP                                                     &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp KP_MINUS     &kp KP_SLASH              &kp F11
-              &tog LAYER_KeypadLock  &kp LG(LS(Z))   &kp LEFT   &kp DOWN  &kp RIGHT      &kp PG_DN                                                     &kp KP_N4  &kp KP_N5   &kp KP_N6   &kp KP_PLUS  &kp KP_MULTIPLY           &kp F12
- &none      &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LS(LG(V))                                                     &kp KP_N1  &kp KP_N2   &kp KP_N3  &none               &ns_equal    &none
-                                          &kp KP_NUM     &trans     &trans                                                                               &none  &kp KP_DOT  &none
-                                                                                       &trans  &trans  &trans  &trans  &trans  &kp KP_N0
+                &none         &none      &none      &none      &none          &none                                                         &none      &none       &none         &none           &none                &none
+              &none            &none   &none        &none     &none        &none                                                         &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp KP_MINUS     &kp KP_SLASH              &none
+              &tog LAYER_KeypadLock  &none           &none      &none     &none          &none                                                         &kp KP_N4  &kp KP_N5   &kp KP_N6   &kp KP_PLUS  &kp KP_MULTIPLY           &none
+ &none      &none      &none      &none      &none      &none                                                             &kp KP_N1  &kp KP_N2   &kp KP_N3  &none               &ns_equal    &none
+                                          &none          &none      &none                                                                                &none  &kp KP_DOT  &none
+                                                                                       &trans  &none   &none   &trans  &trans  &kp KP_N0
             >;
         };
 
@@ -751,7 +755,7 @@
   &tog LAYER_MouseLock    &msc SCRL_UP       &mmv MOVE_LEFT       &mmv MOVE_DOWN      &mmv MOVE_RIGHT    &msc SCRL_UP                                                                            &msc SCRL_UP  &mo LAYER_MouseFast  &mo LAYER_MouseWarp  &mo LAYER_MouseSlow  &mkp LCLK  &mkp MB4
   &none  &msc SCRL_DOWN  &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &msc SCRL_DOWN                                                                          &msc SCRL_DOWN       &msc SCRL_LEFT         &mmv MOVE_UP      &msc SCRL_RIGHT  &mkp RCLK  &none
                                    &kp LG(X)            &kp LG(C)            &kp LG(V)                                                                                                               &mmv MOVE_LEFT       &mmv MOVE_DOWN      &mmv MOVE_RIGHT
-                                                                                                        &mkp LCLK  &mkp RCLK  &mkp MB4  &mkp LCLK  &trans  &mkp RCLK
+                                                                                                        &mkp LCLK  &mkp RCLK  &none     &none      &trans  &mkp RCLK
             >;
         };
 
@@ -856,6 +860,40 @@
         };
         // Flag layer (all transparent): turns on Mouse through the conditional layers below.
         layer_MouseLock {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        // Function layer (hold Tab, the right lower-row inner key): F-keys on the left hand, laid out like the Keypad's numbers on the same fingers (middle, index, inner index) and in reading order, F7 F8 F9 / F4 F5 F6 / F1 F2 F3, with F10 F11 F12 down the pinky column (Q A Z on Base). Lock on the left outer home-row key, as on every lockable layer.
+        layer_Function {
+            bindings = <
+  &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none
+  &none      &kp F10      &none      &kp F7      &kp F8      &kp F9      &none      &none      &none      &none      &none      &none
+  &tog LAYER_FunctionLock  &kp F11      &none      &kp F4      &kp F5      &kp F6      &none      &none      &none      &none      &none      &none
+  &none      &kp F12      &none      &kp F1      &kp F2      &kp F3      &none      &none      &none      &none      &none      &none
+  &none      &none      &none      &trans      &none      &none
+  &none      &none      &none      &none      &none      &none
+            >;
+        };
+        // Flag layer (all transparent): turns on Function through the conditional layers below.
+        layer_FunctionHold {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+        // Flag layer (all transparent): turns on Function through the conditional layers below.
+        layer_FunctionLock {
             bindings = <
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
@@ -1004,7 +1042,7 @@
     };
 };
 
-// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Keypad and Mouse are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again, or Magic + Space, to unlock.
+// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Keypad, Mouse and Function are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again, or Magic + Space, to unlock.
 / {
     conditional_layers {
         compatible = "zmk,conditional-layers";
@@ -1014,5 +1052,7 @@
         keypad_lock { if-layers = <LAYER_KeypadLock>; then-layer = <LAYER_Keypad>; };
         mouse_hold { if-layers = <LAYER_MouseHold>; then-layer = <LAYER_Mouse>; };
         mouse_lock { if-layers = <LAYER_MouseLock>; then-layer = <LAYER_Mouse>; };
+        function_hold { if-layers = <LAYER_FunctionHold>; then-layer = <LAYER_Function>; };
+        function_lock { if-layers = <LAYER_FunctionLock>; then-layer = <LAYER_Function>; };
     };
 };
