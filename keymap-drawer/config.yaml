@@ -298,6 +298,8 @@ draw_config:
     rect.key.arith { fill: #acdc8c; }
     /* Keypad: every non-number numpad key shares the operator colour, including = (the Symbol layer's Shift-less =, pink there) */
     g.layer-Keypad rect.key.cmp { fill: #acdc8c; }
+    /* Base: every mapped thumb key shares the text-key pink, so the Launcher/Magic thumb isn't salmon there */
+    g.layer-HRM_macOS g.keypos-55 rect.key { fill: #f9cdec; }
     rect.key.bracket { fill: #ffcc55; }
     rect.key.punct { fill: #a9c1e8; }
   # Keycap look (a darker rim around a raised top), like the keyboard-layout-editor drawings in Miryoku and Getreuer
