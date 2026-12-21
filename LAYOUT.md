@@ -12,11 +12,11 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 |---|---|---|
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
-| Keypad | Hold Esc (left outer thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
+| Keypad | Hold Esc (left lower-row inner key) | Number pad on the right hand, navigation and editing on the left, F-keys |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Typing | Magic + the left lower-row inner key | Base without home-row mods |
-| Autoshift | Magic + the left outer thumb (Esc on Base) | Tap a key for it, hold it for its shifted character |
+| Autoshift | Magic + the left home thumb (Backspace on Base) | Tap a key for it, hold it for its shifted character |
 | Gaming | Combo: B + the left inner thumb; the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
@@ -26,15 +26,17 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 | Layer | From Base | Back to Base |
 |---|---|---|
 | Symbol | Hold Space (right outer thumb) | Let go. If locked: tap Lock again |
-| Keypad | Hold Esc (left outer thumb) | Let go. If locked: tap Lock again, or Magic + Tab |
+| Keypad | Hold Esc (left lower-row inner key) | Let go. If locked: tap Lock again, or Magic + Tab |
 | Mouse | Hold Enter (right middle thumb), or touch a touchpad (on for 250 ms after the last touch) | Let go / stop touching. If locked: tap Lock again |
 | MouseSlow/Fast/Warp | Hold a home-row key while on Mouse | Let go |
 | Magic | Hold Launcher (left middle thumb) | Let go |
-| Typing | Magic + Backspace's key (left lower-row inner key) | Magic + Tab |
-| Autoshift | Magic + Esc's key (left outer thumb) | Magic + Tab |
+| Typing | Magic + Esc's key (left lower-row inner key) | Magic + Tab |
+| Autoshift | Magic + Backspace's key (left home thumb) | Magic + Tab |
 | Gaming | B + left inner thumb (also from Typing and Autoshift) | Right outer thumb (Space's key on Base) |
 
 Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base, Typing, Autoshift and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Shift), so those have their own way back.
+
+**Home thumb:** the outer thumb key on each hand (third from the inner end of the thumb row) is the home thumb, where the thumb rests: Backspace on the left, Space on the right. Backspace always stays on the left home thumb.
 
 **Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys come last. A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
 
@@ -45,7 +47,7 @@ Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mous
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the four corner keys.
-- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Esc on the outer thumb (hold: Keypad), Backspace on the lower-row inner key (Shift + Backspace = Delete). The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
+- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete), Esc on the lower-row inner key (hold: Keypad). Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
 - Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
 
 ### Symbol
@@ -99,9 +101,9 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 | 0 + top-right corner | F12 |
 | M + Tab (the key below M) | One-shot Hyper |
 | , + the key below it (↑) | One-shot Meh |
-| Both outer thumbs (Esc + Space) | Caps Lock |
+| Both home thumbs (Backspace + Space) | Caps Lock |
 | V + the left inner thumb | Ctrl-Tab switcher |
-| Esc (left outer thumb) + B | Cmd-Tab switcher |
+| Backspace (left home thumb) + B | Cmd-Tab switcher |
 | B + the left inner thumb | Gaming on |
 
 ### Drawing colours
@@ -117,16 +119,17 @@ Gray: unmapped. Yellow: numbers. Green: arithmetic (− + × ÷ on Keypad, - + *
 
 Derived from the changes below; new changes should follow them, or update them.
 
-1. **Reach decides placement.** The three outer keys of each thumb row (outer thumb, middle thumb, lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; fill them first and the inner thumb last. The four corner keys are hard to reach, so they stay empty. (Changes 6, 23)
-2. **Remove what isn't used.** Delete keys, layers and features I don't use rather than keep them just in case: the Cursor layer, lighting effects, hue and saturation keys, Home and End, Gaming's right half. (4, 10, 14, 18, 19)
-3. **One place for each thing.** Don't duplicate a key on the same layer or across Base without a reason: Tab only on the thumb, one 0 and one Enter on Keypad, and Shift doesn't reach symbols that already have their own key on the Symbol layer. (13, 21, 25)
-4. **One way to do each thing.** Locking a layer is always the same key (left outer home-row key while holding the layer); returning to Base is always Magic + the same key. (16)
-5. **Group by concept, mirror what I know.** Related keys sit together and follow familiar patterns: media mirrors the arrow keys, Bluetooth keys are together on one row, F-keys sit over the numbers, navigation and editing on the left of Keypad with the numbers on the right. (8, 12, 15)
-6. **Follow proven designs.** Borrow from established layouts (TailorKey, Getreuer's symbol layer, Miryoku's media layer, Sunaku's home-row mods) instead of inventing, and note the source. (7, 15)
-7. **macOS first.** Use macOS conventions (Cmd + arrows instead of Home/End, Cmd + Space for the launcher) until Windows or NixOS support is worth the work.
-8. **Comfortable defaults.** Fast actions shouldn't be twitchy: slow scrolling by default, dim red backlight at startup. (2, 10)
-9. **Drawings show what I think, not what the firmware calls it.** Label keys as I conceptualise them (⌘C, not Cmd+C or a clipboard icon), use icons where they're clearer than words (volume, media, brightness, operators), drop clutter (no "KP"), show what Shift does, gray out unmapped keys and colour groups of keys. (24, 26)
-10. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
+1. **Backspace and Space live on the home thumbs.** The outer thumb key on each hand is where the thumb rests; Backspace is always on the left one and Space on the right one. Rearranging other thumb keys never moves them. (31)
+2. **Reach decides placement.** The three outer keys of each thumb row (outer thumb, middle thumb, lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; fill them first and the inner thumb last. The four corner keys are hard to reach, so they stay empty. (Changes 6, 23)
+3. **Remove what isn't used.** Delete keys, layers and features I don't use rather than keep them just in case: the Cursor layer, lighting effects, hue and saturation keys, Home and End, Gaming's right half. (4, 10, 14, 18, 19)
+4. **One place for each thing.** Don't duplicate a key on the same layer or across Base without a reason: Tab only on the thumb, one 0 and one Enter on Keypad, and Shift doesn't reach symbols that already have their own key on the Symbol layer. (13, 21, 25)
+5. **One way to do each thing.** Locking a layer is always the same key (left outer home-row key while holding the layer); returning to Base is always Magic + the same key. (16)
+6. **Group by concept, mirror what I know.** Related keys sit together and follow familiar patterns: media mirrors the arrow keys, Bluetooth keys are together on one row, F-keys sit over the numbers, navigation and editing on the left of Keypad with the numbers on the right. (8, 12, 15)
+7. **Follow proven designs.** Borrow from established layouts (TailorKey, Getreuer's symbol layer, Miryoku's media layer, Sunaku's home-row mods) instead of inventing, and note the source. (7, 15)
+8. **macOS first.** Use macOS conventions (Cmd + arrows instead of Home/End, Cmd + Space for the launcher) until Windows or NixOS support is worth the work.
+9. **Comfortable defaults.** Fast actions shouldn't be twitchy: slow scrolling by default, dim red backlight at startup. (2, 10)
+10. **Drawings show what I think, not what the firmware calls it.** Label keys as I conceptualise them (⌘C, not Cmd+C or a clipboard icon), use icons where they're clearer than words (volume, media, brightness, operators), drop clutter (no "KP"), show what Shift does, gray out unmapped keys and colour groups of keys. (24, 26)
+11. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 
 ## Changes from TailorKey, and why
 
@@ -162,6 +165,7 @@ In order. PR numbers are in this repo.
 28. **Keypad `=` ignores Shift (#9).** It uses the Symbol layer's Shift-less `=`, so it is drawn without `+`. The numpad's own `=` keycode was not used: ZMK lists it as unsupported on Windows and unknown on macOS.
 29. **Drawings coloured like Getreuer's, drawn as keycaps (#9).** Symbol layer groups take Getreuer's colours (comparisons, arithmetic, brackets, , and .), and Keypad's operators share the arithmetic colour. keymap-drawer's `draw_key_sides` draws a keycap rim, close to the keyboard-layout-editor look of Getreuer's and Miryoku's drawings, while still being generated from the keymap. A CSS rule in the same file moves a key's shifted and tap legends down together so the pair is centred on the keycap top.
 30. **Gaming: Shift on a thumb, Ctrl for G, one key back to Base (#9).** Shift moved from the pinky home key to the middle thumb, and Ctrl replaced G on the lower-row inner key, so the thumbs carry Space, Shift and Esc and the pinky key is empty. The right outer thumb (the right hand's home thumb) is `&to` Base, so leaving Gaming is one key and always lands on Base. The V + G combo that turned Gaming off went: with G now Ctrl, V + Ctrl could fire it in a game.
+31. **Backspace back on the left home thumb (#9).** Change 23 moved it to the lower-row inner key, which was not asked for: Backspace always belongs on the left home thumb (the outer thumb). It swapped back with Esc (hold: Keypad), which now sits on the lower-row inner key. Caps Lock is Backspace + Space again and Cmd-Tab is Backspace + B. On Keypad, the home thumb now passes Backspace through.
 
 ## Open questions
 
