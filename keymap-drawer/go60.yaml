@@ -565,7 +565,7 @@ layers:
   - BT CLR
   - ''
   - Boot-loader
-  - RGB SPI
+  - ''
   - RGB SAI
   - RGB HUI
   - RGB BRI
@@ -577,11 +577,11 @@ layers:
   - ''
   - Boot-loader
   - Reset
-  - RGB SPD
+  - ''
   - RGB SAD
   - RGB HUD
   - RGB BRD
-  - RGB EFF
+  - ''
   - ''
   - Prev
   - Play
