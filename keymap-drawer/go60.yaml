@@ -331,7 +331,7 @@ layers:
   - $$mdi:division$$
   - F11
   - {t: Lock, s: Keypad}
-  - $$mdi:redo$$
+  - ⇧⌘Z
   - ←
   - ↓
   - →
@@ -343,11 +343,11 @@ layers:
   - $$mdi:multiplication$$
   - F12
   - ''
-  - $$mdi:undo$$
-  - $$mdi:content-cut$$
-  - $$mdi:content-copy$$
-  - $$mdi:content-paste$$
-  - {t: '$$mdi:content-paste$$', s: Shift}
+  - ⌘Z
+  - ⌘X
+  - ⌘C
+  - ⌘V
+  - ⇧⌘V
   - '1'
   - '2'
   - '3'
@@ -415,9 +415,9 @@ layers:
   - Scroll →
   - R click
   - ''
-  - $$mdi:content-cut$$
-  - $$mdi:content-copy$$
-  - $$mdi:content-paste$$
+  - ⌘X
+  - ⌘C
+  - ⌘V
   - Mouse ←
   - Mouse ↓
   - Mouse →

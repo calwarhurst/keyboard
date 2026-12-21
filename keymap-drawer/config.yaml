@@ -195,7 +195,7 @@ parse_config:
     "LS(COMMA)": "<"
     "LS(DOT)": ">"
     "LS(FSLH)": "?"
-    # Keypad layer: numbers without the "KP" prefix, operators and edit shortcuts as icons
+    # Keypad layer: numbers without the "KP" prefix, operators as icons; edit shortcuts as the Mac menu writes them (⌘C)
     KP_N0: "0"
     KP_N1: "1"
     KP_N2: "2"
@@ -215,12 +215,12 @@ parse_config:
     KP_ENTER: "$$mdi:keyboard-return$$"
     PG_UP: "PgUp"
     PG_DN: "PgDn"
-    "LG(Z)": "$$mdi:undo$$"
-    "LG(LS(Z))": "$$mdi:redo$$"
-    "LG(X)": "$$mdi:content-cut$$"
-    "LG(C)": "$$mdi:content-copy$$"
-    "LG(V)": "$$mdi:content-paste$$"
-    "LS(LG(V))": {t: "$$mdi:content-paste$$", s: "Shift"}
+    "LG(Z)": "⌘Z"
+    "LG(LS(Z))": "⇧⌘Z"
+    "LG(X)": "⌘X"
+    "LG(C)": "⌘C"
+    "LG(V)": "⌘V"
+    "LS(LG(V))": "⇧⌘V"
     LSHFT: "Shift"
     RSHFT: "Shift"
     LCTRL: "Ctrl"
