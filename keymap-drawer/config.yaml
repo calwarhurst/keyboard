@@ -14,14 +14,14 @@ parse_config:
     "&bspc_del": {t: "Bksp", s: "Del", type: edit}
     # Symbol layer keys that ignore Shift: no Shift label
     "&ns_grave": "`"
-    "&ns_minus": "-"
-    "&ns_fslh": "/"
-    "&ns_equal": "="
+    "&ns_minus": {t: "-", type: arith}
+    "&ns_fslh": {t: "/", type: arith}
+    "&ns_equal": {t: "=", type: cmp}
     "&ns_semi": ";"
-    "&ns_lbkt": "["
-    "&ns_rbkt": "]"
-    "&ns_comma": ","
-    "&ns_dot": "."
+    "&ns_lbkt": {t: "[", type: bracket}
+    "&ns_rbkt": {t: "]", type: bracket}
+    "&ns_comma": {t: ",", type: punct}
+    "&ns_dot": {t: ".", type: punct}
     "&ns_sqt": "'"
     "&ns_bslh": "\\"
     "&bt_m_0": {t: "BT 0", s: "clear", type: system}
@@ -29,7 +29,8 @@ parse_config:
     "&bt_m_2": {t: "BT 2", s: "clear", type: system}
     "&bt_m_3": {t: "BT 3", s: "clear", type: system}
     "&out_m": {t: "USB/BT", s: "USB", type: system}
-    "&rgb_bri_m": {t: "$$kbd_up$$", s: "$$kbd_dn$$", type: media}
+    "&rgb_ug RGB_BRI": {t: "$$kbd_up$$", type: media}
+    "&rgb_ug RGB_BRD": {t: "$$kbd_dn$$", type: media}
     "&rgb_ug RGB_TOG": {t: "$$kbd_up$$", h: "on/off", type: media}
     "&to LAYER_Autoshift": {t: "Autoshift", s: "lock", type: layer}
     "&hyper_sticky": {t: "Hyper", h: "one-shot", type: mod}
@@ -150,26 +151,26 @@ parse_config:
     N0: {t: "0", s: ")", type: num}
     # Named symbol keycodes (Symbol layer); unshifted symbols carry their Shift symbol as s
     QMARK: "?"
-    EXCL: '!'
+    EXCL: {t: '!', type: cmp}
     AT: '@'
     HASH: '#'
     DLLR: '$'
     PRCNT: '%'
     CARET: '^'
     AMPS: '&'
-    STAR: '*'
-    LPAR: '('
-    RPAR: ')'
+    STAR: {t: '*', type: arith}
+    LPAR: {t: '(', type: bracket}
+    RPAR: {t: ')', type: bracket}
     UNDER: '_'
-    PLUS: '+'
-    LBRC: '{'
-    RBRC: '}'
+    PLUS: {t: '+', type: arith}
+    LBRC: {t: '{', type: bracket}
+    RBRC: {t: '}', type: bracket}
     PIPE: '|'
     TILDE: '~'
     COLON: ':'
     DQT: '"'
-    LT: '<'
-    GT: '>'
+    LT: {t: '<', type: cmp}
+    GT: {t: '>', type: cmp}
     EQUAL: {t: "=", s: "+"}
     MINUS: {t: "-", s: "_"}
     BSLH: {t: "\\", s: "|"}
@@ -229,10 +230,10 @@ parse_config:
     KP_N9: {t: "9", type: num}
     KP_DOT: {t: ".", type: num}
     KP_NUM: {t: "Num Lock", type: num}
-    KP_PLUS: {t: "$$mdi:plus$$", type: num}
-    KP_MINUS: {t: "$$mdi:minus$$", type: num}
-    KP_MULTIPLY: {t: "$$mdi:multiplication$$", type: num}
-    KP_SLASH: {t: "$$mdi:division$$", type: num}
+    KP_PLUS: {t: "$$mdi:plus$$", type: arith}
+    KP_MINUS: {t: "$$mdi:minus$$", type: arith}
+    KP_MULTIPLY: {t: "$$mdi:multiplication$$", type: arith}
+    KP_SLASH: {t: "$$mdi:division$$", type: arith}
     KP_ENTER: {t: "$$mdi:keyboard-return$$", type: num}
     PG_UP: {t: "PgUp", type: nav}
     PG_DN: {t: "PgDn", type: nav}
@@ -285,6 +286,13 @@ draw_config:
     rect.key.media { fill: #c4eeee; }
     rect.key.system { fill: #e6d3c0; }
     rect.key.mouse { fill: #e7f2b8; }
+    /* Symbol groups after Getreuer's symbol layer drawing: comparisons, arithmetic (also the numpad operators), brackets, , and . */
+    rect.key.cmp { fill: #eeb0dc; }
+    rect.key.arith { fill: #acdc8c; }
+    rect.key.bracket { fill: #ffcc55; }
+    rect.key.punct { fill: #a9c1e8; }
+  # Keycap look (a darker rim around a raised top), like the keyboard-layout-editor drawings in Miryoku and Getreuer
+  draw_key_sides: true
   glyph_tap_size: 26
   glyph_shifted_size: 14
   key_w: 64

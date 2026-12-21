@@ -198,38 +198,38 @@ layers:
   - {type: none}
   - {type: none}
   - '`'
-  - <
-  - '>'
-  - '-'
+  - {t: <, type: cmp}
+  - {t: '>', type: cmp}
+  - {t: '-', type: arith}
   - '|'
   - ^
-  - '{'
-  - '}'
+  - {t: '{', type: bracket}
+  - {t: '}', type: bracket}
   - $
   - {type: none}
   - {type: none}
   - {t: Lock, s: Symbol, type: layer}
-  - '!'
-  - '*'
-  - /
-  - '='
+  - {t: '!', type: cmp}
+  - {t: '*', type: arith}
+  - {t: /, type: arith}
+  - {t: '=', type: cmp}
   - '&'
   - '#'
-  - (
-  - )
+  - {t: (, type: bracket}
+  - {t: ), type: bracket}
   - ;
   - '"'
   - {type: none}
   - {type: none}
   - '~'
-  - +
-  - '['
-  - ']'
+  - {t: +, type: arith}
+  - {t: '[', type: bracket}
+  - {t: ']', type: bracket}
   - '%'
   - '@'
   - ':'
-  - ','
-  - .
+  - {t: ',', type: punct}
+  - {t: ., type: punct}
   - ''''
   - {type: none}
   - {type: none}
@@ -327,8 +327,8 @@ layers:
   - {t: '7', type: num}
   - {t: '8', type: num}
   - {t: '9', type: num}
-  - {t: '$$mdi:minus$$', type: num}
-  - {t: '$$mdi:division$$', type: num}
+  - {t: '$$mdi:minus$$', type: arith}
+  - {t: '$$mdi:division$$', type: arith}
   - {t: F11, type: fn}
   - {t: Lock, s: Keypad, type: layer}
   - {t: ⇧⌘Z, type: edit}
@@ -339,8 +339,8 @@ layers:
   - {t: '4', type: num}
   - {t: '5', type: num}
   - {t: '6', type: num}
-  - {t: '$$mdi:plus$$', type: num}
-  - {t: '$$mdi:multiplication$$', type: num}
+  - {t: '$$mdi:plus$$', type: arith}
+  - {t: '$$mdi:multiplication$$', type: arith}
   - {t: F12, type: fn}
   - {type: none}
   - {t: ⌘Z, type: edit}
@@ -352,7 +352,7 @@ layers:
   - {t: '2', type: num}
   - {t: '3', type: num}
   - {t: '$$mdi:keyboard-return$$', type: num}
-  - {t: '=', s: +}
+  - {t: '=', type: cmp}
   - {type: none}
   - {t: Num Lock, type: num}
   - {t: ▽, type: trans}
@@ -629,11 +629,11 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: $$kbd_up$$, h: on/off, type: media}
   - {type: none}
+  - {t: $$kbd_dn$$, type: media}
   - {t: $$bright_dn$$, type: media}
   - {t: $$bright_up$$, type: media}
-  - {t: $$kbd_up$$, s: $$kbd_dn$$, type: media}
+  - {t: $$kbd_up$$, type: media}
   - {t: Boot-loader, type: system}
   - {t: Reset, type: system}
   - {t: Ctrl, type: mod}
@@ -641,7 +641,7 @@ layers:
   - {t: Cmd, type: mod}
   - {t: Shift, type: mod}
   - {type: none}
-  - {type: none}
+  - {t: $$kbd_up$$, h: on/off, type: media}
   - {t: '$$mdi:skip-previous$$', type: media}
   - {t: '$$mdi:volume-minus$$', type: media}
   - {t: '$$mdi:volume-plus$$', type: media}

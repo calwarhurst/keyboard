@@ -923,7 +923,7 @@
                 &none         &kp F1     &kp F2     &kp F3     &kp F4         &kp F5                                                        &kp F6     &kp F7      &kp F8        &kp F9          &kp F10              &none
               &kp TAB          &none   &kp HOME     &kp UP    &kp END      &kp PG_UP                                                     &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp KP_MINUS     &kp KP_SLASH              &kp F11
               &tog LAYER_KeypadLock  &kp LG(LS(Z))   &kp LEFT   &kp DOWN  &kp RIGHT      &kp PG_DN                                                     &kp KP_N4  &kp KP_N5   &kp KP_N6   &kp KP_PLUS  &kp KP_MULTIPLY           &kp F12
- &none      &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LS(LG(V))                                                     &kp KP_N1  &kp KP_N2   &kp KP_N3  &kp KP_ENTER        &kp EQUAL  &none
+ &none      &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LS(LG(V))                                                     &kp KP_N1  &kp KP_N2   &kp KP_N3  &kp KP_ENTER        &ns_equal    &none
                                           &kp KP_NUM     &trans     &trans                                                                               &none  &kp KP_DOT  &none
                                                                                        &none  &trans  &trans  &trans  &trans  &kp KP_N0
             >;
@@ -973,12 +973,12 @@
             >;
         };
 
-        // Magic layer (hold the left middle thumb, the launcher key), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight on/off on the inner column, screen brightness − / + on middle / ring, backlight brightness on pinky (Shift: lower). Right primary thumb keys, inside out: mute, play/pause, base (on the lower-row key under M, Tab on Base); the inner thumb is empty. Left: Ctrl Opt Cmd Shift on the home row for the Shift actions, Autoshift on the outer thumb, Typing and BT Clear All on the lower row. Bootloader and reset on each half's outer column.
+        // Magic layer (hold the left middle thumb, the launcher key), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight brightness − on index, screen brightness − / + on middle / ring, backlight brightness + on pinky. Backlight on/off on the home row's inner column. Right primary thumb keys, inside out: mute, play/pause, base (on the lower-row key under M, Tab on Base); the inner thumb is empty. Left: Ctrl Opt Cmd Shift on the home row for the Shift actions, Autoshift on the outer thumb, Typing and BT Clear All on the lower row. Bootloader and reset on each half's outer column.
         layer_Magic {
             bindings = <
   &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none
-  &bootloader           &none                 &none                 &none                 &none                 &none                 &rgb_ug RGB_TOG       &none                 &kp C_BRI_DN          &kp C_BRI_UP          &rgb_bri_m            &bootloader
-  &sys_reset            &kp LCTRL             &kp LALT              &kp LGUI              &kp LSHFT             &none                 &none                 &kp C_PREV            &kp C_VOL_DN          &kp C_VOL_UP          &kp C_NEXT            &sys_reset
+  &bootloader           &none                 &none                 &none                 &none                 &none                 &none       &rgb_ug RGB_BRD                 &kp C_BRI_DN          &kp C_BRI_UP          &rgb_ug RGB_BRI            &bootloader
+  &sys_reset            &kp LCTRL             &kp LALT              &kp LGUI              &kp LSHFT             &none                 &rgb_ug RGB_TOG                 &kp C_PREV            &kp C_VOL_DN          &kp C_VOL_UP          &kp C_NEXT            &sys_reset
   &none                 &none                 &none                 &none                 &none                 &none                 &out_m                &bt_m_0               &bt_m_1               &bt_m_2               &bt_m_3               &none
   &none                 &bt BT_CLR_ALL        &to LAYER_Typing      &to LAYER_HRM_macOS                 &none                 &none
   &to LAYER_Autoshift   &none                 &none                 &none            &kp C_MUTE              &kp C_PP
@@ -1113,13 +1113,6 @@
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&out OUT_TOG>, <&out OUT_USB>;
-            mods = <(MOD_LSFT|MOD_RSFT)>;
-        };
-        // Backlight brightness: tap raises it, Shift + tap lowers it
-        rgb_bri_m: rgb_bri_m {
-            compatible = "zmk,behavior-mod-morph";
-            #binding-cells = <0>;
-            bindings = <&rgb_ug RGB_BRI>, <&rgb_ug RGB_BRD>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
     };

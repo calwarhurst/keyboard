@@ -55,8 +55,8 @@ Right hand after [Miryoku's media layer](https://github.com/manna-harbour/miryok
 
 ```
           inner        index   middle    ring      pinky
-top:      Light on/off  —      Bright −  Bright +  Light + (Shift: −)
-home:     —            Prev    Vol −     Vol +     Next
+top:      —            Light −  Bright −  Bright +  Light +
+home:     Light on/off Prev     Vol −     Vol +     Next
 bottom:   USB/BT       BT 0    BT 1      BT 2      BT 3
 thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 ```
@@ -68,7 +68,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Keypad
 
-- Right hand: 7 8 9 / 4 5 6 / 1 2 3, . below 2, 0 on the right outer thumb, plus − + / * Enter (next to 3) and =.
+- Right hand: 7 8 9 / 4 5 6 / 1 2 3, . below 2, 0 on the right outer thumb, plus − + / * Enter (next to 3) and = (Shift does nothing on it, as on the Symbol layer).
 - Left hand: Home ↑ End PgUp / ← ↓ → PgDn, Tab, and undo, redo, cut, copy, paste, paste-and-match-style.
 - F1–F10 on the number row, F11 and F12 on the right outer column. Num Lock on the left lower-row outer key.
 
@@ -93,7 +93,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers and numpad operators. Lavender: F-keys. Green: navigation. Orange: editing (Backspace, ⌘Z/X/C/V). Blue: modifiers and Hyper. Pink: layer keys. Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. White: letters and symbols.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (− + × ÷ on Keypad, - + * / on Symbol). Lavender: F-keys. Mint: navigation. Orange: editing (Backspace, ⌘Z/X/C/V). Blue: modifiers and Hyper. Pink: layer keys. Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -145,6 +145,9 @@ In order. PR numbers are in this repo.
 24. **Keypad drawing (#9).** The keypad keys are drawn without the "KP" prefix, the operators (+ − × ÷) and Enter are drawn as icons, and the edit shortcuts are drawn the way the Mac menus write them (⌘Z ⇧⌘Z ⌘X ⌘C ⌘V ⇧⌘V), since that is how I think of them.
 25. **One 0 and one Enter on Keypad (#9).** TailorKey copied a real numpad: a second 0 under 1 (the wide 0 key) and a second Enter below the first (the tall Enter key). Only the thumb 0 and the Enter next to 3 are left.
 26. **Coloured drawings (#9).** Each key's colour shows its group: gray for unmapped keys, then numbers (and the numpad's operators), F-keys, navigation, editing, modifiers, layer keys, media and lighting, Bluetooth and system, and mouse. Letters and symbols stay white. The groups are set as a `type` on each label in `keymap-drawer/config.yaml`, coloured by `svg_extra_style`.
+27. **Backlight keys without Shift (#9).** Backlight brightness was one key with Shift for lower; it is now − on the index and + on the pinky around the screen brightness keys, and the backlight on/off key moved down to the home row. The `rgb_bri_m` mod-morph went.
+28. **Keypad `=` ignores Shift (#9).** It uses the Symbol layer's Shift-less `=`, so it is drawn without `+`. The numpad's own `=` keycode was not used: ZMK lists it as unsupported on Windows and unknown on macOS.
+29. **Drawings coloured like Getreuer's, drawn as keycaps (#9).** Symbol layer groups take Getreuer's colours (comparisons, arithmetic, brackets, , and .), and Keypad's operators share the arithmetic colour. keymap-drawer's `draw_key_sides` draws a keycap rim, close to the keyboard-layout-editor look of Getreuer's and Miryoku's drawings, while still being generated from the keymap.
 
 ## Open questions
 
@@ -159,4 +162,5 @@ Sources pointed to while designing the layout:
 - [Designing a symbol layer](https://getreuer.info/posts/keyboards/symbol-layer/index.html#some-existing-designs) by Pascal Getreuer: the Symbol layer
 - Sunaku's home-row mods (asked about in comparison with TailorKey's): [Home row mods](https://sunaku.github.io/home-row-mods.html)
 - [Miryoku media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media) by Manna Harbour: the Magic layer's right hand
+- [Miryoku layer drawings](https://github.com/manna-harbour/miryoku/tree/master/data/layers): hand-made in [keyboard-layout-editor](http://www.keyboard-layout-editor.com/) (`miryoku-kle-*.json`); Getreuer's look the same. The keycap style here imitates them
 - [MoErgo layout editor](https://my.moergo.com/): where the TailorKey export came from
