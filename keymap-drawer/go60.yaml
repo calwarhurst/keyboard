@@ -270,7 +270,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Shift, type: mod}
+  - {type: none}
   - A
   - S
   - D
@@ -295,16 +295,16 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - G
+  - {t: Ctrl, type: mod}
   - {type: none}
   - {type: none}
   - {type: none}
   - Space
-  - {t: Ctrl, type: mod}
+  - {t: Shift, type: mod}
   - Esc
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: Base, h: toggle, type: layer}
   Keypad:
   - {type: none}
   - {t: F1, type: fn}
@@ -1041,9 +1041,6 @@ combos:
 - p: [41, 56]
   k: {t: Gaming, h: toggle}
   l: [HRM_macOS, Autoshift, Typing]
-- p: [41, 50]
-  k: {t: Gaming, h: toggle}
-  l: [Gaming]
 - p: [1, 13]
   k: {t: F1, type: fn}
   l: [HRM_macOS, Typing, Autoshift]

@@ -714,19 +714,12 @@
     combos {
         compatible = "zmk,combos";
 
-        // Toggle the Gaming layer: B + the left inner thumb (empty on Base) turns it on; on the Gaming layer, V + G (the same B/V key + the lower-row inner key) turns it off.
+        // Gaming layer on: B + the left inner thumb (empty on Base). The Gaming layer's own right outer thumb key returns to Base.
         combo_gaming_layer_v1_TKZ {
             timeout-ms = <50>;
             key-positions = <POS_LH_C1R4 POS_LH_T3>;
             bindings = <&tog LAYER_Gaming>;
             layers = <LAYER_HRM_macOS LAYER_Autoshift LAYER_Typing>;
-        };
-
-        combo_gaming_layer_off {
-            timeout-ms = <50>;
-            key-positions = <POS_LH_C1R4 POS_LH_C2R5>;
-            bindings = <&tog LAYER_Gaming>;
-            layers = <LAYER_Gaming>;
         };
 
         // F1 combo for Go60 - TailorKey
@@ -906,15 +899,15 @@
             >;
         };
 
-        // Gaming layer (toggle with the B + left lower-row inner key combo, which on this layer is V + G, and also turns it off): left half only, for playing with a mouse in the right hand. The number row (1–5), the left home-row keys (Shift A S D, as TailorKey shifted them one column outward) and the keys next to them, plus R and V where TailorKey had them. Thumbs: Space, Ctrl, Esc; G on the lower-row inner key.
+        // Gaming layer (on: B + left inner thumb combo from Base, Typing or Autoshift; back to Base: the right outer thumb, Space's key on Base): left half only, for playing with a mouse in the right hand. Number row 1–5, Tab Q W E R, A S D F, Z X C V. Thumbs: Space (outer), Shift (middle), Esc (inner); Ctrl on the lower-row inner key.
         layer_Gaming {
             bindings = <
    &none     &kp N1    &kp N2  &kp N3  &kp N4  &kp N5                                                                &none    &none    &none         &none       &none      &none
    &none    &kp TAB     &kp Q   &kp W   &kp E   &kp R                                                                 &none     &none     &none          &none        &none  &none
- &none  &kp LSHFT     &kp A   &kp S   &kp D   &kp F                                                                 &none     &none     &none          &none     &none    &none
+ &none  &none     &kp A   &kp S   &kp D   &kp F                                                                 &none     &none     &none          &none     &none    &none
      &none  &none     &kp Z   &kp X   &kp C   &kp V                                                                 &none     &none    &none  &none  &none       &none
-                       &none   &none   &kp G                                                                                &none  &none      &none
-                                                         &kp SPACE  &kp LCTRL  &kp ESC  &none  &none  &none
+                       &none   &none   &kp LCTRL                                                                                &none  &none      &none
+                                                         &kp SPACE  &kp LSHFT  &kp ESC  &none  &none  &to LAYER_HRM_macOS
             >;
         };
 

@@ -17,7 +17,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Typing | Magic + the left lower-row inner key | Base without home-row mods |
 | Autoshift | Magic + the left outer thumb (Esc on Base) | Tap a key for it, hold it for its shifted character |
-| Gaming | Combo: B + the left inner thumb; on Gaming, V + G turns it off | Left half only, for playing with a mouse in the right hand |
+| Gaming | Combo: B + the left inner thumb; the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
@@ -32,9 +32,9 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 | Magic | Hold Launcher (left middle thumb) | Let go |
 | Typing | Magic + Backspace's key (left lower-row inner key) | Magic + Tab |
 | Autoshift | Magic + Esc's key (left outer thumb) | Magic + Tab |
-| Gaming | B + left inner thumb (also from Typing and Autoshift) | V + G (same two columns: B's key and the lower-row inner key) |
+| Gaming | B + left inner thumb (also from Typing and Autoshift) | Right outer thumb (Space's key on Base) |
 
-Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base, Typing, Autoshift and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Ctrl), so those have their own way back.
+Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base, Typing, Autoshift and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Shift), so those have their own way back.
 
 **Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys come last. A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
 
@@ -102,7 +102,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 | Both outer thumbs (Esc + Space) | Caps Lock |
 | V + the left inner thumb | Ctrl-Tab switcher |
 | Esc (left outer thumb) + B | Cmd-Tab switcher |
-| B + the left inner thumb | Gaming on (on the Gaming layer, V + G turns it off) |
+| B + the left inner thumb | Gaming on |
 
 ### Drawing colours
 
@@ -161,6 +161,7 @@ In order. PR numbers are in this repo.
 27. **Backlight keys without Shift (#9).** Backlight brightness was one key with Shift for lower; it is now − on the index and + on the pinky around the screen brightness keys, and the backlight on/off key moved down to the home row. The `rgb_bri_m` mod-morph went.
 28. **Keypad `=` ignores Shift (#9).** It uses the Symbol layer's Shift-less `=`, so it is drawn without `+`. The numpad's own `=` keycode was not used: ZMK lists it as unsupported on Windows and unknown on macOS.
 29. **Drawings coloured like Getreuer's, drawn as keycaps (#9).** Symbol layer groups take Getreuer's colours (comparisons, arithmetic, brackets, , and .), and Keypad's operators share the arithmetic colour. keymap-drawer's `draw_key_sides` draws a keycap rim, close to the keyboard-layout-editor look of Getreuer's and Miryoku's drawings, while still being generated from the keymap. A CSS rule in the same file moves a key's shifted and tap legends down together so the pair is centred on the keycap top.
+30. **Gaming: Shift on a thumb, Ctrl for G, one key back to Base (#9).** Shift moved from the pinky home key to the middle thumb, and Ctrl replaced G on the lower-row inner key, so the thumbs carry Space, Shift and Esc and the pinky key is empty. The right outer thumb (the right hand's home thumb) is `&to` Base, so leaving Gaming is one key and always lands on Base. The V + G combo that turned Gaming off went: with G now Ctrl, V + Ctrl could fire it in a game.
 
 ## Open questions
 
