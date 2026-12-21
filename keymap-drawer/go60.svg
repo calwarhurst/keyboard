@@ -2164,19 +2164,13 @@ rect.key.punct { fill: #a9c1e8; }
 <tspan x="0" dy="-0.6em">Mouse</tspan><tspan x="0" dy="1.2em">→</tspan>
 </text>
 </g>
-<g transform="translate(330, 165)" class="key mouse keypos-29">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">↑</tspan>
-</text>
+<g transform="translate(330, 165)" class="key none keypos-29">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 165)" class="key mouse keypos-30">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">↑</tspan>
-</text>
+<g transform="translate(690, 165)" class="key none keypos-30">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(750, 159)" class="key mouse keypos-31">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
@@ -2237,40 +2231,25 @@ rect.key.punct { fill: #a9c1e8; }
 <text x="0" y="-4" class="key mouse tap">Fast</text>
 <text x="0" y="26" class="key mouse hold">speed</text>
 </g>
-<g transform="translate(330, 225)" class="key mouse keypos-41">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">↓</tspan>
-</text>
+<g transform="translate(330, 225)" class="key none keypos-41">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 225)" class="key mouse keypos-42">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">↓</tspan>
-</text>
+<g transform="translate(690, 225)" class="key none keypos-42">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(750, 219)" class="key mouse keypos-43">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">←</tspan>
-</text>
+<g transform="translate(750, 219)" class="key none keypos-43">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(810, 210)" class="key mouse keypos-44">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Mouse</tspan><tspan x="0" dy="1.2em">↑</tspan>
-</text>
+<g transform="translate(810, 210)" class="key none keypos-44">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(870, 225)" class="key mouse keypos-45">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">→</tspan>
-</text>
+<g transform="translate(870, 225)" class="key none keypos-45">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(930, 264)" class="key mouse keypos-46">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
@@ -2298,26 +2277,17 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key edit"/>
 <text x="0" y="-4" class="key edit tap">⌘V</text>
 </g>
-<g transform="translate(750, 279)" class="key mouse keypos-51">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Mouse</tspan><tspan x="0" dy="1.2em">←</tspan>
-</text>
+<g transform="translate(750, 279)" class="key none keypos-51">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(810, 270)" class="key mouse keypos-52">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Mouse</tspan><tspan x="0" dy="1.2em">↓</tspan>
-</text>
+<g transform="translate(810, 270)" class="key none keypos-52">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(870, 285)" class="key mouse keypos-53">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Mouse</tspan><tspan x="0" dy="1.2em">→</tspan>
-</text>
+<g transform="translate(870, 285)" class="key none keypos-53">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(336, 294) rotate(15.0)" class="key mouse keypos-54">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>

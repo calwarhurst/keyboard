@@ -396,8 +396,8 @@ layers:
   - {t: Mouse ←, type: mouse}
   - {t: Mouse ↓, type: mouse}
   - {t: Mouse →, type: mouse}
-  - {t: Scroll ↑, type: mouse}
-  - {t: Scroll ↑, type: mouse}
+  - {type: none}
+  - {type: none}
   - {t: Fast, h: speed, type: mouse}
   - {t: Warp, h: speed, type: mouse}
   - {t: Slow, h: speed, type: mouse}
@@ -408,19 +408,19 @@ layers:
   - {t: Slow, h: speed, type: mouse}
   - {t: Warp, h: speed, type: mouse}
   - {t: Fast, h: speed, type: mouse}
-  - {t: Scroll ↓, type: mouse}
-  - {t: Scroll ↓, type: mouse}
-  - {t: Scroll ←, type: mouse}
-  - {t: Mouse ↑, type: mouse}
-  - {t: Scroll →, type: mouse}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: R click, type: mouse}
   - {type: none}
   - {t: ⌘X, type: edit}
   - {t: ⌘C, type: edit}
   - {t: ⌘V, type: edit}
-  - {t: Mouse ←, type: mouse}
-  - {t: Mouse ↓, type: mouse}
-  - {t: Mouse →, type: mouse}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: L click, type: mouse}
   - {t: R click, type: mouse}
   - {type: none}

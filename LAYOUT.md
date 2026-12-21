@@ -106,7 +106,10 @@ Lock on the left outer home-row key; everything else is empty.
 ### Mouse
 
 - The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
-- Clicks on the thumbs (not the inner ones) and right pinky; back and forward buttons; hold a home-row key for slow, fast or warp speed; sticky modifiers on the right top row; cut, copy and paste on the left lower row.
+- Left hand, one copy each: pointer ↑ ← ↓ → on E S D F, scroll ← → on W and R, scroll ↑ ↓ on the pinky (A and Z).
+- Slow, warp and fast speed on both hands (left bottom row, right home row) and clicks on both hands, since they work with either touchpad while the other hand presses the key.
+- Clicks on the thumbs (not the inner ones) and right pinky; back and forward buttons; sticky modifiers on the right top row; cut, copy and paste on the left lower row.
+- Keys that do their job on their own (pointer and scroll keys) aren't duplicated.
 
 ### Combos (on Base)
 
@@ -190,6 +193,7 @@ In order. PR numbers are in this repo.
 42. **Function layer on the left, held from Tab; Keypad's left half emptied; no inner thumbs (#9).** The F-keys moved off Keypad to their own Function layer (with its own Hold and Lock flag layers), held from Tab, the right lower-row inner key (`thumb_v2_TKZ`: tap Tab, hold Function). They sit on the left hand like the Keypad's numbers, in reading order, with F10–F12 down the pinky column. Keypad lost everything on the left hand (navigation, ⌘Z/X/C/V shortcuts, Tab, Num Lock, F1–F5), so it is only the number pad; because its left middle thumb is no longer transparent, Magic + Tab no longer leaves a locked Keypad, so tap Lock again instead. To try a three-thumb-key layout, the inner thumbs stay empty on every layer: Mouse's back button and left click on the inner thumbs went (both are also elsewhere on the layer). Gaming still has Esc on its left inner thumb; it can't be reached for now.
 43. **F-key grid next to the pinky column (#9).** The 3×3 F1–F9 grid moved one column outward onto the ring, middle and index fingers, so it runs straight on from F10–F12 on the pinky column with no gap, the same shape as Miryoku's function layer. The inner index column is now empty.
 44. **F10–F12 on the inner index column (#9).** They moved from the pinky column to the inner index column, so they read straight on from F9, F6 and F3 and the weak pinky is free. The pinky column of Function is now empty.
+45. **Mouse: no duplicate pointer or scroll keys (#9).** Keys that move the pointer or scroll do their job on their own, so a second copy adds nothing; the right hand's copies (scroll ↑ ↓ under the index finger, scroll ← → and pointer ↑ on the bottom row, pointer ← ↓ → on the lower row) and the left inner-column scroll ↑ ↓ went. The left hand keeps one of each, since the right hand is usually on the pointer touchpad. Speed keys and clicks stay on both hands: they're used together with a touchpad, so whichever hand is free must reach them.
 
 ## Open questions
 
