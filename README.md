@@ -4,6 +4,8 @@ Declarative config for my MoErgo Go60, and the tools to manage it. Cloned to `~/
 
 The keymap starts from [TailorKey](https://sites.google.com/view/tailorkey) 4.2m macOS (Standard home-row mods) by @moosy, exported from [MoErgo's layout editor](https://my.moergo.com/go60/#/layout/user/65d83019-c714-4b3b-9172-23fad8be19f6). From here on, `go60/go60.keymap` is the source of truth, not the layout editor.
 
+[LAYOUT.md](LAYOUT.md) describes the current layout, every change from TailorKey and why it was made, and the sources behind it.
+
 ## Commands
 
 The Home Manager module (below) installs these.

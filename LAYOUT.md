@@ -1,0 +1,116 @@
+# Layout
+
+What the Go60 layout is, where it came from, and why each change was made. Updated with every layout change; pictures of every layer come from `kb draw` (`keymap-drawer/go60.svg`).
+
+## Starting point
+
+[TailorKey](https://sites.google.com/view/tailorkey/tailorkey?authuser=0) 4.2m for the Go60, macOS variant, Standard home-row mods, exported from MoErgo's layout editor and vendored into `go60/go60.keymap` (the original export is in `layouts/`). The keymap is edited directly rather than layered on top of TailorKey: it is easier to read one config than a base plus overrides, and whole parts of TailorKey can simply be deleted. The cost is that TailorKey updates have to be merged by hand.
+
+## Layers
+
+| Layer | How to reach it | What it's for |
+|---|---|---|
+| Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
+| Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
+| Keypad | Hold Tab (left middle thumb), or lock it with Magic + Enter | Number pad on the right hand, navigation and editing on the left, F-keys |
+| Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
+| Magic | Hold Esc (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
+| Typing | Magic + → (left lower row) | Base without home-row mods |
+| Autoshift | Magic + right inner thumb | Tap a key for it, hold it for its shifted character |
+| Gaming | Combo: B + → | TailorKey's gaming layer, left as it was |
+
+Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
+
+**Back to Base from anywhere:** Magic + Space.
+
+**Layer lock:** while holding Symbol, Keypad or Mouse, tap the left outer home-row key to keep the layer on. Tap it again to unlock.
+
+### Base
+
+- Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
+- Number row 1–0. Right outer column: `\` and `'`. Lower row: Home ← → on the left, ↑ ↓ End on the right.
+- Empty: the four corner keys, and the left pinky's outer keys on the top and home rows.
+- Left thumbs, outside in: Backspace (Shift + Backspace = Delete), Tab (hold: Keypad), Esc (hold: Magic).
+- Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
+
+### Symbol
+
+Pascal Getreuer's v2 symbol layer, 3×5 per hand, left index on `=` and right index on `(`:
+
+```
+left  top:  ` < > - |     right top:  ^ { } $ (empty)
+left  home: ! * / = &     right home: # ( ) ; "
+left  bot:  ~ + [ ] %     right bot:  @ : , . '
+```
+
+Left thumbs: `\` `?` `_`. The right thumbs can't be used because the right thumb is holding Space.
+
+### Magic
+
+- Right hand, under the home position: volume − / mute / + on the top row, previous / play-pause / next on the home row, screen brightness − / + on the bottom row.
+- Right thumbs: Autoshift, Keypad lock, Base. Left lower row: Typing.
+- Left hand: Bluetooth profiles 0–3 on the bottom row, BT Clear next to them, BT Clear All below, USB output; backlight on/off and brightness.
+- Each half: bootloader on the top-row outer key, reset on the home-row outer key.
+
+### Keypad
+
+- Right hand: 7 8 9 / 4 5 6 / 1 2 3 with 0 and . below, plus − + / * Enter and =.
+- Left hand: Home ↑ End PgUp / ← ↓ → PgDn, Tab, and undo, redo, cut, copy, paste, paste-and-match-style.
+- F1–F10 on the number row, F11 and F12 on the right outer column. Num Lock on the left lower-row outer key.
+
+### Mouse
+
+- The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
+- Clicks on the thumbs and right pinky; back and forward buttons; hold a home-row key for slow, fast or warp speed; sticky modifiers on the right top row; cut, copy and paste on the left lower row.
+
+### Combos (on Base, Typing and Autoshift)
+
+| Keys | Result |
+|---|---|
+| A number-row key + the key below it (1+Q … 0+P) | F1–F10 |
+| Top-right corner + `\` | F11 |
+| 0 + top-right corner | F12 |
+| M + ↑ | One-shot Hyper |
+| , + ↓ | One-shot Meh |
+| Backspace + Space (both outer thumbs) | Caps Lock |
+| V + → | Ctrl-Tab switcher |
+| Backspace + B | Cmd-Tab switcher |
+| B + → | Toggle Gaming |
+
+### Firmware settings
+
+- Backlight starts solid red, full saturation, minimum brightness (2%), off at power-on. A lighting state saved on the keyboard overrides this until settings are reset.
+- ZMK Studio and KeyPeek's live layer overlay are enabled on the left half.
+
+## Changes from TailorKey, and why
+
+In order. PR numbers are in this repo.
+
+1. **Inner right thumb is Hyper (#2, fixed in #6).** It was Right Option. App and window hotkeys are Hyper + letter, and a tap-then-letter Hyper is easier than holding four modifiers. The fix in #6: ZMK holds only the last modifier of a combined modifier key as a real key, so `&sk LG(LA(LC(LSHFT)))` sent only Shift with the next key; Hyper and Meh now press each modifier as its own key.
+2. **Left touchpad scrolls slower (#4, then #9).** TailorKey's scroll was far too fast on macOS and triggered while typing. Now 1/16 of the original, with the slow, fast and warp layers scaled the same way.
+3. **Right touchpad pointer is faster (#5).** TailorKey's MouseFast speed became the normal speed.
+4. **Cursor layer removed (#9).** Hold Backspace opened a text-editing layer that wasn't used and mostly duplicated keys already on Base and Keypad. Backspace is now plain Backspace.
+5. **Left thumbs reworked (#9).** The inner thumb was Shift, which the F and J home-row mods already give, so it became Esc (tap) and Magic (hold). Shift + Backspace became Delete, which freed the Delete thumb for Tab (hold: Keypad).
+6. **Corner keys removed (#9).** All four corners are hard to reach. Their keys moved or went: Esc to a thumb, F11 to Keypad, the back and forward mouse buttons elsewhere on Mouse.
+7. **New Symbol layer (#9).** Replaced with Getreuer's v2 design: frequent symbols on the home row, often-doubled symbols off the pinkies, common pairs such as `->`, `!=` and `()` as easy rolls. `_`, `\` and `?` went on the free left thumbs.
+8. **Media and Magic (#9).** Media keys were spread across Magic's number row. They're now under the right hand's home position, grouped by kind (rows) and direction (columns). Magic moved from a pinky key to the left inner thumb.
+9. **Layer lock (#9).** Locking a layer while holding it. A single thumb key for every layer can't work, because the thumb holding the layer is busy, so the lock is the left pinky's outer home-row key on each lockable layer. ZMK turns a held layer off when its key is released, so these layers are switched on through conditional layers from a hold flag and a lock flag.
+10. **Lighting trimmed (#9).** Only backlight on/off and brightness are kept; effect, speed, hue and saturation keys were removed, and the colour is fixed to red in `go60.conf`.
+11. **Bluetooth clear keys on the left (#9).** Next to the other Bluetooth keys instead of on the right half.
+12. **F-keys stay on Keypad (#9).** A separate Function layer on hold Backspace was tried and dropped: F-keys are rarely used (none of the configured apps bind them), so they don't need a prime key. F11 and F12 moved to the right outer column because the corners are gone.
+13. **Left pinky Tab removed (#9).** Tab is on the thumb.
+
+## Open questions
+
+- The Typing layer has no Shift: its left inner thumb is Esc/Magic from Base.
+- Gaming is TailorKey's, untouched, and reachable only through its combo.
+
+## External references
+
+Sources pointed to while designing the layout:
+
+- [TailorKey](https://sites.google.com/view/tailorkey/tailorkey?authuser=0): the starting layout, and its [training tools](https://sites.google.com/view/keyboards/learn)
+- [KeyPeek](https://github.com/srwi/keypeek): on-screen layer overlay
+- [Designing a symbol layer](https://getreuer.info/posts/keyboards/symbol-layer/index.html#some-existing-designs) by Pascal Getreuer: the Symbol layer
+- Sunaku's home-row mods (asked about in comparison with TailorKey's): [Home row mods](https://sunaku.github.io/home-row-mods.html)
+- [MoErgo layout editor](https://my.moergo.com/): where the TailorKey export came from
