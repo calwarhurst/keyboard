@@ -57,7 +57,7 @@ layers:
   - End
   - Bksp
   - {t: Del, h: Keypad}
-  - Shift
+  - Vicinae
   - {t: Hyper, h: tap or hold}
   - {t: Enter, h: Mouse}
   - {t: Space, h: Symbol}

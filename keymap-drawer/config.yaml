@@ -5,6 +5,7 @@ parse_config:
     "&magic LAYER_Magic 0": "Magic"
     "&td_LAYER_Keypad": {t: "Keypad", h: "layer"}
     "&hyper_key 0 0": {t: "Hyper", h: "tap or hold"}
+    "&kp LG(SPACE)": "Vicinae"
     "&hyper_sticky": {t: "Hyper", h: "one-shot"}
     "&meh_sticky": {t: "Meh", h: "one-shot"}
     "&sys_reset": "Reset"
