@@ -6,12 +6,12 @@ parse_config:
     "&hyper_key 0 0": {t: "Hyper", h: "tap or hold", type: mod}
     "&thumb_v2_TKZ LAYER_Magic LG(SPACE)": {t: "Launcher", h: "Magic", type: layer}
     "&thumb_v2_TKZ LAYER_KeypadHold ESC": {t: "Esc", h: "Keypad", type: layer}
-    "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: layer}
-    "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol", type: layer}
+    "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: text}
+    "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol", type: text}
     "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol", type: layer}
     "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad", type: layer}
     "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse", type: layer}
-    "&bspc_del": {t: "Bksp", s: "Del", type: edit}
+    "&bspc_del": {t: "Bksp", s: "Del", type: text}
     # Symbol layer keys that ignore Shift: no Shift label
     "&ns_grave": "`"
     "&ns_minus": {t: "-", type: arith}
@@ -60,24 +60,24 @@ parse_config:
     # Autoshift layer: tap types the key, hold types it shifted
     "&AS_v1_TKZ A": {t: "A", h: "shifted"}
     "&AS_v1_TKZ B": {t: "B", h: "shifted"}
-    "&AS_v1_TKZ BSLH": {t: "\\", h: "shifted"}
+    "&AS_v1_TKZ BSLH": {t: "\\", h: "shifted", type: sym}
     "&AS_v1_TKZ C": {t: "C", h: "shifted"}
-    "&AS_v1_TKZ COMMA": {t: ",", h: "shifted"}
+    "&AS_v1_TKZ COMMA": {t: ",", h: "shifted", type: sym}
     "&AS_v1_TKZ D": {t: "D", h: "shifted"}
-    "&AS_v1_TKZ DOT": {t: ".", h: "shifted"}
+    "&AS_v1_TKZ DOT": {t: ".", h: "shifted", type: sym}
     "&AS_v1_TKZ E": {t: "E", h: "shifted"}
-    "&AS_v1_TKZ EQUAL": {t: "=", h: "shifted"}
+    "&AS_v1_TKZ EQUAL": {t: "=", h: "shifted", type: sym}
     "&AS_v1_TKZ F": {t: "F", h: "shifted"}
-    "&AS_v1_TKZ FSLH": {t: "/", h: "shifted"}
+    "&AS_v1_TKZ FSLH": {t: "/", h: "shifted", type: sym}
     "&AS_v1_TKZ G": {t: "G", h: "shifted"}
     "&AS_v1_TKZ H": {t: "H", h: "shifted"}
     "&AS_v1_TKZ I": {t: "I", h: "shifted"}
     "&AS_v1_TKZ J": {t: "J", h: "shifted"}
     "&AS_v1_TKZ K": {t: "K", h: "shifted"}
     "&AS_v1_TKZ L": {t: "L", h: "shifted"}
-    "&AS_v1_TKZ LBKT": {t: "[", h: "shifted"}
+    "&AS_v1_TKZ LBKT": {t: "[", h: "shifted", type: sym}
     "&AS_v1_TKZ M": {t: "M", h: "shifted"}
-    "&AS_v1_TKZ MINUS": {t: "-", h: "shifted"}
+    "&AS_v1_TKZ MINUS": {t: "-", h: "shifted", type: sym}
     "&AS_v1_TKZ N": {t: "N", h: "shifted"}
     "&AS_v1_TKZ N0": {t: "0", h: "shifted", type: num}
     "&AS_v1_TKZ N1": {t: "1", h: "shifted", type: num}
@@ -94,8 +94,8 @@ parse_config:
     "&AS_v1_TKZ Q": {t: "Q", h: "shifted"}
     "&AS_v1_TKZ R": {t: "R", h: "shifted"}
     "&AS_v1_TKZ S": {t: "S", h: "shifted"}
-    "&AS_v1_TKZ SEMI": {t: ";", h: "shifted"}
-    "&AS_v1_TKZ SQT": {t: "'", h: "shifted"}
+    "&AS_v1_TKZ SEMI": {t: ";", h: "shifted", type: sym}
+    "&AS_v1_TKZ SQT": {t: "'", h: "shifted", type: sym}
     "&AS_v1_TKZ T": {t: "T", h: "shifted"}
     "&AS_v1_TKZ U": {t: "U", h: "shifted"}
     "&AS_v1_TKZ V": {t: "V", h: "shifted"}
@@ -105,6 +105,8 @@ parse_config:
     "&AS_v1_TKZ Z": {t: "Z", h: "shifted"}
     # Keys with no mapping, drawn gray
     "&none": {t: "", type: none}
+    # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
+    "&HRM_right_pinky_v1_TKZ RCTRL SEMI": {t: ";", s: ":", h: "Ctrl", type: sym}
     "&to LAYER_Typing": {t: "Typing", h: "toggle", type: layer}
     "&to LAYER_HRM_macOS": {t: "Base", h: "toggle", type: layer}
     "&mo LAYER_MouseSlow": {t: "Slow", h: "speed", type: mouse}
@@ -171,19 +173,19 @@ parse_config:
     DQT: '"'
     LT: {t: '<', type: cmp}
     GT: {t: '>', type: cmp}
-    EQUAL: {t: "=", s: "+"}
-    MINUS: {t: "-", s: "_"}
-    BSLH: {t: "\\", s: "|"}
-    SEMI: {t: ";", s: ":"}
-    SQT: {t: "'", s: "\""}
-    COMMA: {t: ",", s: "<"}
-    DOT: {t: ".", s: ">"}
-    FSLH: {t: "/", s: "?"}
+    EQUAL: {t: "=", s: "+", type: sym}
+    MINUS: {t: "-", s: "_", type: sym}
+    BSLH: {t: "\\", s: "|", type: sym}
+    SEMI: {t: ";", s: ":", type: sym}
+    SQT: {t: "'", s: "\"", type: sym}
+    COMMA: {t: ",", s: "<", type: sym}
+    DOT: {t: ".", s: ">", type: sym}
+    FSLH: {t: "/", s: "?", type: sym}
     BSPC: {t: "Bksp", type: edit}
     DEL: {t: "Del", type: edit}
     RET: "Enter"
     SPACE: "Space"
-    TAB: "Tab"
+    TAB: {t: "Tab", type: text}
     ESC: "Esc"
     LEFT: {t: "←", type: nav}
     RIGHT: {t: "→", type: nav}
@@ -191,9 +193,9 @@ parse_config:
     DOWN: {t: "↓", type: nav}
     HOME: {t: "Home", type: nav}
     END: {t: "End", type: nav}
-    GRAVE: {t: "`", s: "~"}
-    LBKT: {t: "[", s: "{"}
-    RBKT: {t: "]", s: "}"}
+    GRAVE: {t: "`", s: "~", type: sym}
+    LBKT: {t: "[", s: "{", type: sym}
+    RBKT: {t: "]", s: "}", type: sym}
     "LS(GRAVE)": "~"
     "LS(N1)": "!"
     "LS(N2)": "@"
@@ -212,7 +214,7 @@ parse_config:
     "LS(BSLH)": "|"
     "LS(SEMI)": ":"
     "LS(SQT)": "\""
-    SINGLE_QUOTE: {t: "'", s: "\""}
+    SINGLE_QUOTE: {t: "'", s: "\"", type: sym}
     "LS(SINGLE_QUOTE)": "\""
     "LS(COMMA)": "<"
     "LS(DOT)": ">"
@@ -282,7 +284,9 @@ draw_config:
     rect.key.nav { fill: #c8efd2; }
     rect.key.edit { fill: #ffd9bf; }
     rect.key.mod { fill: #cfe0ff; }
-    rect.key.layer { fill: #f9cdec; }
+    rect.key.text { fill: #f9cdec; }
+    rect.key.layer { fill: #f7b9ae; }
+    rect.key.sym { fill: #dde5ef; }
     rect.key.media { fill: #c4eeee; }
     rect.key.system { fill: #e6d3c0; }
     rect.key.mouse { fill: #e7f2b8; }

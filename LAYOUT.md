@@ -108,7 +108,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (− + × ÷ on Keypad, - + * / on Symbol). Lavender: F-keys. Mint: navigation. Orange: editing (Backspace, ⌘Z/X/C/V). Blue: modifiers and Hyper. Pink: layer keys. Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (− + × ÷ on Keypad, - + * / on Symbol). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace. Slate: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (Esc/Keypad and Launcher/Magic thumbs, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -166,6 +166,7 @@ In order. PR numbers are in this repo.
 29. **Drawings coloured like Getreuer's, drawn as keycaps (#9).** Symbol layer groups take Getreuer's colours (comparisons, arithmetic, brackets, , and .), and Keypad's operators share the arithmetic colour. keymap-drawer's `draw_key_sides` draws a keycap rim, close to the keyboard-layout-editor look of Getreuer's and Miryoku's drawings, while still being generated from the keymap. A CSS rule in the same file moves a key's shifted and tap legends down together so the pair is centred on the keycap top.
 30. **Gaming: Shift on a thumb, Ctrl for G, one key back to Base (#9).** Shift moved from the pinky home key to the middle thumb, and Ctrl replaced G on the lower-row inner key, so the thumbs carry Space, Shift and Esc and the pinky key is empty. The right outer thumb (the right hand's home thumb) is `&to` Base, so leaving Gaming is one key and always lands on Base. The V + G combo that turned Gaming off went: with G now Ctrl, V + Ctrl could fire it in a game.
 31. **Backspace back on the left home thumb (#9).** Change 23 moved it to the lower-row inner key, which was not asked for: Backspace always belongs on the left home thumb (the outer thumb). It swapped back with Esc (hold: Keypad), which now sits on the lower-row inner key. Caps Lock is Backspace + Space again and Cmd-Tab is Backspace + B. On Keypad, the home thumb now passes Backspace through.
+32. **Text keys and Base symbols coloured (#9).** Tab and Backspace now share Space and Enter's pink as the text keys, so the layer keys moved to salmon; Base's symbols have their own slate colour so they stand apart from the letters.
 
 ## Open questions
 

@@ -13,7 +13,7 @@ layers:
   - {t: '9', s: (, type: num}
   - {t: '0', s: ), type: num}
   - {type: none}
-  - {t: '=', s: +}
+  - {t: '=', s: +, type: sym}
   - Q
   - W
   - E
@@ -24,8 +24,8 @@ layers:
   - I
   - O
   - P
-  - {t: \, s: '|'}
-  - {t: '-', s: _}
+  - {t: \, s: '|', type: sym}
+  - {t: '-', s: _, type: sym}
   - {t: A, h: Ctrl}
   - {t: S, h: Opt}
   - {t: D, h: Cmd}
@@ -35,8 +35,8 @@ layers:
   - {t: J, h: Shift}
   - {t: K, h: Cmd}
   - {t: L, h: Opt}
-  - {t: ;, h: Ctrl, s: ':'}
-  - {t: '''', s: '"'}
+  - {t: ;, h: Ctrl, s: ':', type: sym}
+  - {t: '''', s: '"', type: sym}
   - {type: none}
   - Z
   - X
@@ -45,22 +45,22 @@ layers:
   - B
   - N
   - M
-  - {t: ',', s: <}
-  - {t: ., s: '>'}
-  - {t: /, s: '?'}
+  - {t: ',', s: <, type: sym}
+  - {t: ., s: '>', type: sym}
+  - {t: /, s: '?', type: sym}
   - {type: none}
   - {t: ←, type: nav}
   - {t: →, type: nav}
   - {t: Esc, h: Keypad, type: layer}
-  - Tab
+  - {t: Tab, type: text}
   - {t: ↑, type: nav}
   - {t: ↓, type: nav}
-  - {t: Bksp, s: Del, type: edit}
+  - {t: Bksp, s: Del, type: text}
   - {t: Launcher, h: Magic, type: layer}
   - {type: none}
   - {t: Hyper, h: tap or hold, type: mod}
-  - {t: Enter, h: Mouse, type: layer}
-  - {t: Space, h: Symbol, type: layer}
+  - {t: Enter, h: Mouse, type: text}
+  - {t: Space, h: Symbol, type: text}
   Typing:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -96,7 +96,7 @@ layers:
   - J
   - K
   - L
-  - {t: ;, s: ':'}
+  - {t: ;, s: ':', type: sym}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -135,7 +135,7 @@ layers:
   - {t: '9', h: shifted, type: num}
   - {t: '0', h: shifted, type: num}
   - {t: ▽, type: trans}
-  - {t: '=', h: shifted}
+  - {t: '=', h: shifted, type: sym}
   - {t: Q, h: shifted}
   - {t: W, h: shifted}
   - {t: E, h: shifted}
@@ -146,8 +146,8 @@ layers:
   - {t: I, h: shifted}
   - {t: O, h: shifted}
   - {t: P, h: shifted}
-  - {t: \, h: shifted}
-  - {t: '-', h: shifted}
+  - {t: \, h: shifted, type: sym}
+  - {t: '-', h: shifted, type: sym}
   - {t: A, h: shifted}
   - {t: S, h: shifted}
   - {t: D, h: shifted}
@@ -157,8 +157,8 @@ layers:
   - {t: J, h: shifted}
   - {t: K, h: shifted}
   - {t: L, h: shifted}
-  - {t: ;, h: shifted}
-  - {t: '''', h: shifted}
+  - {t: ;, h: shifted, type: sym}
+  - {t: '''', h: shifted, type: sym}
   - {t: ▽, type: trans}
   - {t: Z, h: shifted}
   - {t: X, h: shifted}
@@ -167,9 +167,9 @@ layers:
   - {t: B, h: shifted}
   - {t: N, h: shifted}
   - {t: M, h: shifted}
-  - {t: ',', h: shifted}
-  - {t: ., h: shifted}
-  - {t: /, h: shifted}
+  - {t: ',', h: shifted, type: sym}
+  - {t: ., h: shifted, type: sym}
+  - {t: /, h: shifted, type: sym}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -258,7 +258,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - Tab
+  - {t: Tab, type: text}
   - Q
   - W
   - E
@@ -318,7 +318,7 @@ layers:
   - {t: F9, type: fn}
   - {t: F10, type: fn}
   - {type: none}
-  - Tab
+  - {t: Tab, type: text}
   - {type: none}
   - {t: Home, type: nav}
   - {t: ↑, type: nav}

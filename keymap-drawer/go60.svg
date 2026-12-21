@@ -177,7 +177,9 @@ rect.key.fn { fill: #e4d9ff; }
 rect.key.nav { fill: #c8efd2; }
 rect.key.edit { fill: #ffd9bf; }
 rect.key.mod { fill: #cfe0ff; }
-rect.key.layer { fill: #f9cdec; }
+rect.key.text { fill: #f9cdec; }
+rect.key.layer { fill: #f7b9ae; }
+rect.key.sym { fill: #dde5ef; }
 rect.key.media { fill: #c4eeee; }
 rect.key.system { fill: #e6d3c0; }
 rect.key.mouse { fill: #e7f2b8; }
@@ -261,11 +263,11 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(30, 144)" class="key keypos-12">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">=</text>
-<text x="0" y="-26" class="key shifted">+</text>
+<g transform="translate(30, 144)" class="key sym keypos-12">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">=</text>
+<text x="0" y="-26" class="key sym shifted">+</text>
 </g>
 <g transform="translate(90, 144)" class="key keypos-13">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
@@ -317,17 +319,17 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
 <text x="0" y="-4" class="key tap">P</text>
 </g>
-<g transform="translate(990, 144)" class="key keypos-23">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">\</text>
-<text x="0" y="-26" class="key shifted">|</text>
+<g transform="translate(990, 144)" class="key sym keypos-23">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">\</text>
+<text x="0" y="-26" class="key sym shifted">|</text>
 </g>
-<g transform="translate(30, 204)" class="key keypos-24">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">-</text>
-<text x="0" y="-26" class="key shifted">_</text>
+<g transform="translate(30, 204)" class="key sym keypos-24">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">-</text>
+<text x="0" y="-26" class="key sym shifted">_</text>
 </g>
 <g transform="translate(90, 204)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
@@ -381,18 +383,18 @@ rect.key.punct { fill: #a9c1e8; }
 <text x="0" y="-4" class="key tap">L</text>
 <text x="0" y="26" class="key hold">Opt</text>
 </g>
-<g transform="translate(930, 204)" class="key keypos-34">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">;</text>
-<text x="0" y="26" class="key hold">Ctrl</text>
-<text x="0" y="-26" class="key shifted">:</text>
+<g transform="translate(930, 204)" class="key sym keypos-34">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">;</text>
+<text x="0" y="26" class="key sym hold">Ctrl</text>
+<text x="0" y="-26" class="key sym shifted">:</text>
 </g>
-<g transform="translate(990, 204)" class="key keypos-35">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">&#x27;</text>
-<text x="0" y="-26" class="key shifted">&quot;</text>
+<g transform="translate(990, 204)" class="key sym keypos-35">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">&#x27;</text>
+<text x="0" y="-26" class="key sym shifted">&quot;</text>
 </g>
 <g transform="translate(30, 264)" class="key none keypos-36">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
@@ -433,23 +435,23 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
 <text x="0" y="-4" class="key tap">M</text>
 </g>
-<g transform="translate(810, 210)" class="key keypos-44">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">,</text>
-<text x="0" y="-26" class="key shifted">&lt;</text>
+<g transform="translate(810, 210)" class="key sym keypos-44">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">,</text>
+<text x="0" y="-26" class="key sym shifted">&lt;</text>
 </g>
-<g transform="translate(870, 225)" class="key keypos-45">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">.</text>
-<text x="0" y="-26" class="key shifted">&gt;</text>
+<g transform="translate(870, 225)" class="key sym keypos-45">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">.</text>
+<text x="0" y="-26" class="key sym shifted">&gt;</text>
 </g>
-<g transform="translate(930, 264)" class="key keypos-46">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">/</text>
-<text x="0" y="-26" class="key shifted">?</text>
+<g transform="translate(930, 264)" class="key sym keypos-46">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">/</text>
+<text x="0" y="-26" class="key sym shifted">?</text>
 </g>
 <g transform="translate(990, 264)" class="key none keypos-47">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
@@ -472,10 +474,10 @@ rect.key.punct { fill: #a9c1e8; }
 <a href="#Keypad">
 <text x="0" y="26" class="key layer hold layer-activator">Keypad</text>
 </a></g>
-<g transform="translate(750, 279)" class="key keypos-51">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">Tab</text>
+<g transform="translate(750, 279)" class="key text keypos-51">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
+<text x="0" y="-4" class="key text tap">Tab</text>
 </g>
 <g transform="translate(810, 270)" class="key nav keypos-52">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key nav side"/>
@@ -487,11 +489,11 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key nav"/>
 <text x="0" y="-4" class="key nav tap">↓</text>
 </g>
-<g transform="translate(336, 294) rotate(15.0)" class="key edit keypos-54">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key edit side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key edit"/>
-<text x="0" y="-4" class="key edit tap">Bksp</text>
-<text x="0" y="-26" class="key edit shifted">Del</text>
+<g transform="translate(336, 294) rotate(15.0)" class="key text keypos-54">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
+<text x="0" y="-4" class="key text tap">Bksp</text>
+<text x="0" y="-26" class="key text shifted">Del</text>
 </g>
 <g transform="translate(398, 319) rotate(30.0)" class="key layer keypos-55">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>
@@ -510,19 +512,19 @@ rect.key.punct { fill: #a9c1e8; }
 <text x="0" y="-4" class="key mod tap">Hyper</text>
 <text x="0" y="26" class="key mod hold"><tspan style="font-size: 64%">tap or hold</tspan></text>
 </g>
-<g transform="translate(622, 319) rotate(-30.0)" class="key layer keypos-58">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key layer"/>
-<text x="0" y="-4" class="key layer tap">Enter</text>
+<g transform="translate(622, 319) rotate(-30.0)" class="key text keypos-58">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
+<text x="0" y="-4" class="key text tap">Enter</text>
 <a href="#Mouse">
-<text x="0" y="26" class="key layer hold layer-activator">Mouse</text>
+<text x="0" y="26" class="key text hold layer-activator">Mouse</text>
 </a></g>
-<g transform="translate(684, 294) rotate(-15.0)" class="key layer keypos-59">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key layer"/>
-<text x="0" y="-4" class="key layer tap">Space</text>
+<g transform="translate(684, 294) rotate(-15.0)" class="key text keypos-59">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
+<text x="0" y="-4" class="key text tap">Space</text>
 <a href="#Symbol">
-<text x="0" y="26" class="key layer hold layer-activator">Symbol</text>
+<text x="0" y="26" class="key text hold layer-activator">Symbol</text>
 </a></g>
 </g>
 </g>
@@ -699,11 +701,11 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
 <text x="0" y="-4" class="key tap">L</text>
 </g>
-<g transform="translate(930, 204)" class="key keypos-34">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">;</text>
-<text x="0" y="-26" class="key shifted">:</text>
+<g transform="translate(930, 204)" class="key sym keypos-34">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">;</text>
+<text x="0" y="-26" class="key sym shifted">:</text>
 </g>
 <g transform="translate(990, 204)" class="key trans keypos-35">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
@@ -905,11 +907,11 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key trans"/>
 <text x="0" y="-4" class="key trans tap">▽</text>
 </g>
-<g transform="translate(30, 144)" class="key keypos-12">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">=</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(30, 144)" class="key sym keypos-12">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">=</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
 <g transform="translate(90, 144)" class="key keypos-13">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
@@ -971,17 +973,17 @@ rect.key.punct { fill: #a9c1e8; }
 <text x="0" y="-4" class="key tap">P</text>
 <text x="0" y="26" class="key hold">shifted</text>
 </g>
-<g transform="translate(990, 144)" class="key keypos-23">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">\</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(990, 144)" class="key sym keypos-23">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">\</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
-<g transform="translate(30, 204)" class="key keypos-24">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">-</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(30, 204)" class="key sym keypos-24">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">-</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
 <g transform="translate(90, 204)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
@@ -1037,17 +1039,17 @@ rect.key.punct { fill: #a9c1e8; }
 <text x="0" y="-4" class="key tap">L</text>
 <text x="0" y="26" class="key hold">shifted</text>
 </g>
-<g transform="translate(930, 204)" class="key keypos-34">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">;</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(930, 204)" class="key sym keypos-34">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">;</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
-<g transform="translate(990, 204)" class="key keypos-35">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">&#x27;</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(990, 204)" class="key sym keypos-35">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">&#x27;</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
 <g transform="translate(30, 264)" class="key trans keypos-36">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
@@ -1096,23 +1098,23 @@ rect.key.punct { fill: #a9c1e8; }
 <text x="0" y="-4" class="key tap">M</text>
 <text x="0" y="26" class="key hold">shifted</text>
 </g>
-<g transform="translate(810, 210)" class="key keypos-44">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">,</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(810, 210)" class="key sym keypos-44">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">,</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
-<g transform="translate(870, 225)" class="key keypos-45">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">.</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(870, 225)" class="key sym keypos-45">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">.</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
-<g transform="translate(930, 264)" class="key keypos-46">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">/</text>
-<text x="0" y="26" class="key hold">shifted</text>
+<g transform="translate(930, 264)" class="key sym keypos-46">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key sym side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key sym"/>
+<text x="0" y="-4" class="key sym tap">/</text>
+<text x="0" y="26" class="key sym hold">shifted</text>
 </g>
 <g transform="translate(990, 264)" class="key trans keypos-47">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
@@ -1529,10 +1531,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(90, 144)" class="key keypos-13">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">Tab</text>
+<g transform="translate(90, 144)" class="key text keypos-13">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
+<text x="0" y="-4" class="key text tap">Tab</text>
 </g>
 <g transform="translate(150, 105)" class="key keypos-14">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
@@ -1799,10 +1801,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(30, 144)" class="key keypos-12">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key"/>
-<text x="0" y="-4" class="key tap">Tab</text>
+<g transform="translate(30, 144)" class="key text keypos-12">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key text side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key text"/>
+<text x="0" y="-4" class="key text tap">Tab</text>
 </g>
 <g transform="translate(90, 144)" class="key none keypos-13">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
