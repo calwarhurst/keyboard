@@ -298,7 +298,8 @@ draw_config:
     rect.key.arith { fill: #acdc8c; }
     /* Keypad: every non-number numpad key shares the operator colour, including = (the Symbol layer's Shift-less =, pink there) */
     g.layer-Keypad rect.key.cmp { fill: #acdc8c; }
-    /* Base: every mapped thumb key shares the text-key pink, so the Launcher/Magic thumb isn't salmon there */
+    /* Base: every mapped thumb key shares the text-key pink, including the lower-row inner keys (the 4th thumb key on each hand), so the Launcher/Magic thumb isn't salmon and Esc/Hyper isn't modifier blue there */
+    g.layer-HRM_macOS g.keypos-50 rect.key,
     g.layer-HRM_macOS g.keypos-55 rect.key { fill: #f9cdec; }
     rect.key.bracket { fill: #ffcc55; }
     rect.key.punct { fill: #a9c1e8; }

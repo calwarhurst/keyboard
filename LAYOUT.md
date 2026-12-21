@@ -34,6 +34,8 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 
 Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Shift), so those have their own way back.
 
+**Thumb keys:** each hand has four: the three keys of the thumb row plus the lower-row inner key next to them, which is the 4th thumb key counting from the inner end (Esc on the left, Tab on the right on Base). It is pressed with the thumb, so it counts as a thumb key everywhere: in layouts, in the drawings' colours and in these notes.
+
 **Home thumb:** the outer thumb key on each hand (third from the inner end of the thumb row) is the home thumb, where the thumb rests: Backspace on the left, Space on the right. Backspace always stays on the left home thumb.
 
 **Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys come last. A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
@@ -102,7 +104,7 @@ Drawn in `keymap-drawer/combos.svg`.
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = . and Num Lock). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base (so the Launcher is pink there too). Bright orange: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = . and Num Lock). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -169,6 +171,7 @@ In order. PR numbers are in this repo.
 38. **Base thumbs share one colour (#9).** In the drawings, every mapped thumb key on Base is pink, so the Launcher/Magic thumb matches Backspace, Enter and Space instead of being salmon. Empty thumb keys stay gray.
 39. **Base symbols bright orange (#9).** The slate colour was too close to the gray of unused keys, so Base's symbols are now a bright orange.
 40. **No Enter on Keypad (#9).** The Enter next to 3 went: the right middle thumb is transparent on Keypad, so Base's Enter already works there. It sends Enter rather than the numpad's Enter, which macOS apps treat the same.
+41. **Esc counts as a thumb key in the drawings (#9).** The lower-row inner key (4th from the inner end) is a thumb key, so on Base Esc is pink like the other thumb keys instead of modifier blue, matching Tab on the right.
 
 ## Open questions
 

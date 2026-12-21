@@ -15,6 +15,7 @@
 
 - Check ZMK syntax and options against the pinned MoErgo ZMK release (`moergo-zmk` in `flake.lock`), not memory: ZMK changes often.
 - Follow the principles in `LAYOUT.md` ("Principles"). If a requested change goes against one, say so; if the user still wants it, update the principle.
+- Each hand has four thumb keys: the three on the thumb row plus the lower-row inner key (the 4th from the inner end; Esc and Tab on Base). Count it as a thumb key whenever thumb keys are mentioned.
 - Every change to the layout or firmware settings updates `LAYOUT.md` in the same commit: the description of the affected layers, a numbered entry under "Changes from TailorKey, and why" with the reason, and any new source the user pointed to under "External references".
 - After changing `go60/go60.keymap` or `go60/go60.conf`, build the firmware (`nix build .#firmware`; on Linux add `--option sandbox false`, see the README) and run `kb draw` or `keymap parse`/`keymap draw`, so a wrong key position shows up in the drawing.
 
