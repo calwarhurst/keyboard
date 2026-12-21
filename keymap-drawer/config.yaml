@@ -107,15 +107,15 @@ parse_config:
     HRM_macOS: "Base"
   # Key names drawn as these labels
   zmk_keycode_map:
-    # Media (Magic layer)
-    C_VOL_DN: "Vol −"
-    C_VOL_UP: "Vol +"
-    C_MUTE: "Mute"
-    C_PREV: "Prev"
-    C_NEXT: "Next"
-    C_PP: "Play"
-    C_BRI_DN: "Bright −"
-    C_BRI_UP: "Bright +"
+    # Media (Magic layer): Material Design icons, which keymap-drawer downloads once and caches
+    C_VOL_DN: "$$mdi:volume-minus$$"
+    C_VOL_UP: "$$mdi:volume-plus$$"
+    C_MUTE: "$$mdi:volume-off$$"
+    C_PREV: "$$mdi:skip-previous$$"
+    C_NEXT: "$$mdi:skip-next$$"
+    C_PP: "$$mdi:play-pause$$"
+    C_BRI_DN: "$$mdi:brightness-5$$"
+    C_BRI_UP: "$$mdi:brightness-7$$"
     # Digits: s = what Shift types, drawn small at the top of the key
     N1: {t: "1", s: "!"}
     N2: {t: "2", s: "@"}
@@ -219,6 +219,7 @@ parse_config:
       left_ctrl+left_alt+left_gui+left_shift: "Hyper"
       left_ctrl+left_alt+left_shift: "Meh"
 draw_config:
+  glyph_tap_size: 26
   key_w: 64
   key_h: 60
   dark_mode: false

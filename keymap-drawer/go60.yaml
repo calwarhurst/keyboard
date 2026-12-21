@@ -631,8 +631,8 @@ layers:
   - ''
   - Light on/off
   - ''
-  - Bright −
-  - Bright +
+  - $$mdi:brightness-5$$
+  - $$mdi:brightness-7$$
   - {t: Light +, s: Light −}
   - Boot-loader
   - Reset
@@ -642,10 +642,10 @@ layers:
   - Shift
   - ''
   - ''
-  - Prev
-  - Vol −
-  - Vol +
-  - Next
+  - $$mdi:skip-previous$$
+  - $$mdi:volume-minus$$
+  - $$mdi:volume-plus$$
+  - $$mdi:skip-next$$
   - Reset
   - ''
   - ''
@@ -668,8 +668,8 @@ layers:
   - {t: Autoshift, s: lock}
   - ''
   - ''
-  - Mute
-  - Play
+  - $$mdi:volume-off$$
+  - $$mdi:play-pause$$
   - {t: Base, h: toggle}
   SymbolHold:
   - {t: ▽, type: trans}
