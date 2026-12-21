@@ -5,6 +5,7 @@ parse_config:
     "&magic LAYER_Magic 0": "Magic"
     "&td_LAYER_Keypad": {t: "Keypad", h: "layer"}
     "&hyper_key 0 0": {t: "Hyper", h: "tap or hold"}
+    "&bspc_del": {t: "Bksp", s: "Del"}
     "&hyper_sticky": {t: "Hyper", h: "one-shot"}
     "&meh_sticky": {t: "Meh", h: "one-shot"}
     "&sys_reset": "Reset"
@@ -80,6 +81,27 @@ parse_config:
     HRM_macOS: "Base"
   # Key names drawn as these labels
   zmk_keycode_map:
+    # Named symbol keycodes (Symbol layer)
+    EXCL: '!'
+    AT: '@'
+    HASH: '#'
+    DLLR: '$'
+    PRCNT: '%'
+    CARET: '^'
+    AMPS: '&'
+    STAR: '*'
+    LPAR: '('
+    RPAR: ')'
+    UNDER: '_'
+    PLUS: '+'
+    LBRC: '{'
+    RBRC: '}'
+    PIPE: '|'
+    TILDE: '~'
+    COLON: ':'
+    DQT: '"'
+    LT: '<'
+    GT: '>'
     EQUAL: "="
     MINUS: "-"
     BSLH: "\\"

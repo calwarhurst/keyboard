@@ -1,7 +1,7 @@
 layout: {zmk_keyboard: go60}
 layers:
   HRM_macOS:
-  - '='
+  - ''
   - '1'
   - '2'
   - '3'
@@ -12,7 +12,7 @@ layers:
   - '8'
   - '9'
   - '0'
-  - '-'
+  - ''
   - Tab
   - Q
   - W
@@ -48,15 +48,15 @@ layers:
   - ','
   - .
   - /
-  - {t: Keypad, h: layer}
+  - ''
   - Home
   - ←
   - →
   - ↑
   - ↓
   - End
-  - Bksp
-  - {t: Del, h: Keypad}
+  - {t: Bksp, s: Del}
+  - {t: Tab, h: Keypad}
   - Esc
   - {t: Hyper, h: tap or hold}
   - {t: Enter, h: Mouse}
@@ -123,7 +123,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Autoshift:
-  - {t: '=', h: shifted}
+  - {t: ▽, type: trans}
   - {t: '1', h: shifted}
   - {t: '2', h: shifted}
   - {t: '3', h: shifted}
@@ -134,7 +134,7 @@ layers:
   - {t: '8', h: shifted}
   - {t: '9', h: shifted}
   - {t: '0', h: shifted}
-  - {t: '-', h: shifted}
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: Q, h: shifted}
   - {t: W, h: shifted}
@@ -184,65 +184,65 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Symbol:
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - '`'
-  - ','
-  - (
-  - )
-  - ;
-  - .
-  - ''
-  - ''
-  - ''
-  - ''
+  - <
+  - '>'
+  - '-'
+  - '|'
+  - ^
+  - '{'
+  - '}'
+  - $
+  - _
   - ''
   - ''
   - '!'
-  - '['
-  - '{'
-  - '}'
-  - ']'
-  - '?'
-  - '`'
-  - Del
-  - Shift+Tab
-  - INS
-  - Esc
-  - ''
-  - '#'
-  - ^
-  - '='
-  - _
-  - $
   - '*'
+  - /
+  - '='
+  - '&'
+  - '#'
+  - (
+  - )
+  - ;
   - '"'
-  - Bksp
-  - Tab
-  - Space
-  - Enter
+  - ''
   - ''
   - '~'
-  - <
-  - '|'
-  - '-'
-  - '>'
-  - /
-  - ''''
-  - {t: Shift, h: sticky}
-  - {t: Cmd, h: sticky}
-  - {t: Opt, h: sticky}
-  - {t: Ctrl, h: sticky}
-  - ''
-  - ''''
-  - '"'
   - +
-  - \
-  - '&'
-  - ..
+  - '['
+  - ']'
   - '%'
-  - ':'
   - '@'
+  - ':'
+  - ','
+  - .
+  - ''''
   - ''
   - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   - {type: held}
   Gaming: [Esc, '1', '2', '3', '4', '5', '6', '7', '8', '9', '0', '-', Enter, Tab, Q, W, E, R, Y, U, I, O, P, +, '`', Shift, A, S, D, F, H, J, K, L, ;, '"', B, Ctrl,
     Z, X, C, V, N, M, ↑, <, '>', Cmd, Opt, T, G, ←, ↓, →, Space, Shift, Ctrl, Bksp, Opt, Enter]
@@ -258,7 +258,7 @@ layers:
   - F8
   - F9
   - F10
-  - F11
+  - ''
   - Tab
   - ''
   - Home
@@ -283,7 +283,7 @@ layers:
   - KP PLUS
   - KP MULTIPLY
   - KP NUM
-  - Esc
+  - ''
   - Cmd+Z
   - Cmd+X
   - Cmd+C
@@ -294,7 +294,7 @@ layers:
   - KP 3
   - KP ENTER
   - '='
-  - {t: Base, h: toggle}
+  - ''
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -331,7 +331,7 @@ layers:
   - {t: Ctrl, h: sticky}
   - {t: Opt, h: sticky}
   - {t: Cmd, h: sticky}
-  - ''
+  - Fwd
   - ''
   - Scroll ↑
   - Mouse ←
@@ -355,7 +355,7 @@ layers:
   - Mouse ↑
   - Scroll →
   - R click
-  - Fwd
+  - ''
   - Cmd+X
   - Cmd+C
   - Cmd+V
@@ -552,7 +552,7 @@ layers:
   - {type: held}
   - {t: ▽, type: trans}
   Magic:
-  - {t: Macro, h: sample}
+  - ''
   - BRI DN
   - BRI UP
   - PREV
@@ -561,9 +561,9 @@ layers:
   - MUTE
   - VOL DN
   - VOL UP
-  - ''
-  - BT CLR
   - BT CLR ALL
+  - BT CLR
+  - ''
   - Boot-loader
   - RGB SPI
   - RGB SAI
@@ -588,8 +588,8 @@ layers:
   - ''
   - ''
   - Reset
-  - Reset
   - ''
+  - Reset
   - BT 0
   - BT 1
   - BT 2
@@ -607,7 +607,7 @@ layers:
   - ''
   - ''
   - {t: Base, h: toggle}
-  - ''
+  - {t: Keypad, h: toggle}
   - {t: Autoshift, h: toggle}
   - ''
   - ''
