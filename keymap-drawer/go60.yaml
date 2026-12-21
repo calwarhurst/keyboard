@@ -425,7 +425,7 @@ layers:
   - R click
   - Back
   - L click
-  - {t: Lock, s: Mouse}
+  - {t: ▽, type: trans}
   - R click
   MouseSlow:
   - {t: ▽, type: trans}
@@ -666,7 +666,7 @@ layers:
   - ''
   - ''
   - {t: Autoshift, s: lock}
-  - {t: Keypad, s: lock}
+  - ''
   - ''
   - Mute
   - Play

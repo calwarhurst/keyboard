@@ -1949,12 +1949,10 @@ path.combo {
 <tspan x="0" dy="-0.6em">L</tspan><tspan x="0" dy="1.2em">click</tspan>
 </text>
 </g>
-<g transform="translate(622, 319) rotate(-30.0)" class="key keypos-58">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Lock</text>
-<a href="#Mouse">
-<text x="0" y="-26" class="key shifted layer-activator">Mouse</text>
-</a></g>
+<g transform="translate(622, 319) rotate(-30.0)" class="key trans keypos-58">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
+</g>
 <g transform="translate(684, 294) rotate(-15.0)" class="key keypos-59">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">
@@ -2925,9 +2923,6 @@ path.combo {
 </g>
 <g transform="translate(398, 319) rotate(30.0)" class="key keypos-55">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<a href="#Keypad">
-<text x="0" y="0" class="key tap layer-activator">Keypad</text>
-</a><text x="0" y="-26" class="key shifted">lock</text>
 </g>
 <g transform="translate(450, 360) rotate(45.0)" class="key keypos-56">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>

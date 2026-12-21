@@ -11,7 +11,6 @@ parse_config:
     "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol"}
     "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad"}
     "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse"}
-    "&to LAYER_KeypadLock": {t: "Keypad", s: "lock"}
     "&bspc_del": {t: "Bksp", s: "Del"}
     "&bt_m_0": {t: "BT 0", s: "clear"}
     "&bt_m_1": {t: "BT 1", s: "clear"}

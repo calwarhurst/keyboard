@@ -12,7 +12,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 |---|---|---|
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
-| Keypad | Hold Tab (left middle thumb), or lock it with Magic + Tab | Number pad on the right hand, navigation and editing on the left, F-keys |
+| Keypad | Hold Tab (left middle thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Magic | Hold Esc (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Typing | Magic + → (left lower row) | Base without home-row mods |
@@ -59,7 +59,7 @@ thumbs:   Mute, Play/Pause, Base (Space)
 
 - Prev, Vol −, Vol +, Next mirror ← ↓ ↑ → (index to pinky), as in Miryoku.
 - BT 0–3: tap selects the profile, double-tap disconnects it, Shift + tap selects and clears it. USB/BT toggles the output; Shift + it forces USB.
-- Left hand: Ctrl Opt Cmd Shift on the home row; Autoshift and Keypad lock on the Backspace and Tab thumbs; Typing and BT Clear All on the lower row.
+- Left hand: Ctrl Opt Cmd Shift on the home row; Autoshift on the Backspace thumb; Typing and BT Clear All on the lower row.
 - Each half: bootloader on the top-row outer key, reset on the home-row outer key.
 
 ### Keypad
@@ -110,7 +110,8 @@ In order. PR numbers are in this repo.
 12. **F-keys stay on Keypad (#9).** A separate Function layer on hold Backspace was tried and dropped: F-keys are rarely used (none of the configured apps bind them), so they don't need a prime key. F11 and F12 moved to the right outer column because the corners are gone.
 13. **Left pinky Tab removed (#9).** Tab is on the thumb.
 14. **Gaming is left-hand only (#9).** Games are played with a mouse in the right hand, so the Gaming layer's right half is empty. The left half is TailorKey's: Esc and 1–5 on the number row; Tab Q W E R, Shift A S D F and Ctrl Z X C V, shifted one column outward from Base so W A S D sit under the ring, middle and index fingers; Enter, `, B, T, G and Alt on the outer and lower keys; Space, Shift and Ctrl on the thumbs.
-15. **Magic's right hand follows Miryoku's media layer (#9).** Media on the home row mirrors the arrow keys (previous / volume down / volume up / next, index to pinky), Bluetooth profiles and output on the bottom row, lighting on the top row, play/pause and mute on the thumbs. Shift selects each key's second action (clear a profile, force USB, lower the backlight), so one key does both and the BT Clear key went. Modifiers on the left home row make Shift reachable. Screen brightness took the free top-row keys. Autoshift and Keypad lock moved to the left thumbs (Backspace and Tab) to free the right thumbs; Magic + Space still returns to Base.
+15. **Magic's right hand follows Miryoku's media layer (#9).** Media on the home row mirrors the arrow keys (previous / volume down / volume up / next, index to pinky), Bluetooth profiles and output on the bottom row, lighting on the top row, play/pause and mute on the thumbs. Shift selects each key's second action (clear a profile, force USB, lower the backlight), so one key does both and the BT Clear key went. Modifiers on the left home row make Shift reachable. Screen brightness took the free top-row keys. Autoshift moved to the left outer thumb (Backspace) to free the right thumbs; Magic + Space still returns to Base.
+16. **One way to lock a layer (#9).** Locking is always the left outer home-row key while holding the layer key (Symbol, Keypad, Mouse). The extra locks (Magic + Tab for Keypad, and a lock on the Mouse layer's Enter thumb) were removed. Autoshift and Typing aren't held layers, so Magic + Backspace and Magic + → still switch to them.
 
 ## Open questions
 

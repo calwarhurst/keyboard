@@ -928,7 +928,7 @@
   &tog LAYER_MouseLock    &msc SCRL_UP       &mmv MOVE_LEFT       &mmv MOVE_DOWN      &mmv MOVE_RIGHT    &msc SCRL_UP                                                                            &msc SCRL_UP  &mo LAYER_MouseFast  &mo LAYER_MouseWarp  &mo LAYER_MouseSlow  &mkp LCLK  &mkp MB4
   &none  &msc SCRL_DOWN  &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &msc SCRL_DOWN                                                                          &msc SCRL_DOWN       &msc SCRL_LEFT         &mmv MOVE_UP      &msc SCRL_RIGHT  &mkp RCLK  &none
                                    &kp LG(X)            &kp LG(C)            &kp LG(V)                                                                                                               &mmv MOVE_LEFT       &mmv MOVE_DOWN      &mmv MOVE_RIGHT
-                                                                                                        &mkp LCLK  &mkp RCLK  &mkp MB4  &mkp LCLK  &tog LAYER_MouseLock  &mkp RCLK
+                                                                                                        &mkp LCLK  &mkp RCLK  &mkp MB4  &mkp LCLK  &trans  &mkp RCLK
             >;
         };
 
@@ -965,7 +965,7 @@
             >;
         };
 
-        // Magic layer (hold the left inner thumb), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight on/off on the inner column, screen brightness − / + on middle / ring, backlight brightness on pinky (Shift: lower). Right thumbs: mute, play/pause, base (Space). Left: Ctrl Opt Cmd Shift on the home row for the Shift actions, Autoshift and Keypad lock on the outer and middle thumbs, Typing and BT Clear All on the lower row. Bootloader and reset on each half's outer column.
+        // Magic layer (hold the left inner thumb), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight on/off on the inner column, screen brightness − / + on middle / ring, backlight brightness on pinky (Shift: lower). Right thumbs: mute, play/pause, base (Space). Left: Ctrl Opt Cmd Shift on the home row for the Shift actions, Autoshift on the outer thumb, Typing and BT Clear All on the lower row. Bootloader and reset on each half's outer column.
         layer_Magic {
             bindings = <
   &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none
@@ -973,7 +973,7 @@
   &sys_reset            &kp LCTRL             &kp LALT              &kp LGUI              &kp LSHFT             &none                 &none                 &kp C_PREV            &kp C_VOL_DN          &kp C_VOL_UP          &kp C_NEXT            &sys_reset
   &none                 &none                 &none                 &none                 &none                 &none                 &out_m                &bt_m_0               &bt_m_1               &bt_m_2               &bt_m_3               &none
   &none                 &bt BT_CLR_ALL        &to LAYER_Typing      &none                 &none                 &none
-  &to LAYER_Autoshift   &to LAYER_KeypadLock  &none                 &kp C_MUTE            &kp C_PP              &to LAYER_HRM_macOS
+  &to LAYER_Autoshift   &none                 &none                 &kp C_MUTE            &kp C_PP              &to LAYER_HRM_macOS
             >;
         };
         // Flag layer (all transparent): turns on Symbol through the conditional layers below.
