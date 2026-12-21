@@ -898,15 +898,15 @@
             >;
         };
 
-        // Gaming layer (toggle with the B + left lower-row inner key combo, which also turns it off): left half only, for playing with a mouse in the right hand. Only the number row, the left home-row keys (Shift A S D, as TailorKey shifted them one column outward) and the keys next to them, and the thumbs: Space, R and G on the three thumbs, Enter on the lower-row inner key.
+        // Gaming layer (toggle with the B + left lower-row inner key combo, which on this layer is V + G, and also turns it off): left half only, for playing with a mouse in the right hand. The number row (1–5), the left home-row keys (Shift A S D, as TailorKey shifted them one column outward) and the keys next to them, plus R and V where TailorKey had them. Thumbs: Space, Ctrl, Esc; G on the lower-row inner key.
         layer_Gaming {
             bindings = <
-   &kp ESC     &kp N1    &kp N2  &kp N3  &kp N4  &kp N5                                                                &none    &none    &none         &none       &none      &none
-   &none    &kp TAB     &kp Q   &kp W   &kp E   &none                                                                 &none     &none     &none          &none        &none  &none
- &kp GRAVE  &kp LSHFT     &kp A   &kp S   &kp D   &kp F                                                                 &none     &none     &none          &none     &none    &none
-     &none  &kp LCTRL     &kp Z   &kp X   &kp C   &none                                                                 &none     &none    &none  &none  &none       &none
-                       &none   &none   &kp RET                                                                                &none  &none      &none
-                                                         &kp SPACE  &kp R  &kp G  &none  &none  &none
+   &none     &kp N1    &kp N2  &kp N3  &kp N4  &kp N5                                                                &none    &none    &none         &none       &none      &none
+   &none    &kp TAB     &kp Q   &kp W   &kp E   &kp R                                                                 &none     &none     &none          &none        &none  &none
+ &none  &kp LSHFT     &kp A   &kp S   &kp D   &kp F                                                                 &none     &none     &none          &none     &none    &none
+     &none  &none     &kp Z   &kp X   &kp C   &kp V                                                                 &none     &none    &none  &none  &none       &none
+                       &none   &none   &kp G                                                                                &none  &none      &none
+                                                         &kp SPACE  &kp LCTRL  &kp ESC  &none  &none  &none
             >;
         };
 
