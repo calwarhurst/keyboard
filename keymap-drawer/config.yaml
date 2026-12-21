@@ -13,6 +13,14 @@ parse_config:
     "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse"}
     "&to LAYER_KeypadLock": {t: "Keypad", s: "lock"}
     "&bspc_del": {t: "Bksp", s: "Del"}
+    "&bt_m_0": {t: "BT 0", s: "clear"}
+    "&bt_m_1": {t: "BT 1", s: "clear"}
+    "&bt_m_2": {t: "BT 2", s: "clear"}
+    "&bt_m_3": {t: "BT 3", s: "clear"}
+    "&out_m": {t: "USB/BT", s: "USB"}
+    "&rgb_bri_m": {t: "Light +", s: "Light −"}
+    "&rgb_ug RGB_TOG": "Light on/off"
+    "&to LAYER_Autoshift": {t: "Autoshift", s: "lock"}
     "&hyper_sticky": {t: "Hyper", h: "one-shot"}
     "&meh_sticky": {t: "Meh", h: "one-shot"}
     "&sys_reset": "Reset"

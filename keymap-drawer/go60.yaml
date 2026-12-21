@@ -627,49 +627,49 @@ layers:
   - ''
   - ''
   - ''
-  - RGB BRI
-  - RGB TOG
   - ''
-  - Vol −
-  - Mute
-  - Vol +
   - ''
+  - Light on/off
+  - ''
+  - Bright −
+  - Bright +
+  - {t: Light +, s: Light −}
   - Boot-loader
   - Reset
-  - ''
-  - ''
-  - ''
-  - RGB BRD
+  - Ctrl
+  - Opt
+  - Cmd
+  - Shift
   - ''
   - ''
   - Prev
-  - Play
+  - Vol −
+  - Vol +
   - Next
-  - ''
   - Reset
   - ''
-  - BT CLR
-  - BT 0
-  - BT 1
-  - BT 2
-  - BT 3
-  - ''
-  - Bright −
-  - ''
-  - Bright +
   - ''
   - ''
-  - OUT USB
+  - ''
+  - ''
+  - ''
+  - {t: USB/BT, s: USB}
+  - {t: BT 0, s: clear}
+  - {t: BT 1, s: clear}
+  - {t: BT 2, s: clear}
+  - {t: BT 3, s: clear}
+  - ''
+  - ''
   - BT CLR ALL
   - {t: Typing, h: toggle}
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - {t: Autoshift, h: toggle}
+  - {t: Autoshift, s: lock}
   - {t: Keypad, s: lock}
+  - ''
+  - Mute
+  - Play
   - {t: Base, h: toggle}
   SymbolHold:
   - {t: ▽, type: trans}

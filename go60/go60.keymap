@@ -965,15 +965,15 @@
             >;
         };
 
-        // Magic layer (hold the left inner thumb). Right hand: media, rows by kind and columns by direction: top row volume down / mute / up, home row previous / play-pause / next (index on previous), bottom row brightness down / up. Right thumbs lock a layer: Space = base, Enter = Keypad, inner = Autoshift; → = Typing. Bootloader and reset are on each half's outer column (Tab and the key below it). Bluetooth is on the left hand: profiles 0–3 on the bottom row, Clear (current profile) just outside them, Clear All below BT 1 next to USB.
+        // Magic layer (hold the left inner thumb), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight on/off on the inner column, screen brightness − / + on middle / ring, backlight brightness on pinky (Shift: lower). Right thumbs: mute, play/pause, base (Space). Left: Ctrl Opt Cmd Shift on the home row for the Shift actions, Autoshift and Keypad lock on the outer and middle thumbs, Typing and BT Clear All on the lower row. Bootloader and reset on each half's outer column.
         layer_Magic {
             bindings = <
- &none     &none     &none       &none        &none         &none                                                                            &none  &none  &none   &none  &none  &none
-   &bootloader  &none            &none            &none             &rgb_ug RGB_BRI  &rgb_ug RGB_TOG                                                                                 &none         &kp C_VOL_DN         &kp C_MUTE   &kp C_VOL_UP       &none     &bootloader
-    &sys_reset  &none            &none            &none             &rgb_ug RGB_BRD  &none                                                                                           &none         &kp C_PREV         &kp C_PP   &kp C_NEXT       &none      &sys_reset
-         &none            &bt BT_CLR            &bt_0            &bt_1             &bt_2            &bt_3                                                                                 &none         &kp C_BRI_DN         &none   &kp C_BRI_UP       &none           &none
-                                    &out OUT_USB            &bt BT_CLR_ALL  &to LAYER_Typing                                                                                                                &none         &none   &none
-                                                                                                      &none   &none  &none   &to LAYER_Autoshift   &to LAYER_KeypadLock   &to LAYER_HRM_macOS
+  &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none
+  &bootloader           &none                 &none                 &none                 &none                 &none                 &rgb_ug RGB_TOG       &none                 &kp C_BRI_DN          &kp C_BRI_UP          &rgb_bri_m            &bootloader
+  &sys_reset            &kp LCTRL             &kp LALT              &kp LGUI              &kp LSHFT             &none                 &none                 &kp C_PREV            &kp C_VOL_DN          &kp C_VOL_UP          &kp C_NEXT            &sys_reset
+  &none                 &none                 &none                 &none                 &none                 &none                 &out_m                &bt_m_0               &bt_m_1               &bt_m_2               &bt_m_3               &none
+  &none                 &bt BT_CLR_ALL        &to LAYER_Typing      &none                 &none                 &none
+  &to LAYER_Autoshift   &to LAYER_KeypadLock  &none                 &kp C_MUTE            &kp C_PP              &to LAYER_HRM_macOS
             >;
         };
         // Flag layer (all transparent): turns on Symbol through the conditional layers below.
@@ -1043,6 +1043,77 @@
             >;
         };
 
+    };
+};
+
+
+// Magic layer helpers, after Miryoku's media layer: Shift + a key gives its second action.
+/ {
+    macros {
+        bt_clear_0: bt_clear_0 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&out OUT_BLE>, <&bt BT_SEL 0>, <&bt BT_CLR>;
+        };
+        bt_clear_1: bt_clear_1 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&out OUT_BLE>, <&bt BT_SEL 1>, <&bt BT_CLR>;
+        };
+        bt_clear_2: bt_clear_2 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&out OUT_BLE>, <&bt BT_SEL 2>, <&bt BT_CLR>;
+        };
+        bt_clear_3: bt_clear_3 {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&out OUT_BLE>, <&bt BT_SEL 3>, <&bt BT_CLR>;
+        };
+    };
+    behaviors {
+        // BT 0: tap selects the profile (double-tap: disconnect), Shift + tap selects and clears it
+        bt_m_0: bt_m_0 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt_0>, <&bt_clear_0>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+        // BT 1: tap selects the profile (double-tap: disconnect), Shift + tap selects and clears it
+        bt_m_1: bt_m_1 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt_1>, <&bt_clear_1>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+        // BT 2: tap selects the profile (double-tap: disconnect), Shift + tap selects and clears it
+        bt_m_2: bt_m_2 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt_2>, <&bt_clear_2>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+        // BT 3: tap selects the profile (double-tap: disconnect), Shift + tap selects and clears it
+        bt_m_3: bt_m_3 {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&bt_3>, <&bt_clear_3>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+        // Output: tap toggles USB / Bluetooth, Shift + tap forces USB
+        out_m: out_m {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&out OUT_TOG>, <&out OUT_USB>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+        // Backlight brightness: tap raises it, Shift + tap lowers it
+        rgb_bri_m: rgb_bri_m {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&rgb_ug RGB_BRI>, <&rgb_ug RGB_BRD>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
     };
 };
 
