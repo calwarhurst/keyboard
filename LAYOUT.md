@@ -28,8 +28,8 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 ### Base
 
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
-- Number row 1–0. Right outer column: `\` and `'`. Lower row: Home ← → on the left, ↑ ↓ End on the right.
-- Empty: the four corner keys, and the left pinky's outer keys on the top and home rows.
+- Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: Home ← → on the left, ↑ ↓ End on the right.
+- Empty: the four corner keys.
 - Left thumbs, outside in: Backspace (Shift + Backspace = Delete), Tab (hold: Keypad), Esc (hold: Magic).
 - Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
 
@@ -112,6 +112,7 @@ In order. PR numbers are in this repo.
 14. **Gaming is left-hand only (#9).** Games are played with a mouse in the right hand, so the Gaming layer's right half is empty. The left half is TailorKey's: Esc and 1–5 on the number row; Tab Q W E R, Shift A S D F and Ctrl Z X C V, shifted one column outward from Base so W A S D sit under the ring, middle and index fingers; Enter, `, B, T, G and Alt on the outer and lower keys; Space, Shift and Ctrl on the thumbs.
 15. **Magic's right hand follows Miryoku's media layer (#9).** Media on the home row mirrors the arrow keys (previous / volume down / volume up / next, index to pinky), Bluetooth profiles and output on the bottom row, lighting on the top row, play/pause and mute on the thumbs. Shift selects each key's second action (clear a profile, force USB, lower the backlight), so one key does both and the BT Clear key went. Modifiers on the left home row make Shift reachable. Screen brightness took the free top-row keys. Autoshift moved to the left outer thumb (Backspace) to free the right thumbs; Magic + Space still returns to Base.
 16. **One way to lock a layer (#9).** Locking is always the left outer home-row key while holding the layer key (Symbol, Keypad, Mouse). The extra locks (Magic + Tab for Keypad, and a lock on the Mouse layer's Enter thumb) were removed. Autoshift and Typing aren't held layers, so Magic + Backspace and Magic + → still switch to them.
+17. **= and - on the left pinky (#9).** TailorKey had them in the corners, which were removed, leaving them only on the Symbol layer. They're now on the left pinky's outer column, `-` directly left of A and `=` above it, in the keys freed by Tab and Magic. Autoshift gets the same keys with hold-to-shift. On Symbol, Keypad and Mouse the `-` key is still the layer lock.
 
 ## Open questions
 
