@@ -15,9 +15,6 @@
 <svg id="mdi:division">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-division" viewBox="0 0 24 24"><path d="M19,13H5V11H19V13M12,5A2,2 0 0,1 14,7A2,2 0 0,1 12,9A2,2 0 0,1 10,7A2,2 0 0,1 12,5M12,15A2,2 0 0,1 14,17A2,2 0 0,1 12,19A2,2 0 0,1 10,17A2,2 0 0,1 12,15Z" /></svg>
 </svg>
-<svg id="mdi:keyboard-return">
-<svg xmlns="http://www.w3.org/2000/svg" id="mdi-keyboard-return" viewBox="0 0 24 24"><path d="M19,7V11H5.83L9.41,7.41L8,6L2,12L8,18L9.41,16.58L5.83,13H21V7H19Z" /></svg>
-</svg>
 <svg id="mdi:minus">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-minus" viewBox="0 0 24 24"><path d="M19,13H5V11H19V13Z" /></svg>
 </svg>
@@ -1971,10 +1968,9 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
 <text x="0" y="-4" class="key num tap">3</text>
 </g>
-<g transform="translate(870, 225)" class="key arith keypos-45">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
-<use href="#mdi:keyboard-return" xlink:href="#mdi:keyboard-return" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:keyboard-return"/>
+<g transform="translate(870, 225)" class="key none keypos-45">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(930, 264)" class="key cmp keypos-46">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key cmp side"/>

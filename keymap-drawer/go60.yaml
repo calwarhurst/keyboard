@@ -351,7 +351,7 @@ layers:
   - {t: '1', type: num}
   - {t: '2', type: num}
   - {t: '3', type: num}
-  - {t: '$$mdi:keyboard-return$$', type: arith}
+  - {type: none}
   - {t: '=', type: cmp}
   - {type: none}
   - {t: Num Lock, type: arith}
