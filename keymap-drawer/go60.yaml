@@ -51,13 +51,13 @@ layers:
   - ''
   - ←
   - →
-  - ''
+  - {t: Bksp, s: Del}
   - Tab
   - ↑
   - ↓
-  - {t: Bksp, s: Del}
   - {t: Esc, h: Keypad}
   - {t: Launcher, h: Magic}
+  - ''
   - {t: Hyper, h: tap or hold}
   - {t: Enter, h: Mouse}
   - {t: Space, h: Symbol}
@@ -234,13 +234,13 @@ layers:
   - ''
   - ''
   - ''
-  - ''
-  - ''
-  - ''
-  - ''
   - \
+  - ''
+  - ''
+  - ''
   - '?'
   - _
+  - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -323,49 +323,49 @@ layers:
   - Home
   - ↑
   - End
-  - PG UP
-  - KP 7
-  - KP 8
-  - KP 9
-  - KP MINUS
-  - KP SLASH
+  - PgUp
+  - '7'
+  - '8'
+  - '9'
+  - $$mdi:minus$$
+  - $$mdi:division$$
   - F11
   - {t: Lock, s: Keypad}
-  - Cmd+Shift+Z
+  - $$mdi:redo$$
   - ←
   - ↓
   - →
-  - PG DN
-  - KP 4
-  - KP 5
-  - KP 6
-  - KP PLUS
-  - KP MULTIPLY
+  - PgDn
+  - '4'
+  - '5'
+  - '6'
+  - $$mdi:plus$$
+  - $$mdi:multiplication$$
   - F12
   - ''
-  - Cmd+Z
-  - Cmd+X
-  - Cmd+C
-  - Cmd+V
-  - Shift+Cmd+V
-  - KP 1
-  - KP 2
-  - KP 3
-  - KP ENTER
+  - $$mdi:undo$$
+  - $$mdi:content-cut$$
+  - $$mdi:content-copy$$
+  - $$mdi:content-paste$$
+  - {t: '$$mdi:content-paste$$', s: Shift}
+  - '1'
+  - '2'
+  - '3'
+  - $$mdi:keyboard-return$$
   - {t: '=', s: +}
   - ''
-  - KP NUM
+  - Num Lock
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - KP 0
-  - KP DOT
-  - KP ENTER
+  - '0'
+  - .
+  - $$mdi:keyboard-return$$
   - ''
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - KP 0
+  - '0'
   Mouse:
   - ''
   - ''
@@ -415,9 +415,9 @@ layers:
   - Scroll →
   - R click
   - ''
-  - Cmd+X
-  - Cmd+C
-  - Cmd+V
+  - $$mdi:content-cut$$
+  - $$mdi:content-copy$$
+  - $$mdi:content-paste$$
   - Mouse ←
   - Mouse ↓
   - Mouse →
@@ -662,15 +662,15 @@ layers:
   - ''
   - BT CLR ALL
   - {t: Typing, h: toggle}
-  - ''
+  - {t: Base, h: toggle}
   - ''
   - ''
   - {t: Autoshift, s: lock}
   - ''
   - ''
+  - ''
   - $$mdi:volume-off$$
   - $$mdi:play-pause$$
-  - {t: Base, h: toggle}
   SymbolHold:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1038,8 +1038,12 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
+- p: [41, 56]
+  k: {t: Gaming, h: toggle}
+  l: [HRM_macOS, Autoshift, Typing]
 - p: [41, 50]
   k: {t: Gaming, h: toggle}
+  l: [Gaming]
 - p: [1, 13]
   k: F1
   l: [HRM_macOS, Typing, Autoshift]
@@ -1085,7 +1089,7 @@ combos:
 - p: [54, 59]
   k: CAPS
   l: [HRM_macOS, Autoshift, Typing]
-- p: [40, 50]
+- p: [40, 56]
   k: '&mod_tab_chord_v2_TKZ LCTRL 0'
   l: [HRM_macOS, Autoshift, Typing]
 - p: [54, 41]

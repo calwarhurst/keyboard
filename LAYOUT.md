@@ -12,16 +12,18 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 |---|---|---|
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
-| Keypad | Hold Esc (left middle thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
+| Keypad | Hold Esc (left outer thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
-| Magic | Hold the launcher key (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
+| Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Typing | Magic + the left lower-row inner key | Base without home-row mods |
-| Autoshift | Magic + Backspace | Tap a key for it, hold it for its shifted character |
-| Gaming | Combo: B + the left lower-row inner key (again to turn it off) | Left half only, for playing with a mouse in the right hand |
+| Autoshift | Magic + the left outer thumb (Esc on Base) | Tap a key for it, hold it for its shifted character |
+| Gaming | Combo: B + the left inner thumb; on Gaming, V + G turns it off | Left half only, for playing with a mouse in the right hand |
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
-**Back to Base from anywhere:** Magic + Space.
+**Back to Base from anywhere:** Magic + Tab (the right lower-row key under M).
+
+**Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys come last. A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
 
 **Layer lock:** while holding Symbol, Keypad or Mouse, tap the left outer home-row key to keep the layer on. Tap it again to unlock.
 
@@ -30,7 +32,7 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the four corner keys.
-- Left thumbs, outside in: Backspace (Shift + Backspace = Delete), Esc (hold: Keypad), launcher (hold: Magic). The launcher key sends Cmd + Space, which opens Vicinae. Tab is on the right lower row, under M.
+- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Esc on the outer thumb (hold: Keypad), Backspace on the lower-row inner key (Shift + Backspace = Delete). The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
 - Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
 
 ### Symbol
@@ -43,7 +45,7 @@ left  home: ! * / = &     right home: # ( ) ; "
 left  bot:  ~ + [ ] %     right bot:  @ : , . '
 ```
 
-Left thumbs: `\` `?` `_`. The right thumbs can't be used because the right thumb is holding Space.
+Left primary thumb keys, inside out: `_` (middle thumb), `?` (outer thumb), `\` (lower-row inner key); the inner thumb is empty. The right thumbs can't be used because the right thumb is holding Space.
 
 Shift does nothing on this layer: every shifted symbol has its own key here, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `,` `.` `'` `\`) ignore Shift.
 
@@ -56,12 +58,12 @@ Right hand after [Miryoku's media layer](https://github.com/manna-harbour/miryok
 top:      Light on/off  —      Bright −  Bright +  Light + (Shift: −)
 home:     —            Prev    Vol −     Vol +     Next
 bottom:   USB/BT       BT 0    BT 1      BT 2      BT 3
-thumbs:   Mute, Play/Pause, Base (Space)
+thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 ```
 
 - Prev, Vol −, Vol +, Next mirror ← ↓ ↑ → (index to pinky), as in Miryoku.
 - BT 0–3: tap selects the profile, double-tap disconnects it, Shift + tap selects and clears it. USB/BT toggles the output; Shift + it forces USB.
-- Left hand: Ctrl Opt Cmd Shift on the home row; Autoshift on the Backspace thumb; Typing and BT Clear All on the lower row.
+- Left hand: Ctrl Opt Cmd Shift on the home row; Autoshift on the outer thumb; Typing and BT Clear All on the lower row.
 - Each half: bootloader on the top-row outer key, reset on the home-row outer key.
 
 ### Keypad
@@ -84,10 +86,10 @@ thumbs:   Mute, Play/Pause, Base (Space)
 | 0 + top-right corner | F12 |
 | M + Tab (the key below M) | One-shot Hyper |
 | , + the key below it (↑) | One-shot Meh |
-| Backspace + Space (both outer thumbs) | Caps Lock |
-| V + the key below it | Ctrl-Tab switcher |
-| Backspace + B | Cmd-Tab switcher |
-| B + the left lower-row inner key | Toggle Gaming (on the Gaming layer these keys are V and G) |
+| Both outer thumbs (Esc + Space) | Caps Lock |
+| V + the left inner thumb | Ctrl-Tab switcher |
+| Esc (left outer thumb) + B | Cmd-Tab switcher |
+| B + the left inner thumb | Gaming on (on the Gaming layer, V + G turns it off) |
 
 ### Firmware settings
 
@@ -120,10 +122,12 @@ In order. PR numbers are in this repo.
 20. **Gaming adjusted (#9).** R and V are back where TailorKey had them (top-row and bottom-row index-reach keys). Esc and Ctrl moved to thumbs (Space, Ctrl, Esc on the three thumbs) and G went back to the lower-row inner key; ` and the pinky's Ctrl were removed, and Enter is gone from the layer. The toggle combo is now V + G on this layer.
 21. **No Shift on the Symbol layer (#9).** Shift + a Symbol key used to type its shifted character, which is already on the layer as its own key, and the drawing showed those shifted characters, which was confusing. The layer's unshifted symbols now ignore Shift (mod-morphs `ns_*` that mask it), and their drawing has no Shift labels.
 22. **Launcher on the left inner thumb, Tab under M (#9).** The inner thumb taps Cmd + Space, Vicinae's toggle shortcut, and still holds Magic. Tab moved to the empty right lower-row key under M. A keyboard can only send keystrokes, so the launcher is reached through its shortcut; the shortcut is set in Vicinae's config in home-manager-config. The M + that key combo (one-shot Hyper) is now M + Tab.
+23. **Primary thumb keys (#9).** The three outer keys of each thumb row (outer thumb, middle thumb, and the lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; the inner thumb is the hardest. On every layer where the lower-row inner key was free and the inner thumb was used, the thumb keys moved one key outward. Base left: launcher/Magic to the middle thumb, Esc/Keypad to the outer thumb, Backspace to the lower-row inner key, inner thumb empty. Symbol left: `_` to the middle thumb, `?` to the outer thumb, `\` to the lower-row inner key. Magic right: mute to the middle thumb, play/pause to the outer thumb, Base to the key under M (so Magic + Tab returns to Base). Other layers already used the lower-row inner key or had nothing on the inner thumb. Combos stay on the same physical keys, so Caps Lock is now Esc + Space and Cmd-Tab is Esc + B; Ctrl-Tab (V + …) and the Gaming toggle (B + …) moved from the lower-row inner key to the emptied inner thumb, so they don't delay Backspace, and V + G still turns Gaming off on that layer. Backspace's new key was added to the left home-row mods' hold-trigger keys, so home-row Shift + Backspace still gives Delete.
+24. **Keypad drawing (#9).** The keypad keys are drawn without the "KP" prefix, and the operators (+ − × ÷), Enter and the edit shortcuts (undo, redo, cut, copy, paste) are drawn as icons.
 
 ## Open questions
 
-- The Typing layer has no Shift: its left inner thumb is launcher/Magic from Base.
+- The Typing layer has no Shift: its left thumbs are the same as Base.
 
 ## External references
 
