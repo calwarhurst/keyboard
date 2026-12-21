@@ -221,20 +221,20 @@
     };
 };
 
-// Left touchpad scroll speed: TailorKey sent its movement to scroll unscaled, which scrolls far too fast on macOS. Everything below is divided by about 6 (base 1/6, MouseSlow 1/16, MouseFast 1/4, MouseWarp 3/4, keeping TailorKey's order slow < base < fast < warp). Raise or lower the base 1 6 to tune it.
+// Left touchpad scroll speed: TailorKey sent its movement to scroll unscaled, which scrolls far too fast on macOS. Everything below is divided by about 16 (base 1/16, MouseSlow 1/40, MouseFast 3/32, MouseWarp 9/32, keeping TailorKey's order slow < base < fast < warp). Raise or lower the base 1 16 to tune it.
 &cirque_lh_listener {
-    input-processors = <&zip_xy_scaler 1 6>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_MouseHold 250>;
+    input-processors = <&zip_xy_scaler 1 16>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_MouseHold 250>;
     layer_MouseSlow {
         layers = <LAYER_MouseSlow>;
-        input-processors = <&zip_xy_scaler 1 16>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_xy_scaler 1 40>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
     };
     layer_MouseFast {
         layers = <LAYER_MouseFast>;
-        input-processors = <&zip_xy_scaler 1 4>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_xy_scaler 3 32>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
     };
     layer_MouseWarp {
         layers = <LAYER_MouseWarp>;
-        input-processors = <&zip_xy_scaler 3 4>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
+        input-processors = <&zip_xy_scaler 9 32>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
     };
 };
 
