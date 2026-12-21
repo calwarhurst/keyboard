@@ -17,7 +17,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Magic | Hold Esc (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Typing | Magic + → (left lower row) | Base without home-row mods |
 | Autoshift | Magic + right inner thumb | Tap a key for it, hold it for its shifted character |
-| Gaming | Combo: B + → | TailorKey's gaming layer, left as it was |
+| Gaming | Combo: B + → (again to turn it off) | Left half only, for playing with a mouse in the right hand |
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
@@ -75,7 +75,7 @@ Left thumbs: `\` `?` `_`. The right thumbs can't be used because the right thumb
 | Backspace + Space (both outer thumbs) | Caps Lock |
 | V + → | Ctrl-Tab switcher |
 | Backspace + B | Cmd-Tab switcher |
-| B + → | Toggle Gaming |
+| B + → | Toggle Gaming (on the Gaming layer these keys are V and G) |
 
 ### Firmware settings
 
@@ -99,11 +99,11 @@ In order. PR numbers are in this repo.
 11. **Bluetooth clear keys on the left (#9).** Next to the other Bluetooth keys instead of on the right half.
 12. **F-keys stay on Keypad (#9).** A separate Function layer on hold Backspace was tried and dropped: F-keys are rarely used (none of the configured apps bind them), so they don't need a prime key. F11 and F12 moved to the right outer column because the corners are gone.
 13. **Left pinky Tab removed (#9).** Tab is on the thumb.
+14. **Gaming is left-hand only (#9).** Games are played with a mouse in the right hand, so the Gaming layer's right half is empty. The left half is TailorKey's: Esc and 1–5 on the number row; Tab Q W E R, Shift A S D F and Ctrl Z X C V, shifted one column outward from Base so W A S D sit under the ring, middle and index fingers; Enter, `, B, T, G and Alt on the outer and lower keys; Space, Shift and Ctrl on the thumbs.
 
 ## Open questions
 
 - The Typing layer has no Shift: its left inner thumb is Esc/Magic from Base.
-- Gaming is TailorKey's, untouched, and reachable only through its combo.
 
 ## External references
 
