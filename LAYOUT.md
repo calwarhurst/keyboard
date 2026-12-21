@@ -45,6 +45,8 @@ left  bot:  ~ + [ ] %     right bot:  @ : , . '
 
 Left thumbs: `\` `?` `_`. The right thumbs can't be used because the right thumb is holding Space.
 
+Shift does nothing on this layer: every shifted symbol has its own key here, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `,` `.` `'` `\`) ignore Shift.
+
 ### Magic
 
 Right hand after [Miryoku's media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Shift (left home row) gives a key's second action.
@@ -116,6 +118,7 @@ In order. PR numbers are in this repo.
 18. **Arrows outward, no Home/End, Esc and Tab swapped (#9).** Home and End went (Cmd + ← / → does the same on macOS), and the arrows moved one key outward into their places: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. The combos stay on the same physical keys, so some now use the emptied inner lower-row keys. Autoshift's `[` on the right lower row was removed so ↓ shows through. Esc and Tab swapped thumbs (Esc on the middle thumb, Tab on the inner one); the holds stayed put, so Esc's thumb still holds Keypad and Tab's holds Magic.
 19. **Gaming trimmed to the keys around the hand (#9).** Only the number row, the home positions (Shift, A, S and W for the middle finger, D) and the keys right next to them are left: Esc 1–5, Tab Q W E, ` Shift A S D F, Ctrl Z X C. B, V, T, Alt, the outer Enter and the top-row R went. The four thumb keys (the three thumbs plus the lower-row inner key) carry common game actions instead of Shift and Ctrl, which the pinky already has: Space, R (reload) and G on the thumbs, Enter on the lower-row inner key. The B + lower-row-inner combo still toggles the layer.
 20. **Gaming adjusted (#9).** R and V are back where TailorKey had them (top-row and bottom-row index-reach keys). Esc and Ctrl moved to thumbs (Space, Ctrl, Esc on the three thumbs) and G went back to the lower-row inner key; ` and the pinky's Ctrl were removed, and Enter is gone from the layer. The toggle combo is now V + G on this layer.
+21. **No Shift on the Symbol layer (#9).** Shift + a Symbol key used to type its shifted character, which is already on the layer as its own key, and the drawing showed those shifted characters, which was confusing. The layer's unshifted symbols now ignore Shift (mod-morphs `ns_*` that mask it), and their drawing has no Shift labels.
 
 ## Open questions
 

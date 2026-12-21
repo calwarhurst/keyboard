@@ -12,6 +12,18 @@ parse_config:
     "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad"}
     "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse"}
     "&bspc_del": {t: "Bksp", s: "Del"}
+    # Symbol layer keys that ignore Shift: no Shift label
+    "&ns_grave": "`"
+    "&ns_minus": "-"
+    "&ns_fslh": "/"
+    "&ns_equal": "="
+    "&ns_semi": ";"
+    "&ns_lbkt": "["
+    "&ns_rbkt": "]"
+    "&ns_comma": ","
+    "&ns_dot": "."
+    "&ns_sqt": "'"
+    "&ns_bslh": "\\"
     "&bt_m_0": {t: "BT 0", s: "clear"}
     "&bt_m_1": {t: "BT 1", s: "clear"}
     "&bt_m_2": {t: "BT 2", s: "clear"}
