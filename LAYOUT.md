@@ -106,10 +106,10 @@ Lock on the left outer home-row key; everything else is empty.
 ### Mouse
 
 - The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
-- Left hand, one copy each: pointer ↑ ← ↓ → on E S D F, scroll ← → on W and R, scroll ↑ ↓ on the pinky (A and Z).
-- Slow, warp and fast speed on both hands (left bottom row, right home row) and clicks on both hands, since they work with either touchpad while the other hand presses the key.
-- Clicks on the thumbs (not the inner ones) and right pinky; back and forward buttons; sticky modifiers on the right top row; cut, copy and paste on the left lower row.
-- Keys that do their job on their own (pointer and scroll keys) aren't duplicated.
+- Left hand: scroll ← → on W and R, scroll ↑ ↓ on the pinky (A and Z); left click on the outer thumb, right click on the middle thumb.
+- Slow, Warp and Fast on both bottom rows, mirrored by finger (ring, middle, index: X C V on the left, . , M on the right), since they work with either touchpad while the other hand presses the key.
+- Right home row: sticky Shift Cmd Opt Ctrl on J K L ;, where Base has its home-row mods.
+- No pointer-move keys, cut/copy/paste or back/forward; clicks only on the left thumbs.
 
 ### Combos (on Base)
 
@@ -194,6 +194,7 @@ In order. PR numbers are in this repo.
 43. **F-key grid next to the pinky column (#9).** The 3×3 F1–F9 grid moved one column outward onto the ring, middle and index fingers, so it runs straight on from F10–F12 on the pinky column with no gap, the same shape as Miryoku's function layer. The inner index column is now empty.
 44. **F10–F12 on the inner index column (#9).** They moved from the pinky column to the inner index column, so they read straight on from F9, F6 and F3 and the weak pinky is free. The pinky column of Function is now empty.
 45. **Mouse: no duplicate pointer or scroll keys (#9).** Keys that move the pointer or scroll do their job on their own, so a second copy adds nothing; the right hand's copies (scroll ↑ ↓ under the index finger, scroll ← → and pointer ↑ on the bottom row, pointer ← ↓ → on the lower row) and the left inner-column scroll ↑ ↓ went. The left hand keeps one of each, since the right hand is usually on the pointer touchpad. Speed keys and clicks stay on both hands: they're used together with a touchpad, so whichever hand is free must reach them.
+46. **Mouse slimmed down (#9).** The pointer-move keys, cut/copy/paste and back/forward went, and so did the right hand's clicks (left click on the pinky, right click on the pinky and outer thumb), leaving the clicks on the left thumbs. The right hand's sticky modifiers moved from the top row to the home row in Base's home-row-mod order (Shift Cmd Opt Ctrl on J K L ;), and its speed keys moved to the bottom row so Slow, Warp and Fast mirror the left hand's by finger.
 
 ## Open questions
 

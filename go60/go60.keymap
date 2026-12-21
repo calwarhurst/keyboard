@@ -748,14 +748,15 @@
             >;
         };
 
+        // Mouse layer (hold Enter, or touch a touchpad): scroll keys on the left (← → on W and R, ↑ ↓ on the pinky), left click on the left outer thumb and right click on the left middle thumb, Slow Warp Fast speed on both bottom rows mirrored by finger (ring, middle, index), and sticky Shift Cmd Opt Ctrl on the right home row where Base has its home-row mods. No pointer-move keys, cut/copy/paste or back/forward.
         layer_Mouse {
             bindings = <
-  &none           &none                &none                &none                &none           &none                                                                                   &none                &none                &none                &none      &none     &none
-  &none           &none       &msc SCRL_LEFT         &mmv MOVE_UP      &msc SCRL_RIGHT           &none                                                                                   &none            &sk RSHFT            &sk RCTRL             &sk RALT   &sk RGUI     &mkp MB5
-  &tog LAYER_MouseLock    &msc SCRL_UP       &mmv MOVE_LEFT       &mmv MOVE_DOWN      &mmv MOVE_RIGHT    &none                                                                                   &none         &mo LAYER_MouseFast  &mo LAYER_MouseWarp  &mo LAYER_MouseSlow  &mkp LCLK  &mkp MB4
-  &none  &msc SCRL_DOWN  &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &none                                                                                   &none                &none                  &none             &none            &mkp RCLK  &none
-                                   &kp LG(X)            &kp LG(C)            &kp LG(V)                                                                                                               &none                &none               &none          
-                                                                                                        &mkp LCLK  &mkp RCLK  &none     &none      &trans  &mkp RCLK
+  &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none
+  &none      &none      &msc SCRL_LEFT  &none      &msc SCRL_RIGHT  &none      &none      &none      &none      &none      &none      &none
+  &tog LAYER_MouseLock  &msc SCRL_UP  &none      &none      &none      &none      &none      &sk RSHFT  &sk RGUI   &sk RALT   &sk RCTRL  &none
+  &none      &msc SCRL_DOWN  &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &none      &none      &mo LAYER_MouseFast  &mo LAYER_MouseWarp  &mo LAYER_MouseSlow  &none      &none
+  &none      &none      &none      &none      &none      &none
+  &mkp LCLK  &mkp RCLK  &none      &none      &trans     &none
             >;
         };
 

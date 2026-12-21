@@ -382,27 +382,27 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Scroll ←, type: mouse}
-  - {t: Mouse ↑, type: mouse}
+  - {type: none}
   - {t: Scroll →, type: mouse}
   - {type: none}
   - {type: none}
-  - {t: Shift, h: sticky}
-  - {t: Ctrl, h: sticky}
-  - {t: Opt, h: sticky}
-  - {t: Cmd, h: sticky}
-  - {t: Fwd, type: mouse}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: Lock, s: Mouse, type: layer}
   - {t: Scroll ↑, type: mouse}
-  - {t: Mouse ←, type: mouse}
-  - {t: Mouse ↓, type: mouse}
-  - {t: Mouse →, type: mouse}
   - {type: none}
   - {type: none}
-  - {t: Fast, h: speed, type: mouse}
-  - {t: Warp, h: speed, type: mouse}
-  - {t: Slow, h: speed, type: mouse}
-  - {t: L click, type: mouse}
-  - {t: Back, type: mouse}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: Shift, h: sticky}
+  - {t: Cmd, h: sticky}
+  - {t: Opt, h: sticky}
+  - {t: Ctrl, h: sticky}
+  - {type: none}
   - {type: none}
   - {t: Scroll ↓, type: mouse}
   - {t: Slow, h: speed, type: mouse}
@@ -410,14 +410,14 @@ layers:
   - {t: Fast, h: speed, type: mouse}
   - {type: none}
   - {type: none}
+  - {t: Fast, h: speed, type: mouse}
+  - {t: Warp, h: speed, type: mouse}
+  - {t: Slow, h: speed, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: R click, type: mouse}
   - {type: none}
-  - {t: ⌘X, type: edit}
-  - {t: ⌘C, type: edit}
-  - {t: ⌘V, type: edit}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -426,7 +426,7 @@ layers:
   - {type: none}
   - {type: none}
   - {t: ▽, type: trans}
-  - {t: R click, type: mouse}
+  - {type: none}
   MouseSlow:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
