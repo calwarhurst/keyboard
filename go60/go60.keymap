@@ -658,14 +658,6 @@
     combos {
         compatible = "zmk,combos";
 
-        // Gaming layer on: B + the left inner thumb (empty on Base). The Gaming layer's own right outer thumb key returns to Base.
-        combo_gaming_layer_v1_TKZ {
-            timeout-ms = <50>;
-            key-positions = <POS_LH_C1R4 POS_LH_T3>;
-            bindings = <&tog LAYER_Gaming>;
-            layers = <LAYER_HRM_macOS LAYER_Autoshift LAYER_Typing>;
-        };
-
         // Caps Lock: both home thumbs (Backspace + Space) - TailorKey
         combo_capslock_v1_TKZ {
             timeout-ms = <50>;
@@ -729,7 +721,7 @@
             >;
         };
 
-        // Gaming layer (on: B + left inner thumb combo from Base, Typing or Autoshift; back to Base: the right outer thumb, Space's key on Base): left half only, for playing with a mouse in the right hand. Number row 1–5, Tab Q W E R, A S D F, Z X C V. Thumbs: Space (outer), Shift (middle), Esc (inner); Ctrl on the lower-row inner key.
+        // Gaming layer (nothing switches to it for now; back to Base: the right outer thumb, Space's key on Base): left half only, for playing with a mouse in the right hand. Number row 1–5, Tab Q W E R, A S D F, Z X C V. Thumbs: Space (outer), Shift (middle), Esc (inner); Ctrl on the lower-row inner key.
         layer_Gaming {
             bindings = <
    &none     &kp N1    &kp N2  &kp N3  &kp N4  &kp N5                                                                &none    &none    &none         &none       &none      &none
@@ -796,15 +788,15 @@
             >;
         };
 
-        // Magic layer (hold the left middle thumb, the launcher key), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight brightness − on index, screen brightness − / + on middle / ring, backlight brightness + on pinky. Backlight on/off on the home row's inner column. Right primary thumb keys, inside out: mute, play/pause, base (on the lower-row key under M, Tab on Base); the inner thumb is empty. Left: Ctrl Opt Cmd Shift on the home row for the Shift actions, Autoshift on the outer thumb, Typing and BT Clear All on the lower row. Bootloader and reset on each half's outer column.
+        // Magic layer (hold the left middle thumb, the launcher key), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight brightness − on index, screen brightness − / + on middle / ring, backlight brightness + on pinky. Backlight on/off on the home row's inner column. Right primary thumb keys, inside out: mute, play/pause, base (on the lower-row key under M, Tab on Base); the inner thumb is empty. Left: Ctrl Opt Cmd Shift on the home row for the Shift actions. BT Clear All on the right pinky corner, after BT 3: hard to reach on purpose, since it unpairs everything. Bootloader and reset on each half's outer column.
         layer_Magic {
             bindings = <
   &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none
   &bootloader           &none                 &none                 &none                 &none                 &none                 &none       &rgb_ug RGB_BRD                 &kp C_BRI_DN          &kp C_BRI_UP          &rgb_ug RGB_BRI            &bootloader
   &sys_reset            &kp LCTRL             &kp LALT              &kp LGUI              &kp LSHFT             &none                 &rgb_ug RGB_TOG                 &kp C_PREV            &kp C_VOL_DN          &kp C_VOL_UP          &kp C_NEXT            &sys_reset
-  &none                 &none                 &none                 &none                 &none                 &none                 &out_m                &bt_m_0               &bt_m_1               &bt_m_2               &bt_m_3               &none
-  &none                 &bt BT_CLR_ALL        &to LAYER_Typing      &to LAYER_HRM_macOS                 &none                 &none
-  &to LAYER_Autoshift   &none                 &none                 &none            &kp C_MUTE              &kp C_PP
+  &none                 &none                 &none                 &none                 &none                 &none                 &out_m                &bt_m_0               &bt_m_1               &bt_m_2               &bt_m_3               &bt BT_CLR_ALL
+  &none                 &none                 &none                 &to LAYER_HRM_macOS                 &none                 &none
+  &none                 &none                 &none                 &none            &kp C_MUTE              &kp C_PP
             >;
         };
         // Flag layer (all transparent): turns on Symbol through the conditional layers below.

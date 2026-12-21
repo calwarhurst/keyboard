@@ -15,9 +15,9 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Keypad | Hold Backspace (left home thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
-| Typing | Magic + the left lower-row inner key | Base without home-row mods |
-| Autoshift | Magic + the left home thumb (Backspace on Base) | Tap a key for it, hold it for its shifted character |
-| Gaming | Combo: B + the left inner thumb; the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
+| Gaming | Nothing for now (the toggle was removed, 37); the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
+
+Typing (Base without home-row mods), Autoshift (hold a key for its shifted character) and Gaming are still in the keymap, but nothing switches to them since their Magic keys and the Gaming combo were removed (37).
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
@@ -30,11 +30,9 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 | Mouse | Hold Enter (right middle thumb), or touch a touchpad (on for 250 ms after the last touch) | Let go / stop touching. If locked: tap Lock again |
 | MouseSlow/Fast/Warp | Hold a home-row key while on Mouse | Let go |
 | Magic | Hold Launcher (left middle thumb) | Let go |
-| Typing | Magic + Esc's key (left lower-row inner key) | Magic + Tab |
-| Autoshift | Magic + Backspace's key (left home thumb) | Magic + Tab |
-| Gaming | B + left inner thumb (also from Typing and Autoshift) | Right outer thumb (Space's key on Base) |
+| Gaming | No way in for now | Right outer thumb (Space's key on Base) |
 
-Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base, Typing, Autoshift and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Shift), so those have their own way back.
+Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Shift), so those have their own way back.
 
 **Home thumb:** the outer thumb key on each hand (third from the inner end of the thumb row) is the home thumb, where the thumb rests: Backspace on the left, Space on the right. Backspace always stays on the left home thumb.
 
@@ -73,13 +71,14 @@ Right hand after [Miryoku's media layer](https://github.com/manna-harbour/miryok
           inner        index   middle    ring      pinky
 top:      —            Light −  Bright −  Bright +  Light +
 home:     Light on/off Prev     Vol −     Vol +     Next
-bottom:   USB/BT       BT 0    BT 1      BT 2      BT 3
+bottom:   USB/BT       BT 0    BT 1      BT 2      BT 3      BT clear all (pinky corner)
 thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 ```
 
 - Prev, Vol −, Vol +, Next mirror ← ↓ ↑ → (index to pinky), as in Miryoku.
 - BT 0–3: tap selects the profile, double-tap disconnects it, Shift + tap selects and clears it. USB/BT toggles the output; Shift + it forces USB.
-- Left hand: Ctrl Opt Cmd Shift on the home row; Autoshift on the outer thumb; Typing and BT Clear All on the lower row.
+- BT clear all is on the right pinky corner, at the end of the Bluetooth row: it unpairs every device, so a hard-to-reach key guards against pressing it by accident.
+- Left hand: Ctrl Opt Cmd Shift on the home row; nothing else.
 - Each half: bootloader on the top-row outer key, reset on the home-row outer key.
 
 ### Keypad
@@ -93,14 +92,13 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 - The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
 - Clicks on the thumbs and right pinky; back and forward buttons; hold a home-row key for slow, fast or warp speed; sticky modifiers on the right top row; cut, copy and paste on the left lower row.
 
-### Combos (on Base, Typing and Autoshift)
+### Combos (on Base)
 
 Drawn in `keymap-drawer/combos.svg`.
 
 | Keys | Result |
 |---|---|
 | Backspace + Space (both home thumbs) | Caps Lock |
-| B + the left inner thumb | Gaming on |
 
 ### Drawing colours
 
@@ -116,7 +114,7 @@ Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every
 Derived from the changes below; new changes should follow them, or update them.
 
 1. **Backspace and Space live on the home thumbs.** The outer thumb key on each hand is where the thumb rests; Backspace is always on the left one and Space on the right one. Rearranging other thumb keys never moves them. (31)
-2. **Reach decides placement.** The three outer keys of each thumb row (outer thumb, middle thumb, lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; fill them first and the inner thumb last. The four corner keys are hard to reach, so they stay empty. (Changes 6, 23)
+2. **Reach decides placement.** The three outer keys of each thumb row (outer thumb, middle thumb, lower-row inner key) are the primary thumb keys, because they are the easiest for me to reach; fill them first and the inner thumb last. The four corner keys are hard to reach, so they stay empty, except for a rarely used, destructive key where a hard reach guards against accidents (BT clear all on Magic). (Changes 6, 23, 37)
 3. **Remove what isn't used.** Delete keys, layers and features I don't use rather than keep them just in case: the Cursor layer, lighting effects, hue and saturation keys, Home and End, Gaming's right half. (4, 10, 14, 18, 19)
 4. **One place for each thing.** Don't duplicate a key on the same layer or across Base without a reason: Tab only on the thumb, one 0 and one Enter on Keypad, and Shift doesn't reach symbols that already have their own key on the Symbol layer. (13, 21, 25)
 5. **One way to do each thing.** Locking a layer is always the same key (left outer home-row key while holding the layer); returning to Base is always Magic + the same key. (16)
@@ -167,10 +165,11 @@ In order. PR numbers are in this repo.
 34. **Keypad held from the Backspace thumb (#9).** Holding Keypad moved from the Esc key (lower-row inner) to the left home thumb, which is easier to hold while the right hand types numbers. Backspace keeps Shift + Backspace = Delete through a hold-tap (`thumb_bspc`) whose tap is `&bspc_del`. Holding Backspace no longer repeats it: tap, then press and hold within 300 ms to repeat (quick-tap). Esc is now a plain key.
 35. **Hyper held on Esc, right inner thumb empty (#9).** Hyper moved from the right inner thumb to a hold on Esc (`esc_hyper`, a balanced hold-tap pressing all four modifiers as real keys), so the right inner thumb, the hardest thumb key to reach, is empty. The tap-then-letter Hyper on the thumb went; the M + Tab combo still gives it.
 36. **Combos cut to two (#9).** The F1–F12 combos went: a number and the key below it are pressed with the same finger, and the F-keys are on Keypad. M + Tab (one-shot Hyper) went because Hyper is held on Esc; , + ↑ (one-shot Meh) went unused; the Ctrl-Tab and Cmd-Tab switcher combos went because home-row Ctrl or Cmd + Tab does the same. Their behaviors (`hyper_key`, `hyper_sticky`, `meh_sticky`, `mod_tab_*`) were removed. Only Caps Lock and the Gaming toggle are left, drawn in a separate combo picture.
+37. **No Typing, Autoshift or Gaming switches; BT clear all in the corner (#9).** The Magic keys that switched to Typing (left lower-row inner) and Autoshift (left home thumb) went, and so did the B + left inner thumb combo that turned Gaming on, so those three layers are unreachable for now. Caps Lock is the only combo left. BT clear all moved from the left lower row to the right pinky corner, finishing the Bluetooth row; Principle 2 now allows a corner for a rarely used, destructive key.
 
 ## Open questions
 
-- The Typing layer has no Shift: its left thumbs are the same as Base.
+- Typing, Autoshift and Gaming can no longer be reached. Delete the layers, or keep them for later?
 
 ## External references
 

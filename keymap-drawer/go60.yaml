@@ -658,14 +658,14 @@ layers:
   - {t: BT 1, s: clear, type: system}
   - {t: BT 2, s: clear, type: system}
   - {t: BT 3, s: clear, type: system}
-  - {type: none}
-  - {type: none}
   - {t: BT clear all, type: system}
-  - {t: Typing, h: toggle, type: layer}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: Base, h: toggle, type: layer}
   - {type: none}
   - {type: none}
-  - {t: Autoshift, s: lock, type: layer}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -1038,9 +1038,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
 combos:
-- p: [41, 56]
-  k: Gaming on
-  l: [HRM_macOS, Autoshift, Typing]
 - p: [54, 59]
   k: Caps Lock
   l: [HRM_macOS, Autoshift, Typing]

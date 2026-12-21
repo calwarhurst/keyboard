@@ -102,7 +102,6 @@ parse_config:
     "&AS_v1_TKZ Z": {t: "Z", h: "shifted"}
     # Keys with no mapping, drawn gray
     "&none": {t: "", type: none}
-    "&tog LAYER_Gaming": "Gaming on"
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
     "&HRM_right_pinky_v1_TKZ RCTRL SEMI": {t: ";", s: ":", h: "Ctrl", type: sym}
     "&to LAYER_Typing": {t: "Typing", h: "toggle", type: layer}
