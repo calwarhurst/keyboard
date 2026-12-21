@@ -225,8 +225,9 @@ path.combo {
 </g>
 <g transform="translate(30, 204)" class="key keypos-24">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Esc</text>
-</g>
+<a href="#Magic">
+<text x="0" y="0" class="key tap layer-activator">Magic</text>
+</a></g>
 <g transform="translate(90, 204)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">A</text>
@@ -281,9 +282,7 @@ path.combo {
 </g>
 <g transform="translate(30, 264)" class="key keypos-36">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<a href="#Magic">
-<text x="0" y="0" class="key tap layer-activator">Magic</text>
-</a></g>
+</g>
 <g transform="translate(90, 264)" class="key keypos-37">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">Z</text>
@@ -366,7 +365,7 @@ path.combo {
 </a></g>
 <g transform="translate(450, 360) rotate(45.0)" class="key keypos-56">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Vicinae</text>
+<text x="0" y="0" class="key tap">Esc</text>
 </g>
 <g transform="translate(570, 360) rotate(-45.0)" class="key keypos-57">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -486,10 +485,11 @@ path.combo {
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(30, 204)" class="key trans keypos-24">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
-</g>
+<g transform="translate(30, 204)" class="key keypos-24">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
+<a href="#Magic">
+<text x="0" y="0" class="key tap layer-activator">Magic</text>
+</a></g>
 <g transform="translate(90, 204)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">A</text>
@@ -534,11 +534,10 @@ path.combo {
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
 </g>
-<g transform="translate(30, 264)" class="key keypos-36">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<a href="#Magic">
-<text x="0" y="0" class="key tap layer-activator">Magic</text>
-</a></g>
+<g transform="translate(30, 264)" class="key trans keypos-36">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
+</g>
 <g transform="translate(90, 264)" class="key trans keypos-37">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
 <text x="0" y="0" class="key trans tap">▽</text>
@@ -755,10 +754,11 @@ path.combo {
 <text x="0" y="0" class="key tap">\</text>
 <text x="0" y="26" class="key hold">shifted</text>
 </g>
-<g transform="translate(30, 204)" class="key trans keypos-24">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
-<text x="0" y="0" class="key trans tap">▽</text>
-</g>
+<g transform="translate(30, 204)" class="key keypos-24">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
+<a href="#Magic">
+<text x="0" y="0" class="key tap layer-activator">Magic</text>
+</a></g>
 <g transform="translate(90, 204)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">A</text>
@@ -814,11 +814,10 @@ path.combo {
 <text x="0" y="0" class="key tap">&#x27;</text>
 <text x="0" y="26" class="key hold">shifted</text>
 </g>
-<g transform="translate(30, 264)" class="key keypos-36">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<a href="#Magic">
-<text x="0" y="0" class="key tap layer-activator">Magic</text>
-</a></g>
+<g transform="translate(30, 264)" class="key trans keypos-36">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans"/>
+<text x="0" y="0" class="key trans tap">▽</text>
+</g>
 <g transform="translate(90, 264)" class="key keypos-37">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">Z</text>
@@ -1519,8 +1518,9 @@ path.combo {
 </g>
 <g transform="translate(30, 204)" class="key keypos-24">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Esc</text>
-</g>
+<a href="#Magic">
+<text x="0" y="0" class="key tap layer-activator">Magic</text>
+</a></g>
 <g transform="translate(90, 204)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">
@@ -1583,9 +1583,8 @@ path.combo {
 </g>
 <g transform="translate(30, 264)" class="key keypos-36">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<a href="#Magic">
-<text x="0" y="0" class="key tap layer-activator">Magic</text>
-</a></g>
+<text x="0" y="0" class="key tap">Esc</text>
+</g>
 <g transform="translate(90, 264)" class="key keypos-37">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
 <text x="0" y="0" class="key tap">Cmd+Z</text>
@@ -2833,7 +2832,6 @@ path.combo {
 </g>
 <g transform="translate(30, 204)" class="key keypos-24">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
-<text x="0" y="0" class="key tap">Reset</text>
 </g>
 <g transform="translate(90, 204)" class="key keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
@@ -2886,6 +2884,7 @@ path.combo {
 </g>
 <g transform="translate(30, 264)" class="key keypos-36">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>
+<text x="0" y="0" class="key tap">Reset</text>
 </g>
 <g transform="translate(90, 264)" class="key keypos-37">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key"/>

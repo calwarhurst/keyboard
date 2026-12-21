@@ -25,7 +25,7 @@ layers:
   - O
   - P
   - \
-  - Esc
+  - Magic
   - {t: A, h: Ctrl}
   - {t: S, h: Opt}
   - {t: D, h: Cmd}
@@ -37,7 +37,7 @@ layers:
   - {t: L, h: Opt}
   - {t: ;, h: Ctrl}
   - ''''
-  - Magic
+  - ''
   - Z
   - X
   - C
@@ -57,7 +57,7 @@ layers:
   - End
   - Bksp
   - {t: Del, h: Keypad}
-  - Vicinae
+  - Esc
   - {t: Hyper, h: tap or hold}
   - {t: Enter, h: Mouse}
   - {t: Space, h: Symbol}
@@ -86,7 +86,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - Magic
   - A
   - S
   - D
@@ -98,7 +98,7 @@ layers:
   - L
   - ;
   - {t: ▽, type: trans}
-  - Magic
+  - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -147,7 +147,7 @@ layers:
   - {t: O, h: shifted}
   - {t: P, h: shifted}
   - {t: \, h: shifted}
-  - {t: ▽, type: trans}
+  - Magic
   - {t: A, h: shifted}
   - {t: S, h: shifted}
   - {t: D, h: shifted}
@@ -159,7 +159,7 @@ layers:
   - {t: L, h: shifted}
   - {t: ;, h: shifted}
   - {t: '''', h: shifted}
-  - Magic
+  - {t: ▽, type: trans}
   - {t: Z, h: shifted}
   - {t: X, h: shifted}
   - {t: C, h: shifted}
@@ -271,7 +271,7 @@ layers:
   - KP MINUS
   - KP SLASH
   - F12
-  - Esc
+  - Magic
   - Cmd+Shift+Z
   - ←
   - ↓
@@ -283,7 +283,7 @@ layers:
   - KP PLUS
   - KP MULTIPLY
   - KP NUM
-  - Magic
+  - Esc
   - Cmd+Z
   - Cmd+X
   - Cmd+C
@@ -576,7 +576,7 @@ layers:
   - ''
   - ''
   - Boot-loader
-  - Reset
+  - ''
   - RGB SPD
   - RGB SAD
   - RGB HUD
@@ -588,7 +588,7 @@ layers:
   - ''
   - ''
   - Reset
-  - ''
+  - Reset
   - ''
   - BT 0
   - BT 1
