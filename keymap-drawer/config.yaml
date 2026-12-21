@@ -114,8 +114,8 @@ parse_config:
     C_PREV: "$$mdi:skip-previous$$"
     C_NEXT: "$$mdi:skip-next$$"
     C_PP: "$$mdi:play-pause$$"
-    C_BRI_DN: "$$mdi:brightness-5$$"
-    C_BRI_UP: "$$mdi:brightness-7$$"
+    C_BRI_DN: "$$bright_dn$$"
+    C_BRI_UP: "$$bright_up$$"
     # Digits: s = what Shift types, drawn small at the top of the key
     N1: {t: "1", s: "!"}
     N2: {t: "2", s: "@"}
@@ -219,6 +219,10 @@ parse_config:
       left_ctrl+left_alt+left_gui+left_shift: "Hyper"
       left_ctrl+left_alt+left_shift: "Meh"
 draw_config:
+  # Screen brightness icons drawn like a MacBook's F1 / F2 keys: the same sun, small (down) and large (up)
+  glyphs:
+    bright_dn: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.3" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><line x1="16.10" y1="12.00" x2="17.80" y2="12.00"/><line x1="14.90" y1="14.90" x2="16.10" y2="16.10"/><line x1="12.00" y1="16.10" x2="12.00" y2="17.80"/><line x1="9.10" y1="14.90" x2="7.90" y2="16.10"/><line x1="7.90" y1="12.00" x2="6.20" y2="12.00"/><line x1="9.10" y1="9.10" x2="7.90" y2="7.90"/><line x1="12.00" y1="7.90" x2="12.00" y2="6.20"/><line x1="14.90" y1="9.10" x2="16.10" y2="7.90"/></g></svg>'
+    bright_up: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.8" fill="currentColor"/><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="19.80" y1="12.00" x2="23.40" y2="12.00"/><line x1="17.52" y1="17.52" x2="20.06" y2="20.06"/><line x1="12.00" y1="19.80" x2="12.00" y2="23.40"/><line x1="6.48" y1="17.52" x2="3.94" y2="20.06"/><line x1="4.20" y1="12.00" x2="0.60" y2="12.00"/><line x1="6.48" y1="6.48" x2="3.94" y2="3.94"/><line x1="12.00" y1="4.20" x2="12.00" y2="0.60"/><line x1="17.52" y1="6.48" x2="20.06" y2="3.94"/></g></svg>'
   glyph_tap_size: 26
   key_w: 64
   key_h: 60

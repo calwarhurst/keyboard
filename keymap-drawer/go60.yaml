@@ -631,8 +631,8 @@ layers:
   - ''
   - Light on/off
   - ''
-  - $$mdi:brightness-5$$
-  - $$mdi:brightness-7$$
+  - $$bright_dn$$
+  - $$bright_up$$
   - {t: Light +, s: Light −}
   - Boot-loader
   - Reset
