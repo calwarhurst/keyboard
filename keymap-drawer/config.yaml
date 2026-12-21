@@ -16,11 +16,6 @@ parse_config:
     "&mod_tab_v2_TKZ LGUI": "Cmd Tab"
     "&mstr1_v1_TKZ": {t: "Macro", h: "sample"}
     "&symb_dotdot_v1_TKZ": ".."
-    "&cur_SELECT_NONE_v1_TKZ": "Select none"
-    "&cur_SELECT_WORD_macos_v1_TKZ": "Select word"
-    "&cur_SELECT_LINE_macos_v1_TKZ": "Select line"
-    "&cur_EXTEND_WORD_macos_v1_TKZ": "Extend word"
-    "&cur_EXTEND_LINE_macos_v1_TKZ": "Extend line"
     "&mkp LCLK": "L click"
     "&mkp RCLK": "R click"
     "&mkp MCLK": "M click"

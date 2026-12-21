@@ -55,7 +55,7 @@ layers:
   - ↑
   - ↓
   - End
-  - {t: Bksp, h: Cursor}
+  - Bksp
   - {t: Del, h: Keypad}
   - Shift
   - {t: Hyper, h: tap or hold}
@@ -183,67 +183,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Cursor:
-  - ''
-  - Esc
-  - INS
-  - Shift+Tab
-  - Del
-  - ''
-  - ''
-  - ''
-  - APP
-  - PAUSE BREAK
-  - SLCK
-  - ''
-  - CAPS
-  - Enter
-  - Shift+Cmd+Z
-  - Cmd+Z
-  - Bksp
-  - Cmd+X
-  - Cmd+X
-  - Shift+Tab
-  - Cmd+Z
-  - Shift+Cmd+Z
-  - Tab
-  - PSCRN
-  - {t: Shift, h: sticky}
-  - Ctrl
-  - Opt
-  - Cmd
-  - Shift
-  - Cmd+C
-  - Cmd+C
-  - ←
-  - ↑
-  - ↓
-  - →
-  - {t: Shift, h: sticky}
-  - Cmd+L
-  - Cmd+A
-  - Select line
-  - Select word
-  - Cmd+F
-  - Cmd+V
-  - Cmd+V
-  - Home
-  - PG UP
-  - PG DN
-  - End
-  - Cmd+L
-  - ''
-  - Shift+Cmd+G
-  - Cmd+G
-  - Cmd+F
-  - Shift+Cmd+G
-  - Cmd+G
-  - {type: held}
-  - Cmd Tab
-  - Cmd+F3
-  - Select none
-  - Extend line
-  - Extend word
   Symbol:
   - '`'
   - ','
@@ -722,8 +661,8 @@ combos:
   k: CAPS
   l: [HRM_macOS, Autoshift, Typing]
 - p: [40, 50]
-  k: '&mod_tab_chord_v2_TKZ LCTRL 3'
+  k: '&mod_tab_chord_v2_TKZ LCTRL 0'
   l: [HRM_macOS, Autoshift, Typing]
 - p: [54, 41]
-  k: '&mod_tab_chord_v2_TKZ LGUI 3'
+  k: '&mod_tab_chord_v2_TKZ LGUI 0'
   l: [HRM_macOS, Autoshift, Typing]
