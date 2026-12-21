@@ -11,6 +11,8 @@ parse_config:
     "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol"}
     "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad"}
     "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse"}
+    "&tog LAYER_FunctionLock": {t: "Lock", s: "Function"}
+    "&bspc_fn LAYER_FunctionHold 0": {t: "Bksp", s: "Del", h: "Function"}
     "&to LAYER_KeypadLock": {t: "Keypad", s: "lock"}
     "&bspc_del": {t: "Bksp", s: "Del"}
     "&hyper_sticky": {t: "Hyper", h: "one-shot"}
