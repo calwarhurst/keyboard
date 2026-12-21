@@ -102,7 +102,7 @@ Drawn in `keymap-drawer/combos.svg`.
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = . Enter, Num Lock). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base (so the Launcher is pink there too). Slate: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = . Enter, Num Lock). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base (so the Launcher is pink there too). Bright orange: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -167,6 +167,7 @@ In order. PR numbers are in this repo.
 36. **Combos cut to two (#9).** The F1–F12 combos went: a number and the key below it are pressed with the same finger, and the F-keys are on Keypad. M + Tab (one-shot Hyper) went because Hyper is held on Esc; , + ↑ (one-shot Meh) went unused; the Ctrl-Tab and Cmd-Tab switcher combos went because home-row Ctrl or Cmd + Tab does the same. Their behaviors (`hyper_key`, `hyper_sticky`, `meh_sticky`, `mod_tab_*`) were removed. Only Caps Lock and the Gaming toggle are left, drawn in a separate combo picture.
 37. **No Typing, Autoshift or Gaming switches; BT clear all in the corner (#9).** The Magic keys that switched to Typing (left lower-row inner) and Autoshift (left home thumb) went, and so did the B + left inner thumb combo that turned Gaming on, so those three layers are unreachable for now. Caps Lock is the only combo left. BT clear all moved from the left lower row to the right pinky corner, finishing the Bluetooth row; Principle 2 now allows a corner for a rarely used, destructive key.
 38. **Base thumbs share one colour (#9).** In the drawings, every mapped thumb key on Base is pink, so the Launcher/Magic thumb matches Backspace, Enter and Space instead of being salmon. Empty thumb keys stay gray.
+39. **Base symbols bright orange (#9).** The slate colour was too close to the gray of unused keys, so Base's symbols are now a bright orange.
 
 ## Open questions
 

@@ -179,7 +179,7 @@ rect.key.edit { fill: #ffd9bf; }
 rect.key.mod { fill: #cfe0ff; }
 rect.key.text { fill: #f9cdec; }
 rect.key.layer { fill: #f7b9ae; }
-rect.key.sym { fill: #dde5ef; }
+rect.key.sym { fill: #ffb066; }
 rect.key.media { fill: #c4eeee; }
 rect.key.system { fill: #e6d3c0; }
 rect.key.mouse { fill: #e7f2b8; }
