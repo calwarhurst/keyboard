@@ -128,31 +128,65 @@ Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every
 - Backlight starts solid red, full saturation, minimum brightness (2%), off at power-on. A lighting state saved on the keyboard overrides this until settings are reset.
 - ZMK Studio and KeyPeek's live layer overlay are enabled on the left half.
 
-### Home-row mods against Getreuer's guide
+## Techniques
 
-Checked against Pascal Getreuer's [Home row mods are hard to use](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) (2026-10-04). The home-row mods are TailorKey's eight `HRM_*_v1_TKZ` hold-taps in `go60/go60.keymap`. All the ZMK options below exist in the pinned MoErgo ZMK release.
+Keyboard techniques from the sources under External references, and whether this keymap uses them. Every ZMK option named here exists in the pinned MoErgo ZMK release.
 
-| Method (Getreuer's name, ZMK option) | Here? | Details |
-|---|---|---|
-| Permissive Hold (ZMK `flavor = "balanced"`): a key pressed and released inside the hold makes it a mod, so mods work at full typing speed | No | TailorKey uses `flavor = "tap-preferred"`, so a home-row key only becomes a mod once the tapping term runs out. Getreuer calls balanced "the essential option" for HRMs during fast typing |
-| Chordal Hold (ZMK positional hold-tap, `hold-trigger-key-positions`): a same-hand key right after a home-row key settles it as a tap | Yes | Each HRM lists the other hand's keys and the thumbs as its trigger keys, with `hold-trigger-on-release` so several same-hand mods can be held together |
-| Tapping term about 250 ms, tuned per key | Yes, per finger | Index 190, middle 210, ring 240, pinky 280 ms (TailorKey's per-finger values) |
-| Flow Tap (ZMK `require-prior-idle-ms`): during fast typing, home-row keys settle as taps at once | Yes | 100 ms on the index fingers, 150 ms on the others |
-| Speculative Hold (ZMK `hold-while-undecided`): mods apply on key down, so Shift + click with a mouse has no lag | No | Not set |
-| Quick Tap (ZMK `quick-tap-ms`): tap then hold repeats the letter | Yes | 300 ms on every HRM. Getreuer notes it may need turning off on mods wanted during fast typing |
-| Retro Tapping (ZMK `retro-tap`): a hold released with no other key types the letter | No | Not set; Getreuer doesn't recommend it with timeless-style HRMs |
-| Don't use tap dances for HRMs | Yes | They're plain hold-taps |
-| Caps Word for ALL_CAPS words, easing the Shift HRM | No | ZMK's `&caps_word` isn't used; Caps Lock is the Backspace + Space combo |
-| Sentence capitalisation (Sentence Case, or a ". + one-shot Shift" macro) | No | Sentence Case is a QMK module; the macro isn't here |
-| A separate gaming layer without HRMs, since HRMs add input lag | Partly | Gaming (and Typing, Base without HRMs) exist, but nothing switches to them for now (37) |
-| Mods in the same positions across layers | Partly | Magic has Ctrl Opt Cmd Shift on the left home row and Mouse has sticky Shift Cmd Opt Ctrl on the right, both in their Base positions. Symbol, Keypad and Function have none |
-| A dedicated Shift key besides the HRM | No | The thumb Shift went in change 5 |
-| One-shot (Callum-style) mods on a layer | Partly | Only Mouse's sticky mods on the right home row |
-| Home row layers (layer-taps on the home row) | No | Layers are held from thumb keys |
-| Bottom row mods, Auto Shift as alternatives | No / unused | Mods stay on the home row; the Autoshift layer exists but can't be reached (37) |
-| Repeat key instead of tap-then-hold | No | `&key_repeat` isn't used |
-| Tapping-term calibration (rpnfan's tap-timeout calibrator) | Not done | The values are TailorKey's defaults |
-| Eager debounce, short pre-travel switches, to cut lag | No | `go60.conf` keeps ZMK's default debounce |
+Key: ✅ in use · 🟡 partly · ⏸️ in the keymap but can't be reached for now · ❌ not in use · 🚫 you turned it down
+
+"Your call" only says something where you asked for or turned down the technique; otherwise it wasn't discussed.
+
+### Home-row mods
+
+Checked against Getreuer's [Home row mods are hard to use](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) (2026-10-04), [Sunaku](https://sunaku.github.io/home-row-mods.html) and Hands Down. The home-row mods are TailorKey's eight `HRM_*_v1_TKZ` hold-taps in `go60/go60.keymap`, with Ctrl Opt Cmd Shift from the outside in on each hand.
+
+| | Technique | Source | In this keymap | Your call |
+|---|---|---|---|---|
+| ✅ | Home-row mods: Ctrl, Shift, Opt, Cmd as hold-taps on the home row | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown), [Sunaku](https://sunaku.github.io/home-row-mods.html) | TailorKey's Standard HRMs | |
+| ✅ | Same-hand keys settle a home-row key as a letter (QMK's Chordal Hold, ZMK's `hold-trigger-key-positions`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Sunaku](https://sunaku.github.io/home-row-mods.html) | Each HRM lists the other hand's keys and the thumbs as its trigger keys | |
+| ✅ | Wait for the other hand's key to be released (`hold-trigger-on-release`), so several mods on one hand can be held together | [Sunaku](https://sunaku.github.io/home-row-mods.html) | On every HRM | |
+| ✅ | Tapping term about 250 ms, tuned per finger | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Sunaku](https://sunaku.github.io/home-row-mods.html) | Index 190, middle 210, ring 240, pinky 280 ms (TailorKey's; Sunaku's are 180 / 210 / 240 / 270) | |
+| ✅ | During fast typing, home-row keys settle as letters at once (QMK's Flow Tap, ZMK's `require-prior-idle-ms`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Sunaku](https://sunaku.github.io/home-row-mods.html) | 100 ms on the index fingers, 150 ms on the others (Sunaku uses 150 on all) | |
+| ✅ | Tap then hold repeats the letter (Quick Tap, `quick-tap-ms`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Sunaku](https://sunaku.github.io/home-row-mods.html) | 300 ms on every HRM | You found holding `j`/`k`/`l` gives Shift/Cmd/Opt instead of repeating in Helix and browsers; tap-then-hold is the workaround, and no setting was changed |
+| ✅ | No tap dances for HRMs | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Plain hold-taps | |
+| ❌ | Mods at full typing speed: a key pressed and released inside the hold makes it a mod (QMK's Permissive Hold, ZMK's `flavor = "balanced"`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | TailorKey uses `tap-preferred` (as Sunaku does), so a home-row key only becomes a mod once its tapping term runs out. Getreuer calls balanced "the essential option" for fast typing | Offered, not decided yet |
+| ❌ | Mods apply on key down while undecided, so Shift + click has no lag (QMK's Speculative Hold, ZMK's `hold-while-undecided`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Not set | Offered, not decided yet |
+| ❌ | A hold released with no other key types the letter (Retro Tapping, `retro-tap`; Sunaku's "Shift forgiveness" with `hold-while-undecided`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Sunaku](https://sunaku.github.io/home-row-mods.html) | Not set; Getreuer doesn't recommend it with timeless-style HRMs | |
+| ❌ | Cancel a mod pressed together with a key on the same hand (Sunaku's bilateral enforcement) | [Sunaku](https://sunaku.github.io/home-row-mods.html) | TailorKey's Standard variant leaves it out | Compared when you asked about Sunaku; no change asked for |
+| ❌ | Caps Word: capitals until the end of the word | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | `&caps_word` isn't used; Caps Lock is Backspace + Space | |
+| ❌ | Sentence capitalisation (Sentence Case, or a ". + one-shot Shift" macro) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Not here; Sentence Case is a QMK module | |
+| ❌ | Comma-Magic: comma then a letter capitalises it, double comma is Caps Word, hold comma is Caps Lock | [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Not here | |
+| ⏸️ | A gaming layer without HRMs, since HRMs add input lag | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Gaming exists | You removed its toggle for now and asked to keep the layer for later (37) |
+| ⏸️ | Typing layer: Base without HRMs | TailorKey | Exists | Same as Gaming (37) |
+| ⏸️ | Auto Shift (hold a key for its shifted character) instead of Shift | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | The Autoshift layer exists | Same as Gaming (37) |
+| 🟡 | Mods in the same positions on every layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Magic (left) and Mouse (right) have them in Base's order; Symbol, Keypad and Function don't | You asked for Mouse's to match Base (46) |
+| 🟡 | One-shot (Callum-style) mods on a layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Only Mouse's sticky Shift Cmd Opt Ctrl on the right home row | You asked for their Base positions (46) |
+| 🚫 | One-shot Hyper and Meh (tap, then the letter) | TailorKey | Gone; Hyper is held on Esc | You asked for tap-then-letter Hyper on the right inner thumb (1), then moved Hyper to a hold on Esc and emptied that thumb (35), then removed the M + Tab one-shot Hyper because Hyper is already on a thumb and the one-shot Meh because you don't use it (36) |
+| ❌ | A dedicated Shift key besides the HRM, or mods on the thumbs | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | The thumb Shift went in change 5: the F and J HRMs already give Shift | |
+| ❌ | Home row layers (layer-taps on the home row) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Layers are held from thumb keys | |
+| ❌ | Bottom-row mods | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Mods stay on the home row | |
+| ❌ | Repeat key instead of tap-then-hold | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | `&key_repeat` isn't used | |
+| ❌ | Calibrate the tapping term (rpnfan's tap-timeout calibrator) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | The values are TailorKey's defaults | |
+| ❌ | Eager debounce and short pre-travel switches, to cut lag | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | `go60.conf` keeps ZMK's default debounce | |
+
+### Hands Down's smart-keyboard features
+
+From the [Hands Down home page](https://sites.google.com/alanreiser.com/handsdown) by Alan Reiser. Hands Down is a family of alpha layouts; Reiser describes these features as add-ons that work with any layout, though his are tuned to Hands Down's letter positions. Its home-row-mod advice (HRMs, Callum mods, bottom-row mods, Comma-Magic, Caps Word) is in the table above.
+
+| | Technique | In this keymap | Your call |
+|---|---|---|---|
+| ❌ | A Hands Down alpha layout (Neu is the recommended one) instead of QWERTY | Base is TailorKey's QWERTY | |
+| ❌ | A letter on the thumb opposite Space (T, R, N, H or E in the "thumbs up" variants) | The thumbs hold layers and editing keys | |
+| ❌ | Combos for shortcuts (cut, copy, paste, select all, quit, find and more) in their QWERTY spots | Caps Lock is the only combo | You removed the F-key, Ctrl-Tab and Cmd-Tab combos (36), and the cut/copy/paste keys on Keypad (42) and Mouse (46) |
+| ❌ | Diacritic combos placed around the letters they change | Not here | |
+| ❌ | H-digraph combos (TH CH WH SH GH PH) | Not here | |
+| ❌ | Pronoun combos (I'll, you'll, we'll …), which respect Shift and Caps Lock | Not here | |
+| ❌ | 10-key combos on the number layer (currency, time, equations, Tab, Esc, Num Lock) | Not here | |
+| ❌ | Adaptive Keys: a fast roll sends a different, more likely letter pair to avoid same-finger bigrams, scissors and stretches | Not here; ZMK has no built-in version | |
+| ❌ | Linger Keys: hold a little longer for more (Q gives "Qu", linger for Q; paired brackets and smart quotes) | Not here | |
+| 🚫 | Semantic Keys: one key sends the right shortcut for the host OS, switchable on the keyboard | Not here; shortcuts are macOS ones (⌘C, Cmd + ←) | You chose macOS shortcuts for now while asking about your Windows work computer (Principle 8) |
+| ✅ | Layers for symbols, numbers and navigation, borrowing from Seniply and Miryoku | Symbol (Getreuer), Keypad, Function and Magic (Miryoku's shapes), Mouse | You asked for each of these designs (7, 15, 42, 43) |
+| ❌ | Host-side helpers (Karabiner-Elements, AutoHotkey, kmonad, TextExpander) | Nothing in this repo | |
 
 ## Principles
 
@@ -234,7 +268,8 @@ Sources pointed to while designing the layout:
 - [KeyPeek](https://github.com/srwi/keypeek): on-screen layer overlay
 - [Designing a symbol layer](https://getreuer.info/posts/keyboards/symbol-layer/index.html#some-existing-designs) by Pascal Getreuer: the Symbol layer
 - Sunaku's home-row mods (asked about in comparison with TailorKey's): [Home row mods](https://sunaku.github.io/home-row-mods.html)
-- Pascal Getreuer, [Home row mods are hard to use](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html): the checklist in "Home-row mods against Getreuer's guide"
+- Pascal Getreuer, [Home row mods are hard to use](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html): Techniques, Home-row mods
+- Alan Reiser, [Hands Down](https://sites.google.com/alanreiser.com/handsdown): Techniques, both tables (home page only; the layout pages aren't covered)
 - [Miryoku media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media) by Manna Harbour: the Magic layer's right hand
 - [Miryoku function layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference) by Manna Harbour: the Function layer's 3×3 F-key grid on the ring, middle and index fingers (Miryoku puts F10–F12 on the pinky column; here they're on the inner index column)
 - [Miryoku layer drawings](https://github.com/manna-harbour/miryoku/tree/master/data/layers): hand-made in [keyboard-layout-editor](http://www.keyboard-layout-editor.com/) (`miryoku-kle-*.json`); Getreuer's look the same. The keycap style here imitates them
