@@ -189,6 +189,8 @@ g.key:has(text.shifted):not(:has(text.tap tspan)) text.tap { transform: translat
 /* Symbol groups after Getreuer's symbol layer drawing: comparisons, arithmetic (also the numpad operators), brackets, , and . */
 rect.key.cmp { fill: #eeb0dc; }
 rect.key.arith { fill: #acdc8c; }
+/* Keypad: every non-number numpad key shares the operator colour, including = (the Symbol layer's Shift-less =, pink there) */
+g.layer-Keypad rect.key.cmp { fill: #acdc8c; }
 rect.key.bracket { fill: #ffcc55; }
 rect.key.punct { fill: #a9c1e8; }
 </style>
@@ -1966,10 +1968,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
 <text x="0" y="-4" class="key num tap">3</text>
 </g>
-<g transform="translate(870, 225)" class="key num keypos-45">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<use href="#mdi:keyboard-return" xlink:href="#mdi:keyboard-return" x="-13" y="-17" height="26" width="26.0" class="key num tap glyph mdi:keyboard-return"/>
+<g transform="translate(870, 225)" class="key arith keypos-45">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
+<use href="#mdi:keyboard-return" xlink:href="#mdi:keyboard-return" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:keyboard-return"/>
 </g>
 <g transform="translate(930, 264)" class="key cmp keypos-46">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key cmp side"/>
@@ -1980,10 +1982,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(150, 285)" class="key num keypos-48">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">
+<g transform="translate(150, 285)" class="key arith keypos-48">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
+<text x="0" y="-4" class="key arith tap">
 <tspan x="0" dy="-0.6em">Num</tspan><tspan x="0" dy="1.2em">Lock</tspan>
 </text>
 </g>
@@ -2001,10 +2003,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(810, 270)" class="key num keypos-52">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">.</text>
+<g transform="translate(810, 270)" class="key arith keypos-52">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
+<text x="0" y="-4" class="key arith tap">.</text>
 </g>
 <g transform="translate(870, 285)" class="key none keypos-53">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>

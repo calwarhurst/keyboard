@@ -351,14 +351,14 @@ layers:
   - {t: '1', type: num}
   - {t: '2', type: num}
   - {t: '3', type: num}
-  - {t: '$$mdi:keyboard-return$$', type: num}
+  - {t: '$$mdi:keyboard-return$$', type: arith}
   - {t: '=', type: cmp}
   - {type: none}
-  - {t: Num Lock, type: num}
+  - {t: Num Lock, type: arith}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {type: none}
-  - {t: ., type: num}
+  - {t: ., type: arith}
   - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

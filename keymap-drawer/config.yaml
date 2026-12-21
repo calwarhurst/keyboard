@@ -230,13 +230,13 @@ parse_config:
     KP_N7: {t: "7", type: num}
     KP_N8: {t: "8", type: num}
     KP_N9: {t: "9", type: num}
-    KP_DOT: {t: ".", type: num}
-    KP_NUM: {t: "Num Lock", type: num}
+    KP_DOT: {t: ".", type: arith}
+    KP_NUM: {t: "Num Lock", type: arith}
     KP_PLUS: {t: "$$mdi:plus$$", type: arith}
     KP_MINUS: {t: "$$mdi:minus$$", type: arith}
     KP_MULTIPLY: {t: "$$mdi:multiplication$$", type: arith}
     KP_SLASH: {t: "$$mdi:division$$", type: arith}
-    KP_ENTER: {t: "$$mdi:keyboard-return$$", type: num}
+    KP_ENTER: {t: "$$mdi:keyboard-return$$", type: arith}
     PG_UP: {t: "PgUp", type: nav}
     PG_DN: {t: "PgDn", type: nav}
     "LG(Z)": {t: "⌘Z", type: edit}
@@ -296,6 +296,8 @@ draw_config:
     /* Symbol groups after Getreuer's symbol layer drawing: comparisons, arithmetic (also the numpad operators), brackets, , and . */
     rect.key.cmp { fill: #eeb0dc; }
     rect.key.arith { fill: #acdc8c; }
+    /* Keypad: every non-number numpad key shares the operator colour, including = (the Symbol layer's Shift-less =, pink there) */
+    g.layer-Keypad rect.key.cmp { fill: #acdc8c; }
     rect.key.bracket { fill: #ffcc55; }
     rect.key.punct { fill: #a9c1e8; }
   # Keycap look (a darker rim around a raised top), like the keyboard-layout-editor drawings in Miryoku and Getreuer
