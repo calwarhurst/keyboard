@@ -566,8 +566,8 @@ layers:
   - ''
   - Boot-loader
   - ''
-  - RGB SAI
-  - RGB HUI
+  - ''
+  - ''
   - RGB BRI
   - RGB TOG
   - ''
@@ -578,8 +578,8 @@ layers:
   - Boot-loader
   - Reset
   - ''
-  - RGB SAD
-  - RGB HUD
+  - ''
+  - ''
   - RGB BRD
   - ''
   - ''
