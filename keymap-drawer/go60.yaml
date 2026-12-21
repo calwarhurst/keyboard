@@ -51,14 +51,14 @@ layers:
   - {type: none}
   - {t: ←, type: nav}
   - {t: →, type: nav}
-  - Esc
+  - {t: Esc, h: Hyper, type: mod}
   - {t: Tab, type: text}
   - {t: ↑, type: nav}
   - {t: ↓, type: nav}
   - {t: Bksp, h: Keypad, s: Del, type: text}
   - {t: Launcher, h: Magic, type: layer}
   - {type: none}
-  - {t: Hyper, h: tap or hold, type: mod}
+  - {type: none}
   - {t: Enter, h: Mouse, type: text}
   - {t: Space, h: Symbol, type: text}
   Typing:

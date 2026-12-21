@@ -4,6 +4,7 @@ parse_config:
   raw_binding_map:
     "&magic LAYER_Magic 0": "Magic"
     "&hyper_key 0 0": {t: "Hyper", h: "tap or hold", type: mod}
+    "&esc_hyper 0 ESC": {t: "Esc", h: "Hyper", type: mod}
     "&thumb_v2_TKZ LAYER_Magic LG(SPACE)": {t: "Launcher", h: "Magic", type: layer}
     "&thumb_bspc LAYER_KeypadHold 0": {t: "Bksp", s: "Del", h: "Keypad", type: text}
     "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: text}

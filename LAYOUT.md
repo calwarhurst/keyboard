@@ -47,8 +47,9 @@ Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mous
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the four corner keys.
-- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Keypad; tap then hold repeats Backspace), plain Esc on the lower-row inner key. Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
-- Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
+- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Keypad; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Hyper). Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
+- Right thumbs, inside out: empty inner thumb, Enter (hold: Mouse), Space (hold: Symbol).
+- Hyper (⌘⌃⌥⇧, for app and window hotkeys): hold Esc (left lower-row inner key) and tap the letter. M + Tab still gives a one-shot Hyper (tap, then the letter).
 
 ### Symbol
 
@@ -169,6 +170,7 @@ In order. PR numbers are in this repo.
 32. **Text keys and Base symbols coloured (#9).** Tab and Backspace now share Space and Enter's pink as the text keys, so the layer keys moved to salmon; Base's symbols have their own slate colour so they stand apart from the letters.
 33. **Numpad's non-number keys share one colour (#9).** On Keypad, − + × ÷ = . Enter and Num Lock are all green, so the numbers stand out.
 34. **Keypad held from the Backspace thumb (#9).** Holding Keypad moved from the Esc key (lower-row inner) to the left home thumb, which is easier to hold while the right hand types numbers. Backspace keeps Shift + Backspace = Delete through a hold-tap (`thumb_bspc`) whose tap is `&bspc_del`. Holding Backspace no longer repeats it: tap, then press and hold within 300 ms to repeat (quick-tap). Esc is now a plain key.
+35. **Hyper held on Esc, right inner thumb empty (#9).** Hyper moved from the right inner thumb to a hold on Esc (`esc_hyper`, a balanced hold-tap pressing all four modifiers as real keys), so the right inner thumb, the hardest thumb key to reach, is empty. The tap-then-letter Hyper on the thumb went; the M + Tab combo still gives it.
 
 ## Open questions
 
