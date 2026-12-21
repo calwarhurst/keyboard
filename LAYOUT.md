@@ -21,7 +21,20 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and six all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
-**Back to Base from anywhere:** Magic + Tab (the right lower-row key under M).
+**Getting there and back:**
+
+| Layer | From Base | Back to Base |
+|---|---|---|
+| Symbol | Hold Space (right outer thumb) | Let go. If locked: tap Lock again |
+| Keypad | Hold Esc (left outer thumb) | Let go. If locked: tap Lock again, or Magic + Tab |
+| Mouse | Hold Enter (right middle thumb), or touch a touchpad (on for 250 ms after the last touch) | Let go / stop touching. If locked: tap Lock again |
+| MouseSlow/Fast/Warp | Hold a home-row key while on Mouse | Let go |
+| Magic | Hold Launcher (left middle thumb) | Let go |
+| Typing | Magic + Backspace's key (left lower-row inner key) | Magic + Tab |
+| Autoshift | Magic + Esc's key (left outer thumb) | Magic + Tab |
+| Gaming | B + left inner thumb (also from Typing and Autoshift) | V + G (same two columns: B's key and the lower-row inner key) |
+
+Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mouse. Magic + Tab works wherever the left middle thumb still holds Magic: Base, Typing, Autoshift and Keypad. It doesn't work on locked Symbol (that thumb types `_`), locked Mouse (right click) or Gaming (Ctrl), so those have their own way back.
 
 **Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys come last. A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
 
