@@ -49,7 +49,7 @@ Lock is the left outer home-row key, tapped while holding Symbol, Keypad or Mous
 - Empty: the four corner keys.
 - Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Keypad; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Hyper). Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
 - Right thumbs, inside out: empty inner thumb, Enter (hold: Mouse), Space (hold: Symbol).
-- Hyper (⌘⌃⌥⇧, for app and window hotkeys): hold Esc (left lower-row inner key) and tap the letter. M + Tab still gives a one-shot Hyper (tap, then the letter).
+- Hyper (⌘⌃⌥⇧, for app and window hotkeys): hold Esc (left lower-row inner key) and tap the letter.
 
 ### Symbol
 
@@ -95,16 +95,11 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Combos (on Base, Typing and Autoshift)
 
+Drawn in `keymap-drawer/combos.svg`.
+
 | Keys | Result |
 |---|---|
-| A number-row key + the key below it (1+Q … 0+P) | F1–F10 |
-| Top-right corner + `\` | F11 |
-| 0 + top-right corner | F12 |
-| M + Tab (the key below M) | One-shot Hyper |
-| , + the key below it (↑) | One-shot Meh |
-| Both home thumbs (Backspace + Space) | Caps Lock |
-| V + the left inner thumb | Ctrl-Tab switcher |
-| Backspace (left home thumb) + B | Cmd-Tab switcher |
+| Backspace + Space (both home thumbs) | Caps Lock |
 | B + the left inner thumb | Gaming on |
 
 ### Drawing colours
@@ -171,6 +166,7 @@ In order. PR numbers are in this repo.
 33. **Numpad's non-number keys share one colour (#9).** On Keypad, − + × ÷ = . Enter and Num Lock are all green, so the numbers stand out.
 34. **Keypad held from the Backspace thumb (#9).** Holding Keypad moved from the Esc key (lower-row inner) to the left home thumb, which is easier to hold while the right hand types numbers. Backspace keeps Shift + Backspace = Delete through a hold-tap (`thumb_bspc`) whose tap is `&bspc_del`. Holding Backspace no longer repeats it: tap, then press and hold within 300 ms to repeat (quick-tap). Esc is now a plain key.
 35. **Hyper held on Esc, right inner thumb empty (#9).** Hyper moved from the right inner thumb to a hold on Esc (`esc_hyper`, a balanced hold-tap pressing all four modifiers as real keys), so the right inner thumb, the hardest thumb key to reach, is empty. The tap-then-letter Hyper on the thumb went; the M + Tab combo still gives it.
+36. **Combos cut to two (#9).** The F1–F12 combos went: a number and the key below it are pressed with the same finger, and the F-keys are on Keypad. M + Tab (one-shot Hyper) went because Hyper is held on Esc; , + ↑ (one-shot Meh) went unused; the Ctrl-Tab and Cmd-Tab switcher combos went because home-row Ctrl or Cmd + Tab does the same. Their behaviors (`hyper_key`, `hyper_sticky`, `meh_sticky`, `mod_tab_*`) were removed. Only Caps Lock and the Gaming toggle are left, drawn in a separate combo picture.
 
 ## Open questions
 

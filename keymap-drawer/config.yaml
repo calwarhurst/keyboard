@@ -3,7 +3,6 @@ parse_config:
   # Exact bindings drawn with a custom label
   raw_binding_map:
     "&magic LAYER_Magic 0": "Magic"
-    "&hyper_key 0 0": {t: "Hyper", h: "tap or hold", type: mod}
     "&esc_hyper 0 ESC": {t: "Esc", h: "Hyper", type: mod}
     "&thumb_v2_TKZ LAYER_Magic LG(SPACE)": {t: "Launcher", h: "Magic", type: layer}
     "&thumb_bspc LAYER_KeypadHold 0": {t: "Bksp", s: "Del", h: "Keypad", type: text}
@@ -34,15 +33,12 @@ parse_config:
     "&rgb_ug RGB_BRD": {t: "$$kbd_dn$$", type: media}
     "&rgb_ug RGB_TOG": {t: "$$kbd_up$$", h: "on/off", type: media}
     "&to LAYER_Autoshift": {t: "Autoshift", s: "lock", type: layer}
-    "&hyper_sticky": {t: "Hyper", h: "one-shot", type: mod}
-    "&meh_sticky": {t: "Meh", h: "one-shot", type: mod}
     "&sys_reset": {t: "Reset", type: system}
     "&bootloader": {t: "Boot-loader", type: system}
     "&bt_0": {t: "BT 0", type: system}
     "&bt_1": {t: "BT 1", type: system}
     "&bt_2": {t: "BT 2", type: system}
     "&bt_3": {t: "BT 3", type: system}
-    "&mod_tab_v2_TKZ LGUI": "Cmd Tab"
     "&mstr1_v1_TKZ": {t: "Macro", h: "sample"}
     "&symb_dotdot_v1_TKZ": ".."
     "&mkp LCLK": {t: "L click", type: mouse}
@@ -106,6 +102,7 @@ parse_config:
     "&AS_v1_TKZ Z": {t: "Z", h: "shifted"}
     # Keys with no mapping, drawn gray
     "&none": {t: "", type: none}
+    "&tog LAYER_Gaming": "Gaming on"
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
     "&HRM_right_pinky_v1_TKZ RCTRL SEMI": {t: ";", s: ":", h: "Ctrl", type: sym}
     "&to LAYER_Typing": {t: "Typing", h: "toggle", type: layer}
@@ -187,6 +184,7 @@ parse_config:
     RET: "Enter"
     SPACE: "Space"
     TAB: {t: "Tab", type: text}
+    CAPS: "Caps Lock"
     ESC: "Esc"
     LEFT: {t: "←", type: nav}
     RIGHT: {t: "→", type: nav}
@@ -291,6 +289,8 @@ draw_config:
     rect.key.media { fill: #c4eeee; }
     rect.key.system { fill: #e6d3c0; }
     rect.key.mouse { fill: #e7f2b8; }
+    /* Combo diagrams (combos.svg): the keys pressed together */
+    rect.key.held { fill: #ef7f8c; }
     /* Keys with a shifted legend: move the shifted and tap legends down together so the pair sits in the middle of the keycap top (keymap-drawer pins the shifted legend to the top edge); two-line legends already fill the key and stay put */
     g.key:has(text.shifted):not(:has(text.tap tspan)) text.shifted,
     g.key:has(text.shifted):not(:has(text.tap tspan)) text.tap { transform: translateY(6px); }

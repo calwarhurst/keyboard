@@ -1039,56 +1039,8 @@ layers:
   - {t: ▽, type: trans}
 combos:
 - p: [41, 56]
-  k: {t: Gaming, h: toggle}
-  l: [HRM_macOS, Autoshift, Typing]
-- p: [1, 13]
-  k: {t: F1, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [10, 22]
-  k: {t: F10, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [11, 23]
-  k: {t: F11, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [10, 11]
-  k: {t: F12, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [14, 2]
-  k: {t: F2, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [15, 3]
-  k: {t: F3, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [16, 4]
-  k: {t: F4, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [17, 5]
-  k: {t: F5, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [6, 18]
-  k: {t: F6, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [7, 19]
-  k: {t: F7, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [8, 20]
-  k: {t: F8, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [9, 21]
-  k: {t: F9, type: fn}
-  l: [HRM_macOS, Typing, Autoshift]
-- p: [51, 43]
-  k: {t: Hyper, h: one-shot, type: mod}
-  l: [HRM_macOS, Autoshift, Typing]
-- p: [52, 44]
-  k: {t: Meh, h: one-shot, type: mod}
+  k: Gaming on
   l: [HRM_macOS, Autoshift, Typing]
 - p: [54, 59]
-  k: CAPS
-  l: [HRM_macOS, Autoshift, Typing]
-- p: [40, 56]
-  k: '&mod_tab_chord_v2_TKZ LCTRL 0'
-  l: [HRM_macOS, Autoshift, Typing]
-- p: [54, 41]
-  k: '&mod_tab_chord_v2_TKZ LGUI 0'
+  k: Caps Lock
   l: [HRM_macOS, Autoshift, Typing]
