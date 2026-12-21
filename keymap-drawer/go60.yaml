@@ -52,12 +52,12 @@ layers:
   - ←
   - →
   - ''
-  - ''
+  - Tab
   - ↑
   - ↓
   - {t: Bksp, s: Del}
   - {t: Esc, h: Keypad}
-  - {t: Tab, h: Magic}
+  - {t: Launcher, h: Magic}
   - {t: Hyper, h: tap or hold}
   - {t: Enter, h: Mouse}
   - {t: Space, h: Symbol}

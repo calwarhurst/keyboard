@@ -14,7 +14,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
 | Keypad | Hold Esc (left middle thumb) | Number pad on the right hand, navigation and editing on the left, F-keys |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
-| Magic | Hold Tab (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
+| Magic | Hold the launcher key (left inner thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
 | Typing | Magic + the left lower-row inner key | Base without home-row mods |
 | Autoshift | Magic + Backspace | Tap a key for it, hold it for its shifted character |
 | Gaming | Combo: B + the left lower-row inner key (again to turn it off) | Left half only, for playing with a mouse in the right hand |
@@ -30,7 +30,7 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the four corner keys.
-- Left thumbs, outside in: Backspace (Shift + Backspace = Delete), Esc (hold: Keypad), Tab (hold: Magic).
+- Left thumbs, outside in: Backspace (Shift + Backspace = Delete), Esc (hold: Keypad), launcher (hold: Magic). The launcher key sends Cmd + Space, which opens Vicinae. Tab is on the right lower row, under M.
 - Right thumbs, inside out: Hyper (tap: one-shot ⌘⌃⌥⇧ for the next key; hold: held Hyper), Enter (hold: Mouse), Space (hold: Symbol).
 
 ### Symbol
@@ -82,7 +82,7 @@ thumbs:   Mute, Play/Pause, Base (Space)
 | A number-row key + the key below it (1+Q … 0+P) | F1–F10 |
 | Top-right corner + `\` | F11 |
 | 0 + top-right corner | F12 |
-| M + the key below it | One-shot Hyper |
+| M + Tab (the key below M) | One-shot Hyper |
 | , + the key below it (↑) | One-shot Meh |
 | Backspace + Space (both outer thumbs) | Caps Lock |
 | V + the key below it | Ctrl-Tab switcher |
@@ -119,10 +119,11 @@ In order. PR numbers are in this repo.
 19. **Gaming trimmed to the keys around the hand (#9).** Only the number row, the home positions (Shift, A, S and W for the middle finger, D) and the keys right next to them are left: Esc 1–5, Tab Q W E, ` Shift A S D F, Ctrl Z X C. B, V, T, Alt, the outer Enter and the top-row R went. The four thumb keys (the three thumbs plus the lower-row inner key) carry common game actions instead of Shift and Ctrl, which the pinky already has: Space, R (reload) and G on the thumbs, Enter on the lower-row inner key. The B + lower-row-inner combo still toggles the layer.
 20. **Gaming adjusted (#9).** R and V are back where TailorKey had them (top-row and bottom-row index-reach keys). Esc and Ctrl moved to thumbs (Space, Ctrl, Esc on the three thumbs) and G went back to the lower-row inner key; ` and the pinky's Ctrl were removed, and Enter is gone from the layer. The toggle combo is now V + G on this layer.
 21. **No Shift on the Symbol layer (#9).** Shift + a Symbol key used to type its shifted character, which is already on the layer as its own key, and the drawing showed those shifted characters, which was confusing. The layer's unshifted symbols now ignore Shift (mod-morphs `ns_*` that mask it), and their drawing has no Shift labels.
+22. **Launcher on the left inner thumb, Tab under M (#9).** The inner thumb taps Cmd + Space, Vicinae's toggle shortcut, and still holds Magic. Tab moved to the empty right lower-row key under M. A keyboard can only send keystrokes, so the launcher is reached through its shortcut; the shortcut is set in Vicinae's config in home-manager-config. The M + that key combo (one-shot Hyper) is now M + Tab.
 
 ## Open questions
 
-- The Typing layer has no Shift: its left inner thumb is Tab/Magic from Base.
+- The Typing layer has no Shift: its left inner thumb is launcher/Magic from Base.
 
 ## External references
 
