@@ -185,62 +185,62 @@ layers:
   - {t: ▽, type: trans}
   Cursor:
   - ''
-  - Esc
-  - INS
-  - Shift+Tab
-  - Del
   - ''
   - ''
   - ''
-  - APP
-  - PAUSE BREAK
-  - SLCK
   - ''
-  - CAPS
-  - Enter
-  - Shift+Cmd+Z
-  - Cmd+Z
-  - Bksp
-  - Cmd+X
-  - Cmd+X
-  - Shift+Tab
-  - Cmd+Z
-  - Shift+Cmd+Z
-  - Tab
-  - PSCRN
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - {t: Shift, h: sticky}
   - Ctrl
   - Opt
   - Cmd
   - Shift
-  - Cmd+C
-  - Cmd+C
+  - ''
+  - ''
   - ←
   - ↑
   - ↓
   - →
   - {t: Shift, h: sticky}
-  - Cmd+L
-  - Cmd+A
+  - ''
+  - ''
   - Select line
   - Select word
-  - Cmd+F
-  - Cmd+V
-  - Cmd+V
+  - ''
+  - ''
+  - ''
   - Home
   - PG UP
   - PG DN
   - End
-  - Cmd+L
   - ''
-  - Shift+Cmd+G
-  - Cmd+G
-  - Cmd+F
-  - Shift+Cmd+G
-  - Cmd+G
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
+  - ''
   - {type: held}
-  - Cmd Tab
-  - Cmd+F3
+  - ''
+  - ''
   - Select none
   - Extend line
   - Extend word
