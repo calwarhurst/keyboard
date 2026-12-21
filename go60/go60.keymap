@@ -172,9 +172,6 @@
 #define LAYER_SymbolLock 14
 #define LAYER_KeypadLock 15
 #define LAYER_MouseLock 16
-#define LAYER_Function 17
-#define LAYER_FunctionHold 18
-#define LAYER_FunctionLock 19
 
 /* To deal with the situation where there is no Lower layer, to keep &lower happy */
 #ifndef LAYER_Lower
@@ -317,15 +314,6 @@
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
 
-        // Backspace thumb: tap = Backspace (Shift = Delete), hold = Function layer. Tap then hold within 300 ms to repeat Backspace.
-        bspc_fn: bspc_fn {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            tapping-term-ms = <200>;
-            bindings = <&mo>, <&bspc_del>;
-            flavor = "balanced";
-            quick-tap-ms = <300>;
-        };
 
         // Inner right thumb: tap for a one-shot Hyper (the next key gets ⌘⌃⌥⇧), hold for a held Hyper
         hyper_key: hyper_key {
@@ -872,7 +860,7 @@
               &none  &HRM_left_pinky_v1_TKZ LCTRL A  &HRM_left_ring_v1_TKZ LALT S  &HRM_left_middy_v1_TKZ LGUI D  &HRM_left_index_v1_TKZ LSHFT F   &kp G                                                                                                                                                          &kp H  &HRM_right_index_v1_TKZ RSHFT J  &HRM_right_middy_v1_TKZ RGUI K  &HRM_right_ring_v1_TKZ RALT L  &HRM_right_pinky_v1_TKZ RCTRL SEMI           &kp SQT
  &none                           &kp Z                         &kp X                          &kp C                           &kp V   &kp B                                                                                                                                                          &kp N                            &kp M                       &kp COMMA                        &kp DOT                            &kp FSLH  &none
                                                                            &kp HOME                       &kp LEFT                       &kp RIGHT                                                                                                                                                                                                  &kp UP                        &kp DOWN                        &kp END
-                                                                                                                                                            &bspc_fn LAYER_FunctionHold 0     &thumb_v2_TKZ LAYER_KeypadHold TAB  &thumb_v2_TKZ LAYER_Magic ESC  &hyper_key 0 0         &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolHold SPACE
+                                                                                                                                                            &bspc_del                         &thumb_v2_TKZ LAYER_KeypadHold TAB  &thumb_v2_TKZ LAYER_Magic ESC  &hyper_key 0 0         &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolHold SPACE
             >;
         };
 
@@ -923,11 +911,11 @@
 
         layer_Keypad {
             bindings = <
-                &none         &none     &none     &none     &none         &none                                                        &none     &none      &none        &none          &none              &none
-              &kp TAB          &none   &kp HOME     &kp UP    &kp END      &kp PG_UP                                                     &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp KP_MINUS     &kp KP_SLASH              &none
-              &tog LAYER_KeypadLock  &kp LG(LS(Z))   &kp LEFT   &kp DOWN  &kp RIGHT      &kp PG_DN                                                     &kp KP_N4  &kp KP_N5   &kp KP_N6   &kp KP_PLUS  &kp KP_MULTIPLY           &kp KP_NUM
+                &none         &kp F1     &kp F2     &kp F3     &kp F4         &kp F5                                                        &kp F6     &kp F7      &kp F8        &kp F9          &kp F10              &none
+              &kp TAB          &none   &kp HOME     &kp UP    &kp END      &kp PG_UP                                                     &kp KP_N7  &kp KP_N8   &kp KP_N9  &kp KP_MINUS     &kp KP_SLASH              &kp F11
+              &tog LAYER_KeypadLock  &kp LG(LS(Z))   &kp LEFT   &kp DOWN  &kp RIGHT      &kp PG_DN                                                     &kp KP_N4  &kp KP_N5   &kp KP_N6   &kp KP_PLUS  &kp KP_MULTIPLY           &kp F12
  &none      &kp LG(Z)  &kp LG(X)  &kp LG(C)  &kp LG(V)  &kp LS(LG(V))                                                     &kp KP_N1  &kp KP_N2   &kp KP_N3  &kp KP_ENTER        &kp EQUAL  &none
-                                          &none     &trans     &trans                                                                               &kp KP_N0  &kp KP_DOT  &kp KP_ENTER
+                                          &kp KP_NUM     &trans     &trans                                                                               &kp KP_N0  &kp KP_DOT  &kp KP_ENTER
                                                                                        &none  &trans  &trans  &trans  &trans  &kp KP_N0
             >;
         };
@@ -985,17 +973,6 @@
          &none            &bt BT_CLR            &bt_0            &bt_1             &bt_2            &bt_3                                                                                 &none         &kp C_BRI_DN         &none   &kp C_BRI_UP       &none           &none
                                     &out OUT_USB            &bt BT_CLR_ALL  &to LAYER_Typing                                                                                                                &none         &none   &none
                                                                                                       &none   &none  &none   &to LAYER_Autoshift   &to LAYER_KeypadLock   &to LAYER_HRM_macOS
-            >;
-        };
-        // Function layer (hold Backspace, left outer thumb). Right hand: F1–F9 on the same keys as the Keypad digits 1–9 (F7 F8 F9 on the top row, F4 F5 F6 on the home row, F1 F2 F3 on the bottom row), and the pinky column bottom to top is F10 F11 F12. Left home row: Ctrl Opt Cmd Shift (same order as the home-row mods) for modified F-keys. Left outer home-row key locks the layer.
-        layer_Function {
-            bindings = <
-  &none           &none           &none           &none           &none           &none           &none           &none           &none           &none           &none           &none
-  &none           &none           &none           &none           &none           &none           &none           &kp F7          &kp F8          &kp F9          &kp F12         &none
-  &tog LAYER_FunctionLock  &kp LCTRL       &kp LALT        &kp LGUI        &kp LSHFT       &none           &none           &kp F4          &kp F5          &kp F6          &kp F11         &none
-  &none           &none           &none           &none           &none           &none           &none           &kp F1          &kp F2          &kp F3          &kp F10         &none
-  &none           &none           &none           &none           &none           &none
-  &trans          &trans          &trans          &trans          &trans          &trans
             >;
         };
         // Flag layer (all transparent): turns on Symbol through the conditional layers below.
@@ -1064,33 +1041,11 @@
   &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
-        // Flag layer (all transparent): turns on Function through the conditional layers below.
-        layer_FunctionHold {
-            bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
-        // Flag layer (all transparent): turns on Function through the conditional layers below.
-        layer_FunctionLock {
-            bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
 
     };
 };
 
-// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Keypad, Mouse and Function are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again, or Magic + Space, to unlock.
+// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Keypad and Mouse are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again, or Magic + Space, to unlock.
 / {
     conditional_layers {
         compatible = "zmk,conditional-layers";
@@ -1100,7 +1055,5 @@
         keypad_lock { if-layers = <LAYER_KeypadLock>; then-layer = <LAYER_Keypad>; };
         mouse_hold { if-layers = <LAYER_MouseHold>; then-layer = <LAYER_Mouse>; };
         mouse_lock { if-layers = <LAYER_MouseLock>; then-layer = <LAYER_Mouse>; };
-        function_hold { if-layers = <LAYER_FunctionHold>; then-layer = <LAYER_Function>; };
-        function_lock { if-layers = <LAYER_FunctionLock>; then-layer = <LAYER_Function>; };
     };
 };
