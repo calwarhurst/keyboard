@@ -57,10 +57,10 @@ parse_config:
     "&mmv MOVE_DOWN": {t: "Mouse ↓", type: mouse}
     "&mmv MOVE_LEFT": {t: "Mouse ←", type: mouse}
     "&mmv MOVE_RIGHT": {t: "Mouse →", type: mouse}
-    "&msc SCRL_UP": {t: "Scroll ↑", type: mouse}
-    "&msc SCRL_DOWN": {t: "Scroll ↓", type: mouse}
-    "&msc SCRL_LEFT": {t: "Scroll ←", type: mouse}
-    "&msc SCRL_RIGHT": {t: "Scroll →", type: mouse}
+    "&msc SCRL_UP": {t: "↑", h: "scroll", type: mouse}
+    "&msc SCRL_DOWN": {t: "↓", h: "scroll", type: mouse}
+    "&msc SCRL_LEFT": {t: "←", h: "scroll", type: mouse}
+    "&msc SCRL_RIGHT": {t: "→", h: "scroll", type: mouse}
     # Autoshift layer: tap types the key, hold types it shifted
     "&AS_v1_TKZ A": {t: "A", h: "shifted"}
     "&AS_v1_TKZ B": {t: "B", h: "shifted"}

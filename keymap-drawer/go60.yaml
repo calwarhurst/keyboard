@@ -380,11 +380,11 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Ctrl, h: sticky, type: mod}
-  - {t: Opt, h: sticky, type: mod}
-  - {t: Cmd, h: sticky, type: mod}
-  - {t: Shift, h: sticky, type: mod}
   - {type: none}
+  - {t: ←, h: scroll, type: mouse}
+  - {t: ↑, h: scroll, type: mouse}
+  - {t: ↓, h: scroll, type: mouse}
+  - {t: →, h: scroll, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -392,11 +392,11 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Lock, s: Mouse, type: layer}
+  - {t: Ctrl, h: sticky, type: mod}
+  - {t: Opt, h: sticky, type: mod}
+  - {t: Cmd, h: sticky, type: mod}
+  - {t: Shift, h: sticky, type: mod}
   - {type: none}
-  - {t: Scroll ←, type: mouse}
-  - {t: Scroll ↑, type: mouse}
-  - {t: Scroll ↓, type: mouse}
-  - {t: Scroll →, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}
