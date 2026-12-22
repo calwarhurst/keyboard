@@ -215,6 +215,14 @@ From the [Hands Down home page](https://sites.google.com/alanreiser.com/handsdow
 | ✅ | Layers for symbols, numbers and navigation, borrowing from Seniply and Miryoku | Symbol (Getreuer), Num, Function and Media (Miryoku's shapes), Mouse | You asked for each of these designs (7, 15, 42, 43) |
 | ❌ | Host-side helpers (Karabiner-Elements, AutoHotkey, kmonad, TextExpander) | Nothing in this repo | |
 
+### Getreuer's keymap features
+
+From [Pascal Getreuer's QMK keymap](https://github.com/getreuer/qmk-keymap#my-keymap), where each feature is a QMK community module. QMK modules don't run on ZMK, so each one needs a ZMK module or a port.
+
+| | Technique | In this keymap | Your call |
+|---|---|---|---|
+| ❌ | [Sentence Case](https://getreuer.info/posts/keyboards/sentence-case/index.html): Shift the first letter after a word, `.` `?` or `!`, and a space | Not yet. ZMK has no built-in version, but [zmk-sentence-case](https://github.com/rafaelromao/zmk-sentence-case) (Rafael Romão, MIT, 2026) adds `&sentence_space`, a Space that arms a one-shot Shift after `.` `?` `!`; only letters A–Z get the Shift. It would go in as the tap of the Space/Symbol thumb, like the KeyPeek modules already are. It's simpler than Getreuer's: it doesn't check that a word came before the punctuation or skip `e.g.`, `vs.` and `etc.`, and it has no on/off switch. Every ZMK call it makes exists in the pinned MoErgo release, but it hasn't been test-built here | You asked whether it can be done (55) |
+
 ## Principles
 
 Derived from the changes below; new changes should follow them, or update them.
@@ -290,9 +298,11 @@ In order. PR numbers are in this repo.
 52. **No number row on Base (#9).** The number row's 1–0 went, so Base is all within a row of the home row. Digits are on Num (hold Backspace), and their Shift symbols ! @ # $ % ^ & * ( ) are already on Symbol. Gaming keeps its number row, and Typing and Autoshift (unreachable for now) still have theirs.
 53. **Modifiers on Num's left hand (#9).** Ctrl Opt Cmd Shift went on A S D F, in Base's home-row-mod order, as plain modifiers held while you hold Backspace (as on Media), so numbers can be typed with a modifier.
 54. **Media and Num; Hyper on V; Nav on Esc; no lower-row arrows (#9).** Magic was renamed Media and Keypad was renamed Num, in the keymap and the drawings. Hyper moved from holding Esc to holding V (left index, bottom row), with the left index home-row mod's timing so fast typing doesn't trigger it, but without the opposite-hand rule, so Hyper + A S D F still work; Hyper + V (Vicinae's clipboard history) can't be typed any more. Esc's hold is now a new Nav layer (with Hold and Lock flag layers, like Function): Vim-style arrows on H J K L and Ctrl Opt Cmd Shift on A S D F. The four lower-row arrow keys on Base went; the arrows are only on Nav now.
+55. **Getreuer's QMK keymap added as a source (#9).** Asked whether his Sentence Case (capitalize after `.` `?` `!` and a space) can be done in ZMK. There's a ready-made ZMK module, zmk-sentence-case; findings are in Techniques, Getreuer's keymap features. Not added to the firmware yet.
 
 ## Open questions
 
+- Add Sentence Case (zmk-sentence-case) on the Space thumb? It needs a test build, a way to turn it off (Helix uses `.` then Space then a letter as commands, which it would Shift), and a check on how often abbreviations like `misc.` trip it.
 - Gaming has Esc on its left inner thumb, against the no-inner-thumbs trial. Move it when Gaming comes back.
 
 ## External references
@@ -305,6 +315,7 @@ Sources pointed to while designing the layout:
 - Sunaku's home-row mods (asked about in comparison with TailorKey's): [Home row mods](https://sunaku.github.io/home-row-mods.html)
 - Pascal Getreuer, [Home row mods are hard to use](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html): Techniques, Home-row mods
 - Alan Reiser, [Hands Down](https://sites.google.com/alanreiser.com/handsdown): Techniques, both tables (home page only; the layout pages aren't covered)
+- Pascal Getreuer, [QMK keymap](https://github.com/getreuer/qmk-keymap#my-keymap) and [Sentence Case](https://getreuer.info/posts/keyboards/sentence-case/index.html): Techniques, Getreuer's keymap features
 - [Miryoku media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media) by Manna Harbour: the Media layer's right hand
 - [Miryoku function layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference) by Manna Harbour: the Function layer's 3×3 F-key grid on the ring, middle and index fingers (Miryoku puts F10–F12 on the pinky column; here they're on the inner index column)
 - [Miryoku layer drawings](https://github.com/manna-harbour/miryoku/tree/master/data/layers): hand-made in [keyboard-layout-editor](http://www.keyboard-layout-editor.com/) (`miryoku-kle-*.json`); Getreuer's look the same. The keycap style here imitates them
