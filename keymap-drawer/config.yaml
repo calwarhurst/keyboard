@@ -10,6 +10,11 @@ parse_config:
     "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol", type: text}
     "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol", type: layer}
     "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad", type: layer}
+    # Mouse layer: sticky (one-shot) modifiers, coloured as modifiers
+    "&sk LCTRL": {t: "Ctrl", h: "sticky", type: mod}
+    "&sk LALT": {t: "Opt", h: "sticky", type: mod}
+    "&sk LGUI": {t: "Cmd", h: "sticky", type: mod}
+    "&sk LSHFT": {t: "Shift", h: "sticky", type: mod}
     "&tog LAYER_FunctionLock": {t: "Lock", s: "Function", type: layer}
     "&thumb_v2_TKZ LAYER_FunctionHold TAB": {t: "Tab", h: "Function", type: text}
     "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse", type: layer}
