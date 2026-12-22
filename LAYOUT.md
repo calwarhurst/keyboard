@@ -12,7 +12,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 |---|---|---|
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
-| Keypad | Hold Backspace (left home thumb) | Number pad on the right hand; the left hand is empty |
+| Keypad | Hold Backspace (left home thumb) | Number pad on the right hand; modifiers on the left |
 | Function | Hold Tab (right lower-row inner key) | F1–F12 on the left hand |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Magic | Hold the launcher key (left middle thumb) | Media, Bluetooth, lighting, layer switching, reset and bootloader |
@@ -99,7 +99,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 - 0 is on the lower-row inner key under M (a thumb key, Tab's key on Base), below 2, next to . below 3. = has no Shift action, as on the Symbol layer.
 - No Enter: the right middle thumb, Enter on Base, is ÷ here. The pinky column is empty.
-- Left hand: empty, apart from the lock key and the held Backspace thumb.
+- Left hand: Ctrl Opt Cmd Shift on A S D F, in Base's home-row-mod order, held like normal modifiers (for Cmd + 1, Shift + arrows over numbers and the like). Otherwise empty, apart from the lock key and the held Backspace thumb.
 
 ### Function
 
@@ -172,7 +172,7 @@ Checked against Getreuer's [Home row mods are hard to use](https://getreuer.info
 | ⏸️ | A gaming layer without HRMs, since HRMs add input lag | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Gaming exists | You removed its toggle for now and asked to keep the layer for later (37) |
 | ⏸️ | Typing layer: Base without HRMs | TailorKey | Exists | Same as Gaming (37) |
 | ⏸️ | Auto Shift (hold a key for its shifted character) instead of Shift | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | The Autoshift layer exists | Same as Gaming (37) |
-| 🟡 | Mods in the same positions on every layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Magic and Mouse have them on the left home row in Base's order; Symbol, Keypad and Function don't | You asked for Mouse's to match Base, then moved them to the left hand (46, 47) |
+| 🟡 | Mods in the same positions on every layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Magic, Mouse and Keypad have them on the left home row in Base's order; Symbol and Function don't | You asked for Mouse's to match Base, then moved them to the left hand (46, 47), and asked for them on Keypad (53) |
 | 🟡 | One-shot (Callum-style) mods on a layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Only Mouse's sticky Ctrl Opt Cmd Shift on the left home row | You asked for their Base positions, then the left hand (46, 47) |
 | 🚫 | One-shot Hyper and Meh (tap, then the letter) | TailorKey | Gone; Hyper is held on Esc | You asked for tap-then-letter Hyper on the right inner thumb (1), then moved Hyper to a hold on Esc and emptied that thumb (35), then removed the M + Tab one-shot Hyper because Hyper is already on a thumb and the one-shot Meh because you don't use it (36) |
 | ❌ | A dedicated Shift key besides the HRM, or mods on the thumbs | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | The thumb Shift went in change 5: the F and J HRMs already give Shift | |
@@ -274,6 +274,7 @@ In order. PR numbers are in this repo.
 50. **Bottom-edge words only for holds (#9).** In the drawings, the word on a key's bottom edge used to mean either what holding does (Keypad under Backspace) or an explanation (sticky, scroll, speed, on/off, dictate, toggle). Now it only means what holding does: explanations moved onto the key itself (Sticky Ctrl, Scroll ↑, Slow speed, Light on/off), dictation's word went (the microphone says it), "toggle" went from Base and Typing (they switch layers, they don't toggle), and Autoshift's "shifted" became Shift. Drawing only; the firmware is unchanged.
 51. **Keypad: = next to 3, 0 under 1, ÷ × on the thumbs (#9).** = moved from the pinky column to the ring column next to 3, under − and +. 0 moved one key right from the outer thumb to the lower-row inner key under M, so 0 and . sit side by side under 2 and 3 (the key under M is in 2's column). ÷ and × moved from the pinky column to the right middle and outer thumbs (in a numpad's / * order), which empties the pinky column. Keypad no longer passes Enter through on the middle thumb.
 52. **No number row on Base (#9).** The number row's 1–0 went, so Base is all within a row of the home row. Digits are on Keypad (hold Backspace), and their Shift symbols ! @ # $ % ^ & * ( ) are already on Symbol. Gaming keeps its number row, and Typing and Autoshift (unreachable for now) still have theirs.
+53. **Modifiers on Keypad's left hand (#9).** Ctrl Opt Cmd Shift went on A S D F, in Base's home-row-mod order, as plain modifiers held while you hold Backspace (as on Magic), so numbers can be typed with a modifier.
 
 ## Open questions
 

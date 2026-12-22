@@ -1839,21 +1839,25 @@ rect.key.punct { fill: #a9c1e8; }
 <a href="#Keypad">
 <text x="0" y="-26" class="key layer shifted layer-activator">Keypad</text>
 </a></g>
-<g transform="translate(90, 204)" class="key none keypos-25">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(90, 204)" class="key mod keypos-25">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mod side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mod"/>
+<text x="0" y="-4" class="key mod tap">Ctrl</text>
 </g>
-<g transform="translate(150, 165)" class="key none keypos-26">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(150, 165)" class="key mod keypos-26">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mod side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mod"/>
+<text x="0" y="-4" class="key mod tap">Opt</text>
 </g>
-<g transform="translate(210, 150)" class="key none keypos-27">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(210, 150)" class="key mod keypos-27">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mod side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mod"/>
+<text x="0" y="-4" class="key mod tap">Cmd</text>
 </g>
-<g transform="translate(270, 159)" class="key none keypos-28">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(270, 159)" class="key mod keypos-28">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mod side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mod"/>
+<text x="0" y="-4" class="key mod tap">Shift</text>
 </g>
 <g transform="translate(330, 165)" class="key none keypos-29">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>

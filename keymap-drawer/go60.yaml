@@ -331,10 +331,10 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Lock, s: Keypad, type: layer}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
+  - {t: Ctrl, type: mod}
+  - {t: Opt, type: mod}
+  - {t: Cmd, type: mod}
+  - {t: Shift, type: mod}
   - {type: none}
   - {t: '4', type: num}
   - {t: '5', type: num}
