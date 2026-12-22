@@ -748,13 +748,13 @@
             >;
         };
 
-        // Mouse layer (hold Enter, or touch a touchpad): left hand only. Scroll ← → on W and R, scroll ↑ ↓ on the pinky's Q and Z; sticky Ctrl Opt Cmd Shift on A S D F where Base has its home-row mods; Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb. The right hand is free for the pointer touchpad.
+        // Mouse layer (hold Enter, or touch a touchpad): left hand only. Scroll on the home row like Vim's hjkl mirrored onto the left hand: S left, D up, F down, G right; sticky Ctrl Opt Cmd Shift one row up on Q W E R (same fingers as Base's home-row mods); Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb. The right hand is free for the pointer touchpad.
         layer_Mouse {
             bindings = <
   &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none
-  &none      &msc SCRL_UP  &msc SCRL_LEFT  &none      &msc SCRL_RIGHT  &none      &none      &none      &none      &none      &none      &none
-  &tog LAYER_MouseLock  &sk LCTRL  &sk LALT   &sk LGUI   &sk LSHFT  &none      &none      &none      &none      &none      &none      &none
-  &none      &msc SCRL_DOWN  &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &none      &none      &none      &none      &none      &none      &none
+  &none      &sk LCTRL  &sk LALT   &sk LGUI   &sk LSHFT  &none      &none      &none      &none      &none      &none      &none
+  &tog LAYER_MouseLock  &none      &msc SCRL_LEFT  &msc SCRL_UP  &msc SCRL_DOWN  &msc SCRL_RIGHT  &none      &none      &none      &none      &none      &none
+  &none      &none      &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &none      &none      &none      &none      &none      &none      &none
   &none      &none      &none      &none      &none      &none
   &mkp LCLK  &mkp RCLK  &none      &none      &trans     &none
             >;
