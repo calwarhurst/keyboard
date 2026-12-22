@@ -2,16 +2,16 @@ layout: {zmk_keyboard: go60}
 layers:
   HRM_macOS:
   - {type: none}
-  - {t: '1', s: '!', type: num}
-  - {t: '2', s: '@', type: num}
-  - {t: '3', s: '#', type: num}
-  - {t: '4', s: $, type: num}
-  - {t: '5', s: '%', type: num}
-  - {t: '6', s: ^, type: num}
-  - {t: '7', s: '&', type: num}
-  - {t: '8', s: '*', type: num}
-  - {t: '9', s: (, type: num}
-  - {t: '0', s: ), type: num}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {type: none}
   - {t: '=', s: +, type: sym}
   - Q
@@ -328,7 +328,7 @@ layers:
   - {t: '8', type: num}
   - {t: '9', type: num}
   - {t: '$$mdi:minus$$', type: arith}
-  - {t: '$$mdi:division$$', type: arith}
+  - {type: none}
   - {type: none}
   - {t: Lock, s: Keypad, type: layer}
   - {type: none}
@@ -340,7 +340,7 @@ layers:
   - {t: '5', type: num}
   - {t: '6', type: num}
   - {t: '$$mdi:plus$$', type: arith}
-  - {t: '$$mdi:multiplication$$', type: arith}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -351,21 +351,21 @@ layers:
   - {t: '1', type: num}
   - {t: '2', type: num}
   - {t: '3', type: num}
-  - {type: none}
   - {t: '=', type: cmp}
   - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
+  - {t: '0', type: num}
   - {t: ., type: arith}
   - {type: none}
   - {t: ▽, type: trans}
   - {type: none}
   - {type: none}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: '0', type: num}
+  - {t: '$$mdi:division$$', type: arith}
+  - {t: '$$mdi:multiplication$$', type: arith}
   Mouse:
   - {type: none}
   - {type: none}

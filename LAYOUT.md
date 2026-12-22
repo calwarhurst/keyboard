@@ -47,8 +47,8 @@ Lock is the left outer home-row key, tapped while holding Symbol, Keypad, Mouse 
 ### Base
 
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
-- Number row 1–0. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
-- Empty: the four corner keys.
+- No number row: digits are on Keypad (hold Backspace), and their Shift symbols ! @ # $ % ^ & * ( ) are on Symbol. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers. No Home or End: Cmd + ← / → does that on macOS.
+- Empty: the number row and the four corner keys.
 - Left primary thumb keys, inside out: launcher on the middle thumb (hold: Magic), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Keypad; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Hyper). Backspace is on the left home thumb on Base and every layer that passes through to it, Keypad included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M (hold: Function).
 - Right thumbs, inside out: empty inner thumb, Enter (hold: Mouse), Space (hold: Symbol).
 - Hyper (⌘⌃⌥⇧, for app and window hotkeys): hold Esc (left lower-row inner key) and tap the letter.
@@ -88,7 +88,17 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Keypad
 
-- Right hand: 7 8 9 / 4 5 6 / 1 2 3, . below 2, 0 on the right outer thumb, plus − + / * and = (Shift does nothing on it, as on the Symbol layer). Enter is Base's Enter, which shows through on the right middle thumb.
+- Right hand:
+
+```
+7 8 9 −
+4 5 6 +
+1 2 3 =
+  0 .          thumbs: ÷ (middle)  × (outer)
+```
+
+- 0 is on the lower-row inner key under M (a thumb key, Tab's key on Base), below 2, next to . below 3. = has no Shift action, as on the Symbol layer.
+- No Enter: the right middle thumb, Enter on Base, is ÷ here. The pinky column is empty.
 - Left hand: empty, apart from the lock key and the held Backspace thumb.
 
 ### Function
@@ -262,6 +272,8 @@ In order. PR numbers are in this repo.
 48. **Vim-style scroll on Mouse (#9).** Scroll moved to the left top row like Vim's `hjkl` mirrored, one row up because the home row holds the sticky modifiers: R down (index, like `j`), E up (middle, like `k`), W left and T right. Left and right stay on their own sides rather than mirroring exactly (an exact mirror would put left on T and right on W). Q and Z, the old scroll ↑ ↓ keys, are empty.
 49. **Dictation on Magic; the held thumb drawn the same everywhere (#9).** A dictation key went on Magic's home-row inner key (the index finger's inner reach, Y's column), and backlight on/off moved up one to the top row above it. The key taps Right Cmd twice, for macOS's "Press Right Command Key Twice" dictation shortcut: ZMK's Voice Command key isn't known to work on macOS, and Apple's 🎤 key uses an Apple-only code. Magic's held left middle thumb is now transparent like the held key on the other layers (it was empty), and the drawings colour the held key red on every layer, so each picture shows which thumb you're holding.
 50. **Bottom-edge words only for holds (#9).** In the drawings, the word on a key's bottom edge used to mean either what holding does (Keypad under Backspace) or an explanation (sticky, scroll, speed, on/off, dictate, toggle). Now it only means what holding does: explanations moved onto the key itself (Sticky Ctrl, Scroll ↑, Slow speed, Light on/off), dictation's word went (the microphone says it), "toggle" went from Base and Typing (they switch layers, they don't toggle), and Autoshift's "shifted" became Shift. Drawing only; the firmware is unchanged.
+51. **Keypad: = next to 3, 0 under 1, ÷ × on the thumbs (#9).** = moved from the pinky column to the ring column next to 3, under − and +. 0 moved one key right from the outer thumb to the lower-row inner key under M, so 0 and . sit side by side under 2 and 3 (the key under M is in 2's column). ÷ and × moved from the pinky column to the right middle and outer thumbs (in a numpad's / * order), which empties the pinky column. Keypad no longer passes Enter through on the middle thumb.
+52. **No number row on Base (#9).** The number row's 1–0 went, so Base is all within a row of the home row. Digits are on Keypad (hold Backspace), and their Shift symbols ! @ # $ % ^ & * ( ) are already on Symbol. Gaming keeps its number row, and Typing and Autoshift (unreachable for now) still have theirs.
 
 ## Open questions
 
