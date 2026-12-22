@@ -62,18 +62,18 @@ layers:
   - {t: Enter, h: Mouse, type: text}
   - {t: Space, h: Symbol, type: text}
   Prose:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -98,6 +98,7 @@ layers:
   - L
   - {t: ;, s: ':', type: sym}
   - {t: ▽, type: trans}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -108,8 +109,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -123,18 +123,18 @@ layers:
   - {t: ▽, type: trans}
   - {t: Space Aa, h: Symbol, type: text}
   Autoshift:
-  - {t: ▽, type: trans}
-  - {t: '1', h: Shift, type: num}
-  - {t: '2', h: Shift, type: num}
-  - {t: '3', h: Shift, type: num}
-  - {t: '4', h: Shift, type: num}
-  - {t: '5', h: Shift, type: num}
-  - {t: '6', h: Shift, type: num}
-  - {t: '7', h: Shift, type: num}
-  - {t: '8', h: Shift, type: num}
-  - {t: '9', h: Shift, type: num}
-  - {t: '0', h: Shift, type: num}
-  - {t: ▽, type: trans}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: '=', h: Shift, type: sym}
   - {t: Q, h: Shift}
   - {t: W, h: Shift}
@@ -159,7 +159,7 @@ layers:
   - {t: L, h: Shift}
   - {t: ;, h: Shift, type: sym}
   - {t: '''', h: Shift, type: sym}
-  - {t: ▽, type: trans}
+  - {type: none}
   - {t: Z, h: Shift}
   - {t: X, h: Shift}
   - {t: C, h: Shift}
@@ -170,7 +170,7 @@ layers:
   - {t: ',', h: Shift, type: sym}
   - {t: ., h: Shift, type: sym}
   - {t: /, h: Shift, type: sym}
-  - {t: ▽, type: trans}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1404,18 +1404,18 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   GamingNum:
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1440,7 +1440,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: '3', s: '#', type: num}
@@ -1451,7 +1451,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

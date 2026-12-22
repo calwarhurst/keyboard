@@ -51,7 +51,7 @@ Lock is the left outer home-row key, tapped while holding Symbol, Num, Mouse, Fu
 
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - No number row: digits are on Num (hold Backspace), and their Shift symbols ! @ # $ % ^ & * ( ) are on Symbol. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: only Esc and Tab, the thumbs' lower-row inner keys; the arrows are on Nav. No Home or End: Cmd + ← / → does that on macOS.
-- Empty: the number row and the four corner keys.
+- Empty: the number row and the four corner keys. They're empty on every layer except Gaming, and except Media's BT clear all on the right pinky corner, which you put there on purpose.
 - Left primary thumb keys, inside out: launcher on the middle thumb (hold: Media), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Num; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Nav). Backspace is on the left home thumb on Base and every layer that passes through to it, Num included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M (hold: Function).
 - Right thumbs, inside out: empty inner thumb, Enter (hold: Mouse), Space (hold: Symbol).
 - Hyper (⌘⌃⌥⇧, for app and window hotkeys): hold V and tap the letter. V's hold has the left index home-row mod's timing (tap-preferred, 190 ms, not within 100 ms of typing), but any key can follow it, so Hyper + A S D F work too. Hyper + V can't be typed any more.
@@ -308,6 +308,7 @@ In order. PR numbers are in this repo.
 60. **Num: ( and ) on Shift + 4 and 5 (#9).** 4 and 5 are mod-morphs: plain they type 4 and 5, with Shift ( and ). They're also on Symbol (under the right index and middle fingers), but having them on Num lets you type a whole calculation in the launcher's calculator while Num is locked, without switching layers.
 61. **Gaming: no number row; GamingNum grid (#9).** Gaming's number row (1–5) went. Holding the key left of Z (the pinky; every Gaming thumb key is taken) turns on GamingNum, a 3×3 grid of 1–9 on W E R / S D F / X C V running down each column: W 1, S 2, X 3, E 4, D 5, C 6, R 7, F 8, V 9. It's a separate held key rather than Shift, so Shift + W (sprint) still works. GamingNum is a plain held layer with no lock.
 62. **Gaming: Esc where Tab was, Tab one row down (#9).** Esc moved from the left inner thumb to the top-row key left of Q, and Tab moved from there to the key left of A, so Gaming no longer uses the inner thumb (that open question is closed). The GamingNum hold went one row lower, to the key left of Z.
+63. **Number row and corner pinky keys empty everywhere (#9).** The number row and the bottom corner pinky keys are now empty (gray in the drawings) on every layer except Gaming: Prose and GamingNum no longer pass them through, and Autoshift lost its number row. Kept on purpose: Media's BT clear all on the right pinky corner (Principle 2's exception).
 
 ## Open questions
 

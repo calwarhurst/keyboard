@@ -710,10 +710,10 @@
         // Prose layer (nothing switches to it for now): Base without home-row mods, for prose. Its Space capitalizes sentences (&space_sentence); Base's Space doesn't, so code and editor commands are never shifted.
         layer_Prose {
             bindings = <
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &kp A      &kp S      &kp D      &kp F      &trans     &trans     &kp J      &kp K      &kp L      &kp SEMI   &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &none      &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &none
   &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &space_sentence LAYER_SymbolHold 0
             >;
@@ -721,12 +721,12 @@
 
         layer_Autoshift {
             bindings = <
-     &trans  &AS_v1_TKZ N1  &AS_v1_TKZ N2  &AS_v1_TKZ N3  &AS_v1_TKZ N4  &AS_v1_TKZ N5                                                  &AS_v1_TKZ N6  &AS_v1_TKZ N7     &AS_v1_TKZ N8    &AS_v1_TKZ N9    &AS_v1_TKZ N0  &trans
-               &AS_v1_TKZ EQUAL   &AS_v1_TKZ Q   &AS_v1_TKZ W   &AS_v1_TKZ E   &AS_v1_TKZ R   &AS_v1_TKZ T                                                   &AS_v1_TKZ Y   &AS_v1_TKZ U      &AS_v1_TKZ I     &AS_v1_TKZ O     &AS_v1_TKZ P   &AS_v1_TKZ BSLH
-               &AS_v1_TKZ MINUS   &AS_v1_TKZ A   &AS_v1_TKZ S   &AS_v1_TKZ D   &AS_v1_TKZ F   &AS_v1_TKZ G                                                   &AS_v1_TKZ H   &AS_v1_TKZ J      &AS_v1_TKZ K     &AS_v1_TKZ L  &AS_v1_TKZ SEMI    &AS_v1_TKZ SQT
- &trans   &AS_v1_TKZ Z   &AS_v1_TKZ X   &AS_v1_TKZ C   &AS_v1_TKZ V   &AS_v1_TKZ B                                                   &AS_v1_TKZ N   &AS_v1_TKZ M  &AS_v1_TKZ COMMA   &AS_v1_TKZ DOT  &AS_v1_TKZ FSLH            &trans
-                                             &trans         &trans         &trans                                                                                       &trans            &trans  &trans
-                                                                                                  &trans  &trans  &trans  &trans  &trans  &trans
+  &none              &none              &none              &none              &none              &none              &none              &none              &none              &none              &none              &none
+  &AS_v1_TKZ EQUAL   &AS_v1_TKZ Q       &AS_v1_TKZ W       &AS_v1_TKZ E       &AS_v1_TKZ R       &AS_v1_TKZ T       &AS_v1_TKZ Y       &AS_v1_TKZ U       &AS_v1_TKZ I       &AS_v1_TKZ O       &AS_v1_TKZ P       &AS_v1_TKZ BSLH
+  &AS_v1_TKZ MINUS   &AS_v1_TKZ A       &AS_v1_TKZ S       &AS_v1_TKZ D       &AS_v1_TKZ F       &AS_v1_TKZ G       &AS_v1_TKZ H       &AS_v1_TKZ J       &AS_v1_TKZ K       &AS_v1_TKZ L       &AS_v1_TKZ SEMI    &AS_v1_TKZ SQT
+  &none              &AS_v1_TKZ Z       &AS_v1_TKZ X       &AS_v1_TKZ C       &AS_v1_TKZ V       &AS_v1_TKZ B       &AS_v1_TKZ N       &AS_v1_TKZ M       &AS_v1_TKZ COMMA   &AS_v1_TKZ DOT     &AS_v1_TKZ FSLH    &none
+  &trans             &trans             &trans             &trans             &trans             &trans
+  &trans             &trans             &trans             &trans             &trans             &trans
             >;
         };
 
@@ -958,10 +958,10 @@
         // GamingNum layer (hold the key left of Z on Gaming): 1–9 on Gaming's W E R / S D F / X C V, running down each column (W 1, S 2, X 3; E 4, D 5, C 6; R 7, F 8, V 9). Everything else shows Gaming through, so Shift, Ctrl and Space still work.
         layer_GamingNum {
             bindings = <
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none
   &trans     &trans     &trans     &kp N1     &kp N4     &kp N7     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &kp N2     &kp N5     &kp N8     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &kp N3     &kp N6     &kp N9     &trans     &trans     &trans     &trans     &trans     &trans
+  &none      &trans     &trans     &kp N3     &kp N6     &kp N9     &trans     &trans     &trans     &trans     &trans     &none
   &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans
             >;
