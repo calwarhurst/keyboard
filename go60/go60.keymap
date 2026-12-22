@@ -174,6 +174,7 @@
 #define LAYER_Nav 20
 #define LAYER_NavHold 21
 #define LAYER_NavLock 22
+#define LAYER_GamingNum 23
 
 /* To deal with the situation where there is no Lower layer, to keep &lower happy */
 #ifndef LAYER_Lower
@@ -741,15 +742,15 @@
             >;
         };
 
-        // Gaming layer (nothing switches to it for now; back to Base: the right outer thumb, Space's key on Base): left half only, for playing with a mouse in the right hand. Number row 1–5, Tab Q W E R, A S D F, Z X C V. Thumbs: Space (outer), Shift (middle), Esc (inner); Ctrl on the lower-row inner key.
+        // Gaming layer (nothing switches to it for now; back to Base: the right outer thumb, Space's key on Base): left half only, for playing with a mouse in the right hand. Esc Q W E R, Tab A S D F, Z X C V; no number row: hold the key left of Z (pinky) for GamingNum, which turns W E R / S D F / X C V into 1–9. Thumbs: Space (outer), Shift (middle), inner empty; Ctrl on the lower-row inner key.
         layer_Gaming {
             bindings = <
-   &none     &kp N1    &kp N2  &kp N3  &kp N4  &kp N5                                                                &none    &none    &none         &none       &none      &none
-   &none    &kp TAB     &kp Q   &kp W   &kp E   &kp R                                                                 &none     &none     &none          &none        &none  &none
- &none  &none     &kp A   &kp S   &kp D   &kp F                                                                 &none     &none     &none          &none     &none    &none
-     &none  &none     &kp Z   &kp X   &kp C   &kp V                                                                 &none     &none    &none  &none  &none       &none
-                       &none   &none   &kp LCTRL                                                                                &none  &none      &none
-                                                         &kp SPACE  &kp LSHFT  &kp ESC  &none  &none  &to LAYER_HRM_macOS
+  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &kp ESC                &kp Q                  &kp W                  &kp E                  &kp R                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &kp TAB                &kp A                  &kp S                  &kp D                  &kp F                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &mo LAYER_GamingNum    &kp Z                  &kp X                  &kp C                  &kp V                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &none                  &kp LCTRL              &none                  &none                  &none
+  &kp SPACE              &kp LSHFT              &none                  &none                  &none                  &to LAYER_HRM_macOS
             >;
         };
 
@@ -952,6 +953,17 @@
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+        // GamingNum layer (hold the key left of Z on Gaming): 1–9 on Gaming's W E R / S D F / X C V, running down each column (W 1, S 2, X 3; E 4, D 5, C 6; R 7, F 8, V 9). Everything else shows Gaming through, so Shift, Ctrl and Space still work.
+        layer_GamingNum {
+            bindings = <
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &kp N1     &kp N4     &kp N7     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &kp N2     &kp N5     &kp N8     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &kp N3     &kp N6     &kp N9     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
 

@@ -18,6 +18,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Media | Hold the launcher key (left middle thumb) | Media keys, Bluetooth, lighting, layer switching, reset and bootloader |
 | Gaming | Nothing for now (the toggle was removed, 37); the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
+| GamingNum | Hold the key left of Z on Gaming | 1–9 on W E R / S D F / X C V, down each column |
 
 Prose (Base without home-row mods, and Space capitalizes sentences: see Techniques, Getreuer's keymap features), Autoshift (hold a key for its shifted character) and Gaming are still in the keymap, but nothing switches to them since their Media keys and the Gaming combo were removed (37). They're kept on purpose, for later.
 
@@ -305,11 +306,12 @@ In order. PR numbers are in this repo.
 58. **Num: 0 under 1, . left of 1 (#9).** 0 moved from under 2 to under 1, back on the lower-row inner key under M (a thumb key), and . moved from under 3 to the left of 1, on N's key.
 59. **Num: Enter and Space back; ÷ × on the inner index (#9).** The right middle and outer thumbs are transparent again, so Enter and Space work while holding Num, and ÷ × moved from them to Y and H on the inner index column, above . on N.
 60. **Num: ( and ) on Shift + 4 and 5 (#9).** 4 and 5 are mod-morphs: plain they type 4 and 5, with Shift ( and ). They're also on Symbol (under the right index and middle fingers), but having them on Num lets you type a whole calculation in the launcher's calculator while Num is locked, without switching layers.
+61. **Gaming: no number row; GamingNum grid (#9).** Gaming's number row (1–5) went. Holding the key left of Z (the pinky; every Gaming thumb key is taken) turns on GamingNum, a 3×3 grid of 1–9 on W E R / S D F / X C V running down each column: W 1, S 2, X 3, E 4, D 5, C 6, R 7, F 8, V 9. It's a separate held key rather than Shift, so Shift + W (sprint) still works. GamingNum is a plain held layer with no lock.
+62. **Gaming: Esc where Tab was, Tab one row down (#9).** Esc moved from the left inner thumb to the top-row key left of Q, and Tab moved from there to the key left of A, so Gaming no longer uses the inner thumb (that open question is closed). The GamingNum hold went one row lower, to the key left of Z.
 
 ## Open questions
 
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
-- Gaming has Esc on its left inner thumb, against the no-inner-thumbs trial. Move it when Gaming comes back.
 
 ## External references
 

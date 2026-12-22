@@ -246,11 +246,6 @@ layers:
   - {t: ▽, type: trans}
   Gaming:
   - {type: none}
-  - {t: '1', s: '!', type: num}
-  - {t: '2', s: '@', type: num}
-  - {t: '3', s: '#', type: num}
-  - {t: '4', s: $, type: num}
-  - {t: '5', s: '%', type: num}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -258,7 +253,12 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Tab, type: text}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - Esc
   - Q
   - W
   - E
@@ -270,7 +270,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: Tab, type: text}
   - A
   - S
   - D
@@ -282,7 +282,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: 1–9, h: GamingNum, type: layer}
   - Z
   - X
   - C
@@ -301,7 +301,7 @@ layers:
   - {type: none}
   - Space
   - {t: Shift, type: mod}
-  - Esc
+  - {type: none}
   - {type: none}
   - {type: none}
   - {t: Base, type: layer}
@@ -1385,6 +1385,67 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  GamingNum:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '1', s: '!', type: num}
+  - {t: '4', s: $, type: num}
+  - {t: '7', s: '&', type: num}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '2', s: '@', type: num}
+  - {t: '5', s: '%', type: num}
+  - {t: '8', s: '*', type: num}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: '3', s: '#', type: num}
+  - {t: '6', s: ^, type: num}
+  - {t: '9', s: (, type: num}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
