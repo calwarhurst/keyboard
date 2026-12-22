@@ -42,6 +42,9 @@
 <svg id="mdi:volume-plus">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-volume-plus" viewBox="0 0 24 24"><path d="M3,9H7L12,4V20L7,15H3V9M14,11H17V8H19V11H22V13H19V16H17V13H14V11Z" /></svg>
 </svg>
+<svg id="mic">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 5.5 A3 3 0 0 1 15 5.5 V11 A3 3 0 0 1 9 11 Z" fill="currentColor"/><path d="M5.5 11 A6.5 6.5 0 0 0 18.5 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="17.5" x2="12" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="8.5" y1="21" x2="15.5" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</svg>
 </defs>/* end glyphs */
 <style>/* inherit to force styles through use tags */
 svg path {
@@ -182,6 +185,8 @@ rect.key.system { fill: #e6d3c0; }
 rect.key.mouse { fill: #e7f2b8; }
 /* Combo diagrams (combos.svg): the keys pressed together */
 rect.key.held { fill: #ef7f8c; }
+/* The thumb key held to reach each layer, drawn the same on every layer (transparent ▽, in the combo diagrams' held colour); keep this list in step with the keymap */
+g.layer-Symbol g.keypos-59 rect.key, g.layer-Keypad g.keypos-54 rect.key, g.layer-Function g.keypos-51 rect.key, g.layer-Mouse g.keypos-58 rect.key, g.layer-Magic g.keypos-55 rect.key { fill: #ef7f8c; }
 /* Keys with a shifted legend: move the shifted and tap legends down together so the pair sits in the middle of the keycap top (keymap-drawer pins the shifted legend to the top edge); two-line legends already fill the key and stay put */
 g.key:has(text.shifted):not(:has(text.tap tspan)) text.shifted,
 g.key:has(text.shifted):not(:has(text.tap tspan)) text.tap { transform: translateY(6px); }

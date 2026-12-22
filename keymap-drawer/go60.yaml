@@ -629,7 +629,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: $$kbd_up$$, h: on/off, type: media}
   - {t: $$kbd_dn$$, type: media}
   - {t: $$bright_dn$$, type: media}
   - {t: $$bright_up$$, type: media}
@@ -641,7 +641,7 @@ layers:
   - {t: Cmd, type: mod}
   - {t: Shift, type: mod}
   - {type: none}
-  - {t: $$kbd_up$$, h: on/off, type: media}
+  - {t: $$mic$$, h: dictate, type: media}
   - {t: '$$mdi:skip-previous$$', type: media}
   - {t: '$$mdi:volume-minus$$', type: media}
   - {t: '$$mdi:volume-plus$$', type: media}
@@ -666,7 +666,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: ▽, type: trans}
   - {type: none}
   - {type: none}
   - {t: '$$mdi:volume-off$$', type: media}

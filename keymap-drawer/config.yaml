@@ -39,6 +39,7 @@ parse_config:
     "&rgb_ug RGB_BRI": {t: "$$kbd_up$$", type: media}
     "&rgb_ug RGB_BRD": {t: "$$kbd_dn$$", type: media}
     "&rgb_ug RGB_TOG": {t: "$$kbd_up$$", h: "on/off", type: media}
+    "&dictation": {t: "$$mic$$", h: "dictate", type: media}
     "&to LAYER_Autoshift": {t: "Autoshift", s: "lock", type: layer}
     "&sys_reset": {t: "Reset", type: system}
     "&bootloader": {t: "Boot-loader", type: system}
@@ -276,6 +277,8 @@ parse_config:
 draw_config:
   # Screen brightness icons drawn like a MacBook's F1 / F2 keys: the same sun, small (down) and large (up)
   glyphs:
+    # Microphone, for the dictation key
+    mic: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 5.5 A3 3 0 0 1 15 5.5 V11 A3 3 0 0 1 9 11 Z" fill="currentColor"/><path d="M5.5 11 A6.5 6.5 0 0 0 18.5 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="17.5" x2="12" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="8.5" y1="21" x2="15.5" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>'
     bright_dn: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="2.3" fill="currentColor"/><g stroke="currentColor" stroke-width="1.3" stroke-linecap="round"><line x1="16.10" y1="12.00" x2="17.80" y2="12.00"/><line x1="14.90" y1="14.90" x2="16.10" y2="16.10"/><line x1="12.00" y1="16.10" x2="12.00" y2="17.80"/><line x1="9.10" y1="14.90" x2="7.90" y2="16.10"/><line x1="7.90" y1="12.00" x2="6.20" y2="12.00"/><line x1="9.10" y1="9.10" x2="7.90" y2="7.90"/><line x1="12.00" y1="7.90" x2="12.00" y2="6.20"/><line x1="14.90" y1="9.10" x2="16.10" y2="7.90"/></g></svg>'
     # Keyboard backlight icons like a MacBook's: half a sun rising from a line, small rays (down) and long rays (up)
     kbd_dn: '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.2 17 A2.8 2.8 0 0 1 14.8 17 Z" fill="currentColor"/><line x1="1.5" y1="19.6" x2="22.5" y2="19.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="17.20" y1="17.00" x2="18.40" y2="17.00"/><line x1="15.68" y1="13.32" x2="16.53" y2="12.47"/><line x1="12.00" y1="11.80" x2="12.00" y2="10.60"/><line x1="8.32" y1="13.32" x2="7.47" y2="12.47"/><line x1="6.80" y1="17.00" x2="5.60" y2="17.00"/></g></svg>'
@@ -297,6 +300,8 @@ draw_config:
     rect.key.mouse { fill: #e7f2b8; }
     /* Combo diagrams (combos.svg): the keys pressed together */
     rect.key.held { fill: #ef7f8c; }
+    /* The thumb key held to reach each layer, drawn the same on every layer (transparent ▽, in the combo diagrams' held colour); keep this list in step with the keymap */
+    g.layer-Symbol g.keypos-59 rect.key, g.layer-Keypad g.keypos-54 rect.key, g.layer-Function g.keypos-51 rect.key, g.layer-Mouse g.keypos-58 rect.key, g.layer-Magic g.keypos-55 rect.key { fill: #ef7f8c; }
     /* Keys with a shifted legend: move the shifted and tap legends down together so the pair sits in the middle of the keycap top (keymap-drawer pins the shifted legend to the top edge); two-line legends already fill the key and stay put */
     g.key:has(text.shifted):not(:has(text.tap tspan)) text.shifted,
     g.key:has(text.shifted):not(:has(text.tap tspan)) text.tap { transform: translateY(6px); }

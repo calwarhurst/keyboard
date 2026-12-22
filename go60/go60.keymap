@@ -796,12 +796,12 @@
         // Magic layer (hold the left middle thumb, the launcher key), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight brightness − on index, screen brightness − / + on middle / ring, backlight brightness + on pinky. Backlight on/off on the home row's inner column. Right primary thumb keys, inside out: mute, play/pause, base (on the lower-row key under M, Tab on Base); the inner thumb is empty. Left: Ctrl Opt Cmd Shift on the home row for the Shift actions. BT Clear All on the right pinky corner, after BT 3: hard to reach on purpose, since it unpairs everything. Bootloader and reset on each half's outer column.
         layer_Magic {
             bindings = <
-  &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none                 &none
-  &bootloader           &none                 &none                 &none                 &none                 &none                 &none       &rgb_ug RGB_BRD                 &kp C_BRI_DN          &kp C_BRI_UP          &rgb_ug RGB_BRI            &bootloader
-  &sys_reset            &kp LCTRL             &kp LALT              &kp LGUI              &kp LSHFT             &none                 &rgb_ug RGB_TOG                 &kp C_PREV            &kp C_VOL_DN          &kp C_VOL_UP          &kp C_NEXT            &sys_reset
-  &none                 &none                 &none                 &none                 &none                 &none                 &out_m                &bt_m_0               &bt_m_1               &bt_m_2               &bt_m_3               &bt BT_CLR_ALL
-  &none                 &none                 &none                 &to LAYER_HRM_macOS                 &none                 &none
-  &none                 &none                 &none                 &none            &kp C_MUTE              &kp C_PP
+  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
+  &bootloader            &none                  &none                  &none                  &none                  &none                  &rgb_ug RGB_TOG        &rgb_ug RGB_BRD        &kp C_BRI_DN           &kp C_BRI_UP           &rgb_ug RGB_BRI        &bootloader
+  &sys_reset             &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &dictation             &kp C_PREV             &kp C_VOL_DN           &kp C_VOL_UP           &kp C_NEXT             &sys_reset
+  &none                  &none                  &none                  &none                  &none                  &none                  &out_m                 &bt_m_0                &bt_m_1                &bt_m_2                &bt_m_3                &bt BT_CLR_ALL
+  &none                  &none                  &none                  &to LAYER_HRM_macOS    &none                  &none
+  &none                  &trans                 &none                  &none                  &kp C_MUTE             &kp C_PP
             >;
         };
         // Flag layer (all transparent): turns on Symbol through the conditional layers below.
@@ -911,6 +911,12 @@
 // Magic layer helpers, after Miryoku's media layer: Shift + a key gives its second action.
 / {
     macros {
+        // Dictation: taps Right Cmd twice, for macOS's "Press Right Command Key Twice" dictation shortcut (System Settings, Keyboard, Dictation, Shortcut). Right Cmd, because the home-row Cmd is Left Cmd, so typing never triggers it
+        dictation: dictation {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            bindings = <&kp RGUI>, <&kp RGUI>;
+        };
         bt_clear_0: bt_clear_0 {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;

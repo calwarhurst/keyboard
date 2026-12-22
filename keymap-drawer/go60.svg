@@ -42,6 +42,9 @@
 <svg id="mdi:volume-plus">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-volume-plus" viewBox="0 0 24 24"><path d="M3,9H7L12,4V20L7,15H3V9M14,11H17V8H19V11H22V13H19V16H17V13H14V11Z" /></svg>
 </svg>
+<svg id="mic">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9 5.5 A3 3 0 0 1 15 5.5 V11 A3 3 0 0 1 9 11 Z" fill="currentColor"/><path d="M5.5 11 A6.5 6.5 0 0 0 18.5 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="12" y1="17.5" x2="12" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><line x1="8.5" y1="21" x2="15.5" y2="21" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+</svg>
 </defs>/* end glyphs */
 <style>/* inherit to force styles through use tags */
 svg path {
@@ -182,6 +185,8 @@ rect.key.system { fill: #e6d3c0; }
 rect.key.mouse { fill: #e7f2b8; }
 /* Combo diagrams (combos.svg): the keys pressed together */
 rect.key.held { fill: #ef7f8c; }
+/* The thumb key held to reach each layer, drawn the same on every layer (transparent ▽, in the combo diagrams' held colour); keep this list in step with the keymap */
+g.layer-Symbol g.keypos-59 rect.key, g.layer-Keypad g.keypos-54 rect.key, g.layer-Function g.keypos-51 rect.key, g.layer-Mouse g.keypos-58 rect.key, g.layer-Magic g.keypos-55 rect.key { fill: #ef7f8c; }
 /* Keys with a shifted legend: move the shifted and tap legends down together so the pair sits in the middle of the keycap top (keymap-drawer pins the shifted legend to the top edge); two-line legends already fill the key and stay put */
 g.key:has(text.shifted):not(:has(text.tap tspan)) text.shifted,
 g.key:has(text.shifted):not(:has(text.tap tspan)) text.tap { transform: translateY(6px); }
@@ -3282,9 +3287,11 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 105)" class="key none keypos-18">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(690, 105)" class="key media keypos-18">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
+<use href="#kbd_up" xlink:href="#kbd_up" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph kbd_up"/>
+<text x="0" y="26" class="key media hold">on/off</text>
 </g>
 <g transform="translate(750, 99)" class="key media keypos-19">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
@@ -3345,8 +3352,8 @@ rect.key.punct { fill: #a9c1e8; }
 <g transform="translate(690, 165)" class="key media keypos-30">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#kbd_up" xlink:href="#kbd_up" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph kbd_up"/>
-<text x="0" y="26" class="key media hold">on/off</text>
+<use href="#mic" xlink:href="#mic" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mic"/>
+<text x="0" y="26" class="key media hold">dictate</text>
 </g>
 <g transform="translate(750, 159)" class="key media keypos-31">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
@@ -3472,9 +3479,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(398, 319) rotate(30.0)" class="key none keypos-55">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(398, 319) rotate(30.0)" class="key trans keypos-55">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key trans"/>
+<text x="0" y="-4" class="key trans tap">▽</text>
 </g>
 <g transform="translate(450, 360) rotate(45.0)" class="key none keypos-56">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>

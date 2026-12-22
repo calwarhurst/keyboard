@@ -73,14 +73,15 @@ Right hand after [Miryoku's media layer](https://github.com/manna-harbour/miryok
 
 ```
           inner        index   middle    ring      pinky
-top:      —            Light −  Bright −  Bright +  Light +
-home:     Light on/off Prev     Vol −     Vol +     Next
+top:      Light on/off Light −  Bright −  Bright +  Light +
+home:     Dictation    Prev     Vol −     Vol +     Next
 bottom:   USB/BT       BT 0    BT 1      BT 2      BT 3      BT clear all (pinky corner)
 thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 ```
 
 - Prev, Vol −, Vol +, Next mirror ← ↓ ↑ → (index to pinky), as in Miryoku.
 - BT 0–3: tap selects the profile, double-tap disconnects it, Shift + tap selects and clears it. USB/BT toggles the output; Shift + it forces USB.
+- Dictation taps Right Cmd twice: set macOS's dictation shortcut to "Press Right Command Key Twice" (System Settings → Keyboard → Dictation → Shortcut). Typing never triggers it, because the home-row Cmd is Left Cmd.
 - BT clear all is on the right pinky corner, at the end of the Bluetooth row: it unpairs every device, so a hard-to-reach key guards against pressing it by accident.
 - Left hand: Ctrl Opt Cmd Shift on the home row; nothing else.
 - Each half: bootloader on the top-row outer key, reset on the home-row outer key.
@@ -123,7 +124,7 @@ Drawn in `keymap-drawer/combos.svg`.
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = .). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on Symbol) and every non-number key of the numpad on Keypad (− + × ÷ = .). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base, Typing and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Magic thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. Red: the thumb key held to reach the layer, drawn as a transparent ▽ on every layer (Symbol, Keypad, Function, Mouse, Magic). On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -259,6 +260,7 @@ In order. PR numbers are in this repo.
 46. **Mouse slimmed down (#9).** The pointer-move keys, cut/copy/paste and back/forward went, and so did the right hand's clicks (left click on the pinky, right click on the pinky and outer thumb), leaving the clicks on the left thumbs. The right hand's sticky modifiers moved from the top row to the home row in Base's home-row-mod order (Shift Cmd Opt Ctrl on J K L ;), and its speed keys moved to the bottom row so Slow, Warp and Fast mirror the left hand's by finger.
 47. **Mouse is left-hand only (#9).** The sticky modifiers moved from the right home row to the left (Ctrl Opt Cmd Shift on A S D F, Base's order), and the right hand's Slow, Warp and Fast went, so the right hand only works the pointer touchpad. Scroll ↑ moved from A to Q to make room for Ctrl, keeping scroll ↑ ↓ as a pair on the pinky column.
 48. **Vim-style scroll on Mouse (#9).** Scroll moved to the left top row like Vim's `hjkl` mirrored, one row up because the home row holds the sticky modifiers: R down (index, like `j`), E up (middle, like `k`), W left and T right. Left and right stay on their own sides rather than mirroring exactly (an exact mirror would put left on T and right on W). Q and Z, the old scroll ↑ ↓ keys, are empty.
+49. **Dictation on Magic; the held thumb drawn the same everywhere (#9).** A dictation key went on Magic's home-row inner key (the index finger's inner reach, Y's column), and backlight on/off moved up one to the top row above it. The key taps Right Cmd twice, for macOS's "Press Right Command Key Twice" dictation shortcut: ZMK's Voice Command key isn't known to work on macOS, and Apple's 🎤 key uses an Apple-only code. Magic's held left middle thumb is now transparent like the held key on the other layers (it was empty), and the drawings colour the held key red on every layer, so each picture shows which thumb you're holding.
 
 ## Open questions
 
