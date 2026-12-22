@@ -90,7 +90,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 
 ### Num
 
-- Right hand:
+- Right hand, on the home columns: 4 5 6 on J K L (index, middle, ring), − + = on the pinky column:
 
 ```
 7 8 9 −
@@ -99,8 +99,8 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
   0 .          thumbs: ÷ (middle)  × (outer)
 ```
 
-- 0 is on the lower-row inner key under M (a thumb key, Tab's key on Base), below 2, next to . below 3. = has no Shift action, as on the Symbol layer.
-- No Enter: the right middle thumb, Enter on Base, is ÷ here. The pinky column is empty.
+- 0 and . are on the lower row, under 2 and 3 (the middle and ring fingers). = has no Shift action, as on the Symbol layer.
+- No Enter: the right middle thumb, Enter on Base, is ÷ here. The inner index column (Y H N) and the lower-row key under M are empty.
 - Left hand: Ctrl Opt Cmd Shift on A S D F, in Base's home-row-mod order, held like normal modifiers (for Cmd + 1, Shift + arrows over numbers and the like). Otherwise empty, apart from the lock key and the held Backspace thumb.
 
 ### Function
@@ -300,6 +300,7 @@ In order. PR numbers are in this repo.
 54. **Media and Num; Hyper on V; Nav on Esc; no lower-row arrows (#9).** Magic was renamed Media and Keypad was renamed Num, in the keymap and the drawings. Hyper moved from holding Esc to holding V (left index, bottom row), with the left index home-row mod's timing so fast typing doesn't trigger it, but without the opposite-hand rule, so Hyper + A S D F still work; Hyper + V (Vicinae's clipboard history) can't be typed any more. Esc's hold is now a new Nav layer (with Hold and Lock flag layers, like Function): Vim-style arrows on H J K L and Ctrl Opt Cmd Shift on A S D F. The four lower-row arrow keys on Base went; the arrows are only on Nav now.
 55. **Getreuer's QMK keymap added as a source (#9).** Asked whether his Sentence Case (capitalize after `.` `?` `!` and a space) can be done in ZMK. There's a ready-made ZMK module, zmk-sentence-case; findings are in Techniques, Getreuer's keymap features. Not added to the firmware yet.
 56. **Typing is now Prose, with Sentence Case (#9).** The Typing layer was renamed Prose. Its Space (still hold: Symbol) is Sentence Case's `&sentence_space`, from the zmk-sentence-case ZMK module, now a flake input built into both halves: after `.` `?` or `!`, the next letter is capitalized. Only Prose has it, so Base's Space never shifts anything in code or editors. Nothing switches to Prose yet.
+57. **Num on the home columns (#9).** The number pad moved one column outward so 4 5 6 sit on J K L, where the right fingers rest, with − + = on the pinky column and 0 . on the lower row under 2 and 3. The inner index column and the lower-row key under M (where 0 was) are empty now.
 
 ## Open questions
 

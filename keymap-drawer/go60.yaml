@@ -324,17 +324,18 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
+  - {type: none}
   - {t: '7', type: num}
   - {t: '8', type: num}
   - {t: '9', type: num}
   - {t: '$$mdi:minus$$', type: arith}
-  - {type: none}
   - {type: none}
   - {t: Lock, s: Num, type: layer}
   - {t: Ctrl, type: mod}
   - {t: Opt, type: mod}
   - {t: Cmd, type: mod}
   - {t: Shift, type: mod}
+  - {type: none}
   - {type: none}
   - {t: '4', type: num}
   - {t: '5', type: num}
@@ -359,7 +360,6 @@ layers:
   - {type: none}
   - {t: '0', type: num}
   - {t: ., type: arith}
-  - {type: none}
   - {t: ▽, type: trans}
   - {type: none}
   - {type: none}

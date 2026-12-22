@@ -1806,29 +1806,29 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 105)" class="key num keypos-18">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">7</text>
+<g transform="translate(690, 105)" class="key none keypos-18">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(750, 99)" class="key num keypos-19">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">8</text>
+<text x="0" y="-4" class="key num tap">7</text>
 </g>
 <g transform="translate(810, 90)" class="key num keypos-20">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
+<text x="0" y="-4" class="key num tap">8</text>
+</g>
+<g transform="translate(870, 105)" class="key num keypos-21">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
 <text x="0" y="-4" class="key num tap">9</text>
 </g>
-<g transform="translate(870, 105)" class="key arith keypos-21">
+<g transform="translate(930, 144)" class="key arith keypos-22">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
 <use href="#mdi:minus" xlink:href="#mdi:minus" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:minus"/>
-</g>
-<g transform="translate(930, 144)" class="key none keypos-22">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(990, 144)" class="key none keypos-23">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
@@ -1865,29 +1865,29 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 165)" class="key num keypos-30">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">4</text>
+<g transform="translate(690, 165)" class="key none keypos-30">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(750, 159)" class="key num keypos-31">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">5</text>
+<text x="0" y="-4" class="key num tap">4</text>
 </g>
 <g transform="translate(810, 150)" class="key num keypos-32">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
+<text x="0" y="-4" class="key num tap">5</text>
+</g>
+<g transform="translate(870, 165)" class="key num keypos-33">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
 <text x="0" y="-4" class="key num tap">6</text>
 </g>
-<g transform="translate(870, 165)" class="key arith keypos-33">
+<g transform="translate(930, 204)" class="key arith keypos-34">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
 <use href="#mdi:plus" xlink:href="#mdi:plus" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:plus"/>
-</g>
-<g transform="translate(930, 204)" class="key none keypos-34">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(990, 204)" class="key none keypos-35">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
@@ -1917,29 +1917,29 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 225)" class="key num keypos-42">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">1</text>
+<g transform="translate(690, 225)" class="key none keypos-42">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(750, 219)" class="key num keypos-43">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
-<text x="0" y="-4" class="key num tap">2</text>
+<text x="0" y="-4" class="key num tap">1</text>
 </g>
 <g transform="translate(810, 210)" class="key num keypos-44">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
+<text x="0" y="-4" class="key num tap">2</text>
+</g>
+<g transform="translate(870, 225)" class="key num keypos-45">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
 <text x="0" y="-4" class="key num tap">3</text>
 </g>
-<g transform="translate(870, 225)" class="key cmp keypos-45">
+<g transform="translate(930, 264)" class="key cmp keypos-46">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key cmp side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key cmp"/>
 <text x="0" y="-4" class="key cmp tap">=</text>
-</g>
-<g transform="translate(930, 264)" class="key none keypos-46">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(990, 264)" class="key none keypos-47">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
@@ -1957,19 +1957,19 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(750, 279)" class="key num keypos-51">
+<g transform="translate(750, 279)" class="key none keypos-51">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+</g>
+<g transform="translate(810, 270)" class="key num keypos-52">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key num"/>
 <text x="0" y="-4" class="key num tap">0</text>
 </g>
-<g transform="translate(810, 270)" class="key arith keypos-52">
+<g transform="translate(870, 285)" class="key arith keypos-53">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
 <text x="0" y="-4" class="key arith tap">.</text>
-</g>
-<g transform="translate(870, 285)" class="key none keypos-53">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(336, 294) rotate(15.0)" class="key trans keypos-54">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
