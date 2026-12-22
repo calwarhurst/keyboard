@@ -100,7 +100,7 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 ```
 
 - 0 is under 1, on the lower-row inner key under M (a thumb key, Tab's key on Base). . is left of 1, on N's key (inner index column). = has no Shift action, as on the Symbol layer.
-- Shift + 4 gives ( and Shift + 5 gives ), so a bracketed sum can be typed without leaving the layer (Shift is the left home row's F on Num).
+- Shift + 4 gives ( and Shift + 5 gives ), so a whole calculation can be typed in the launcher's calculator with Num locked (Shift is the left home row's F on Num).
 - ÷ and × are on Y and H (the inner index column), above . on N. Enter and Space show through from Base on the right middle and outer thumbs.
 - Left hand: Ctrl Opt Cmd Shift on A S D F, in Base's home-row-mod order, held like normal modifiers (for Cmd + 1, Shift + arrows over numbers and the like). Otherwise empty, apart from the lock key and the held Backspace thumb.
 
@@ -304,7 +304,7 @@ In order. PR numbers are in this repo.
 57. **Num on the home columns (#9).** The number pad moved one column outward so 4 5 6 sit on J K L, where the right fingers rest, with − + = on the pinky column and 0 . on the lower row under 2 and 3. The inner index column and the lower-row key under M (where 0 was) are empty now.
 58. **Num: 0 under 1, . left of 1 (#9).** 0 moved from under 2 to under 1, back on the lower-row inner key under M (a thumb key), and . moved from under 3 to the left of 1, on N's key.
 59. **Num: Enter and Space back; ÷ × on the inner index (#9).** The right middle and outer thumbs are transparent again, so Enter and Space work while holding Num, and ÷ × moved from them to Y and H on the inner index column, above . on N.
-60. **Num: ( and ) on Shift + 4 and 5 (#9).** 4 and 5 are mod-morphs: plain they type 4 and 5, with Shift ( and ). They're also on Symbol (under the right index and middle fingers), but having them on Num saves switching layers inside an expression.
+60. **Num: ( and ) on Shift + 4 and 5 (#9).** 4 and 5 are mod-morphs: plain they type 4 and 5, with Shift ( and ). They're also on Symbol (under the right index and middle fingers), but having them on Num lets you type a whole calculation in the launcher's calculator while Num is locked, without switching layers.
 
 ## Open questions
 

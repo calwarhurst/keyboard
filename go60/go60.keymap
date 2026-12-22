@@ -1112,7 +1112,7 @@
     };
 };
 
-// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Num, Mouse, Function and Nav are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again, or Media + Space, to unlock.
+// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Num, Mouse, Function and Nav are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again to unlock.
 / {
     conditional_layers {
         compatible = "zmk,conditional-layers";
