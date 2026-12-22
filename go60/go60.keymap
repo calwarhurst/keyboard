@@ -154,21 +154,24 @@
 #define LAYER_Autoshift 2
 #define LAYER_Symbol 3
 #define LAYER_Gaming 4
-#define LAYER_Keypad 5
+#define LAYER_Num 5
 #define LAYER_Mouse 6
 #define LAYER_MouseSlow 7
 #define LAYER_MouseFast 8
 #define LAYER_MouseWarp 9
-#define LAYER_Magic 10
+#define LAYER_Media 10
 #define LAYER_SymbolHold 11
-#define LAYER_KeypadHold 12
+#define LAYER_NumHold 12
 #define LAYER_MouseHold 13
 #define LAYER_SymbolLock 14
-#define LAYER_KeypadLock 15
+#define LAYER_NumLock 15
 #define LAYER_MouseLock 16
 #define LAYER_Function 17
 #define LAYER_FunctionHold 18
 #define LAYER_FunctionLock 19
+#define LAYER_Nav 20
+#define LAYER_NavHold 21
+#define LAYER_NavLock 22
 
 /* To deal with the situation where there is no Lower layer, to keep &lower happy */
 #ifndef LAYER_Lower
@@ -309,13 +312,14 @@
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
 
-        // Left lower-row inner key: tap Esc, hold Hyper (⌘⌃⌥⇧, each modifier pressed as its own key). Balanced: holding it and tapping a letter gives Hyper + that letter even within the tapping term. Use as &esc_hyper 0 ESC.
-        esc_hyper: esc_hyper {
+        // V: tap V, hold Hyper (⌘⌃⌥⇧, each modifier pressed as its own key). Timing as the left index home-row mod (tap-preferred, 190 ms, not after typing within 100 ms), but without hold-trigger-key-positions, so Hyper + a left-hand letter (A S D F) works too. Use as &v_hyper 0 V.
+        v_hyper: v_hyper {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
-            flavor = "balanced";
-            tapping-term-ms = <200>;
+            flavor = "tap-preferred";
+            tapping-term-ms = <190>;
             quick-tap-ms = <300>;
+            require-prior-idle-ms = <100>;
             bindings = <&hyper_held>, <&kp>;
         };
     };
@@ -459,7 +463,7 @@
                 , <&AS_HT_v2_TKZ MACRO_PLACEHOLDER MACRO_PLACEHOLDER>;
         };
 
-        // macro string1 sample - Magic Layer F1 - Text output sample macro 1 "¡Hola!" - TailorKey
+        // macro string1 sample - Media Layer F1 - Text output sample macro 1 "¡Hola!" - TailorKey
         mstr1_v1_TKZ: mstr1_v1_TKZ {
             label = "&MSTR1_V1_TKZ";
             compatible = "zmk,behavior-macro";
@@ -644,7 +648,7 @@
             quick-tap-ms = <300>;
         };
 
-        // Left home thumb: tap Backspace (Shift + it: Delete, from &bspc_del), hold Keypad. Same timing as thumb_v2_TKZ; tap then hold within 300 ms repeats Backspace. Use as &thumb_bspc LAYER_KeypadHold 0.
+        // Left home thumb: tap Backspace (Shift + it: Delete, from &bspc_del), hold Num. Same timing as thumb_v2_TKZ; tap then hold within 300 ms repeats Backspace. Use as &thumb_bspc LAYER_NumHold 0.
         thumb_bspc: thumb_bspc {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -677,16 +681,16 @@
     keymap {
         compatible = "zmk,keymap";
 
-        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Inner thumbs are unused for now, to try a three-thumb-key layout. Left, inside out: inner thumb empty, launcher (Cmd + Space, Vicinae; hold: Magic), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: Keypad; Backspace is always here), Esc on the lower-row inner key (hold: Hyper). Lower row: Tab under M (hold: Function); ← → under the left ring and middle fingers, ↑ ↓ under the right middle and ring fingers; no Home or End (Cmd + ← / → on macOS). The four corner keys are unused on every layer except Gaming's left side. No number row: digits are on Keypad (hold Backspace) and their Shift symbols ! @ # $ % ^ & * ( ) on Symbol. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
-        // Inner right thumb (was Right Option, then Hyper): empty. Hyper (⌘⌃⌥⇧) for app and window hotkeys is held on the left Esc key (&esc_hyper).
+        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Inner thumbs are unused for now, to try a three-thumb-key layout. Left, inside out: inner thumb empty, launcher (Cmd + Space, Vicinae; hold: Media), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: Num; Backspace is always here), Esc on the lower-row inner key (hold: Nav). Lower row: Tab under M (hold: Function); nothing else (arrows are on Nav). V: hold for Hyper. The four corner keys are unused on every layer except Gaming's left side. No number row: digits are on Num (hold Backspace) and their Shift symbols ! @ # $ % ^ & * ( ) on Symbol. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
+        // Inner right thumb (was Right Option, then Hyper): empty. Hyper (⌘⌃⌥⇧) for app and window hotkeys is held on V (&v_hyper).
         layer_HRM_macOS {
             bindings = <
   &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
   &kp EQUAL              &kp Q                  &kp W                  &kp E                  &kp R                  &kp T                  &kp Y                  &kp U                  &kp I                  &kp O                  &kp P                  &kp BSLH
   &kp MINUS              &HRM_left_pinky_v1_TKZ LCTRL A  &HRM_left_ring_v1_TKZ LALT S  &HRM_left_middy_v1_TKZ LGUI D  &HRM_left_index_v1_TKZ LSHFT F  &kp G                  &kp H                  &HRM_right_index_v1_TKZ RSHFT J  &HRM_right_middy_v1_TKZ RGUI K  &HRM_right_ring_v1_TKZ RALT L  &HRM_right_pinky_v1_TKZ RCTRL SEMI  &kp SQT
-  &none                  &kp Z                  &kp X                  &kp C                  &kp V                  &kp B                  &kp N                  &kp M                  &kp COMMA              &kp DOT                &kp FSLH               &none
-  &kp LEFT               &kp RIGHT              &esc_hyper 0 ESC       &thumb_v2_TKZ LAYER_FunctionHold TAB  &kp UP                 &kp DOWN
-  &thumb_bspc LAYER_KeypadHold 0  &thumb_v2_TKZ LAYER_Magic LG(SPACE)  &none                  &none                  &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolHold SPACE
+  &none                  &kp Z                  &kp X                  &kp C                  &v_hyper 0 V           &kp B                  &kp N                  &kp M                  &kp COMMA              &kp DOT                &kp FSLH               &none
+  &none                  &none                  &thumb_v2_TKZ LAYER_NavHold ESC  &thumb_v2_TKZ LAYER_FunctionHold TAB  &none                  &none
+  &thumb_bspc LAYER_NumHold 0  &thumb_v2_TKZ LAYER_Media LG(SPACE)  &none                  &none                  &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolHold SPACE
             >;
         };
 
@@ -736,12 +740,12 @@
             >;
         };
 
-        // Keypad layer (hold Backspace, the left home thumb): right hand only, 7 8 9 / 4 5 6 / 1 2 3 with − + = on the ring column (= next to 3), 0 . below 2 3 (0 on the lower-row inner key under M), ÷ on the right middle thumb and × on the right outer thumb; no Enter (Base's Enter thumb is ÷ here). Left hand: Ctrl Opt Cmd Shift on A S D F (Base's home-row-mod order, held like normal modifiers), the lock key and the held Backspace thumb.
-        layer_Keypad {
+        // Num layer (hold Backspace, the left home thumb): right hand only, 7 8 9 / 4 5 6 / 1 2 3 with − + = on the ring column (= next to 3), 0 . below 2 3 (0 on the lower-row inner key under M), ÷ on the right middle thumb and × on the right outer thumb; no Enter (Base's Enter thumb is ÷ here). Left hand: Ctrl Opt Cmd Shift on A S D F (Base's home-row-mod order, held like normal modifiers), the lock key and the held Backspace thumb.
+        layer_Num {
             bindings = <
   &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
   &none                  &none                  &none                  &none                  &none                  &none                  &kp KP_N7              &kp KP_N8              &kp KP_N9              &kp KP_MINUS           &none                  &none
-  &tog LAYER_KeypadLock  &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &kp KP_N4              &kp KP_N5              &kp KP_N6              &kp KP_PLUS            &none                  &none
+  &tog LAYER_NumLock  &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &kp KP_N4              &kp KP_N5              &kp KP_N6              &kp KP_PLUS            &none                  &none
   &none                  &none                  &none                  &none                  &none                  &none                  &kp KP_N1              &kp KP_N2              &kp KP_N3              &ns_equal              &none                  &none
   &none                  &none                  &none                  &kp KP_N0              &kp KP_DOT             &none
   &trans                 &none                  &none                  &trans                 &kp KP_SLASH           &kp KP_MULTIPLY
@@ -793,8 +797,8 @@
             >;
         };
 
-        // Magic layer (hold the left middle thumb, the launcher key), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight brightness − on index, screen brightness − / + on middle / ring, backlight brightness + on pinky. Backlight on/off on the home row's inner column. Right primary thumb keys, inside out: mute, play/pause, base (on the lower-row key under M, Tab on Base); the inner thumb is empty. Left: Ctrl Opt Cmd Shift on the home row for the Shift actions. BT Clear All on the right pinky corner, after BT 3: hard to reach on purpose, since it unpairs everything. Bootloader and reset on each half's outer column.
-        layer_Magic {
+        // Media layer (hold the left middle thumb, the launcher key), right hand after Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media). Home row: previous, volume down, volume up, next (index to pinky, mirroring ← ↓ ↑ →). Bottom row: output toggle (Shift: USB) on the inner column, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear). Top row: backlight brightness − on index, screen brightness − / + on middle / ring, backlight brightness + on pinky. Backlight on/off on the home row's inner column. Right primary thumb keys, inside out: mute, play/pause, base (on the lower-row key under M, Tab on Base); the inner thumb is empty. Left: Ctrl Opt Cmd Shift on the home row for the Shift actions. BT Clear All on the right pinky corner, after BT 3: hard to reach on purpose, since it unpairs everything. Bootloader and reset on each half's outer column.
+        layer_Media {
             bindings = <
   &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
   &bootloader            &none                  &none                  &none                  &none                  &none                  &rgb_ug RGB_TOG        &rgb_ug RGB_BRD        &kp C_BRI_DN           &kp C_BRI_UP           &rgb_ug RGB_BRI        &bootloader
@@ -815,8 +819,8 @@
   &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
-        // Flag layer (all transparent): turns on Keypad through the conditional layers below.
-        layer_KeypadHold {
+        // Flag layer (all transparent): turns on Num through the conditional layers below.
+        layer_NumHold {
             bindings = <
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
@@ -848,8 +852,8 @@
   &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
-        // Flag layer (all transparent): turns on Keypad through the conditional layers below.
-        layer_KeypadLock {
+        // Flag layer (all transparent): turns on Num through the conditional layers below.
+        layer_NumLock {
             bindings = <
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
@@ -904,11 +908,44 @@
   &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
+        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        layer_Nav {
+            bindings = <
+  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
+  &tog LAYER_NavLock     &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &kp LEFT               &kp DOWN               &kp UP                 &kp RIGHT              &none                  &none
+  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &none                  &trans                 &none                  &none                  &none
+  &none                  &none                  &none                  &none                  &none                  &none
+            >;
+        };
+        // Flag layer (all transparent): turns on Nav through the conditional layers below.
+        layer_NavHold {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+        // Flag layer (all transparent): turns on Nav through the conditional layers below.
+        layer_NavLock {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
 
     };
 };
 
-// Magic layer helpers, after Miryoku's media layer: Shift + a key gives its second action.
+// Media layer helpers, after Miryoku's media layer: Shift + a key gives its second action.
 / {
     macros {
         // Dictation: taps Right Cmd twice, for macOS's "Press Right Command Key Twice" dictation shortcut (System Settings, Keyboard, Dictation, Shortcut). Right Cmd, because the home-row Cmd is Left Cmd, so typing never triggers it
@@ -1049,17 +1086,19 @@
     };
 };
 
-// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Keypad, Mouse and Function are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again, or Magic + Space, to unlock.
+// Layer lock: ZMK switches a held layer off when its key is released, so Symbol, Num, Mouse, Function and Nav are never switched on directly. Holding their key turns on a *Hold flag layer and the lock key (left outer home-row key, pos 24, on each of those layers) toggles a *Lock flag layer; each layer is on while either flag is. Tap the lock key again, or Media + Space, to unlock.
 / {
     conditional_layers {
         compatible = "zmk,conditional-layers";
         symbol_hold { if-layers = <LAYER_SymbolHold>; then-layer = <LAYER_Symbol>; };
         symbol_lock { if-layers = <LAYER_SymbolLock>; then-layer = <LAYER_Symbol>; };
-        keypad_hold { if-layers = <LAYER_KeypadHold>; then-layer = <LAYER_Keypad>; };
-        keypad_lock { if-layers = <LAYER_KeypadLock>; then-layer = <LAYER_Keypad>; };
+        num_hold { if-layers = <LAYER_NumHold>; then-layer = <LAYER_Num>; };
+        num_lock { if-layers = <LAYER_NumLock>; then-layer = <LAYER_Num>; };
         mouse_hold { if-layers = <LAYER_MouseHold>; then-layer = <LAYER_Mouse>; };
         mouse_lock { if-layers = <LAYER_MouseLock>; then-layer = <LAYER_Mouse>; };
         function_hold { if-layers = <LAYER_FunctionHold>; then-layer = <LAYER_Function>; };
         function_lock { if-layers = <LAYER_FunctionLock>; then-layer = <LAYER_Function>; };
+        nav_hold { if-layers = <LAYER_NavHold>; then-layer = <LAYER_Nav>; };
+        nav_lock { if-layers = <LAYER_NavLock>; then-layer = <LAYER_Nav>; };
     };
 };
