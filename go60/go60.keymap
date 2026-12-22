@@ -12,6 +12,8 @@
  */
 
 #include <behaviors.dtsi>
+// Sentence Case's &sentence_space, from the zmk-sentence-case module (added in flake.nix)
+#include <behaviors/sentence_case.dtsi>
 
 /* Include all behavior includes needed */
 
@@ -150,7 +152,7 @@
 
 /* Automatically generated layer name defines */
 #define LAYER_HRM_macOS 0
-#define LAYER_Typing 1
+#define LAYER_Prose 1
 #define LAYER_Autoshift 2
 #define LAYER_Symbol 3
 #define LAYER_Gaming 4
@@ -629,6 +631,16 @@
         };
 
         // space_layer_access - TailorKey
+        // Prose layer's Space: as space_v3_TKZ (tap Space, hold Symbol), but the tap is Sentence Case's &sentence_space: after . ? or ! the next letter A–Z is shifted (within 2 s of the punctuation and 1 s of the Space). Use as &space_sentence LAYER_SymbolHold 0.
+        space_sentence: space_sentence {
+            compatible = "zmk,behavior-hold-tap";
+            #binding-cells = <2>;
+            tapping-term-ms = <200>;
+            bindings = <&mo>, <&sentence_space>;
+            flavor = "balanced";
+            quick-tap-ms = <150>;
+        };
+
         space_v3_TKZ: space_v3_TKZ {
             compatible = "zmk,behavior-hold-tap";
             #binding-cells = <2>;
@@ -670,7 +682,7 @@
             timeout-ms = <50>;
             key-positions = <POS_LH_T1 POS_RH_T1>;
             bindings = <&kp CAPS>;
-            layers = <LAYER_HRM_macOS LAYER_Autoshift LAYER_Typing>;
+            layers = <LAYER_HRM_macOS LAYER_Autoshift LAYER_Prose>;
         };
 
     };
@@ -694,14 +706,15 @@
             >;
         };
 
-        layer_Typing {
+        // Prose layer (nothing switches to it for now): Base without home-row mods, for prose. Its Space capitalizes sentences (&space_sentence); Base's Space doesn't, so code and editor commands are never shifted.
+        layer_Prose {
             bindings = <
-               &trans  &trans  &trans  &trans  &trans  &trans                                                  &trans  &trans  &trans  &trans    &trans  &trans
-               &trans  &trans  &trans  &trans  &trans  &trans                                                  &trans  &trans  &trans  &trans    &trans  &trans
-               &trans   &kp A   &kp S   &kp D   &kp F  &trans                                                  &trans   &kp J   &kp K   &kp L  &kp SEMI  &trans
- &trans  &trans  &trans  &trans  &trans  &trans                                                  &trans  &trans  &trans  &trans    &trans  &trans
-                               &trans  &trans  &trans                                                                  &trans  &trans  &trans
-                                                               &trans  &trans  &trans  &trans  &trans  &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &kp A      &kp S      &kp D      &kp F      &trans     &trans     &kp J      &kp K      &kp L      &kp SEMI   &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &space_sentence LAYER_SymbolHold 0
             >;
         };
 

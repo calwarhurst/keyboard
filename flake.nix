@@ -18,6 +18,12 @@
       url = "git+https://github.com/srwi/zmk-keypeek-layer-notifier?shallow=1";
       flake = false;
     };
+
+    # ZMK module for Sentence Case on the Prose layer's Space: capitalizes the first letter after . ? ! and a space. See https://github.com/rafaelromao/zmk-sentence-case
+    zmk-sentence-case = {
+      url = "git+https://github.com/rafaelromao/zmk-sentence-case?shallow=1";
+      flake = false;
+    };
   };
 
   outputs =

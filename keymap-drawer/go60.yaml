@@ -61,7 +61,7 @@ layers:
   - {type: none}
   - {t: Enter, h: Mouse, type: text}
   - {t: Space, h: Symbol, type: text}
-  Typing:
+  Prose:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -121,7 +121,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
+  - {t: Space Aa, h: Symbol, type: text}
   Autoshift:
   - {t: ▽, type: trans}
   - {t: '1', h: Shift, type: num}
@@ -1406,4 +1406,4 @@ layers:
 combos:
 - p: [54, 59]
   k: Caps Lock
-  l: [HRM_macOS, Autoshift, Typing]
+  l: [HRM_macOS, Autoshift, Prose]

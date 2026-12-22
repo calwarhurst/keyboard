@@ -10,6 +10,8 @@ parse_config:
     "&thumb_bspc LAYER_NumHold 0": {t: "Bksp", s: "Del", h: "Num", type: text}
     "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: text}
     "&space_v3_TKZ LAYER_SymbolHold SPACE": {t: "Space", h: "Symbol", type: text}
+    # Prose layer: Space that capitalizes the next sentence (Sentence Case)
+    "&space_sentence LAYER_SymbolHold 0": {t: "Space Aa", h: "Symbol", type: text}
     "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol", type: layer}
     "&tog LAYER_NumLock": {t: "Lock", s: "Num", type: layer}
     # Mouse layer: sticky (one-shot) modifiers, coloured as modifiers
@@ -114,7 +116,7 @@ parse_config:
     "&none": {t: "", type: none}
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
     "&HRM_right_pinky_v1_TKZ RCTRL SEMI": {t: ";", s: ":", h: "Ctrl", type: sym}
-    "&to LAYER_Typing": {t: "Typing", type: layer}
+    "&to LAYER_Prose": {t: "Prose", type: layer}
     "&to LAYER_HRM_macOS": {t: "Base", type: layer}
     "&mo LAYER_MouseSlow": {t: "Slow speed", type: mouse}
     "&mo LAYER_MouseFast": {t: "Fast speed", type: mouse}
