@@ -11,10 +11,10 @@ parse_config:
     "&tog LAYER_SymbolLock": {t: "Lock", s: "Symbol", type: layer}
     "&tog LAYER_KeypadLock": {t: "Lock", s: "Keypad", type: layer}
     # Mouse layer: sticky (one-shot) modifiers, coloured as modifiers
-    "&sk LCTRL": {t: "Ctrl", h: "sticky", type: mod}
-    "&sk LALT": {t: "Opt", h: "sticky", type: mod}
-    "&sk LGUI": {t: "Cmd", h: "sticky", type: mod}
-    "&sk LSHFT": {t: "Shift", h: "sticky", type: mod}
+    "&sk LCTRL": {t: "Sticky Ctrl", type: mod}
+    "&sk LALT": {t: "Sticky Opt", type: mod}
+    "&sk LGUI": {t: "Sticky Cmd", type: mod}
+    "&sk LSHFT": {t: "Sticky Shift", type: mod}
     "&tog LAYER_FunctionLock": {t: "Lock", s: "Function", type: layer}
     "&thumb_v2_TKZ LAYER_FunctionHold TAB": {t: "Tab", h: "Function", type: text}
     "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse", type: layer}
@@ -38,8 +38,8 @@ parse_config:
     "&out_m": {t: "USB/BT", s: "USB", type: system}
     "&rgb_ug RGB_BRI": {t: "$$kbd_up$$", type: media}
     "&rgb_ug RGB_BRD": {t: "$$kbd_dn$$", type: media}
-    "&rgb_ug RGB_TOG": {t: "$$kbd_up$$", h: "on/off", type: media}
-    "&dictation": {t: "$$mic$$", h: "dictate", type: media}
+    "&rgb_ug RGB_TOG": {t: "Light on/off", type: media}
+    "&dictation": {t: "$$mic$$", type: media}
     "&to LAYER_Autoshift": {t: "Autoshift", s: "lock", type: layer}
     "&sys_reset": {t: "Reset", type: system}
     "&bootloader": {t: "Boot-loader", type: system}
@@ -47,7 +47,7 @@ parse_config:
     "&bt_1": {t: "BT 1", type: system}
     "&bt_2": {t: "BT 2", type: system}
     "&bt_3": {t: "BT 3", type: system}
-    "&mstr1_v1_TKZ": {t: "Macro", h: "sample"}
+    "&mstr1_v1_TKZ": {t: "Sample macro"}
     "&symb_dotdot_v1_TKZ": ".."
     "&mkp LCLK": {t: "L click", type: mouse}
     "&mkp RCLK": {t: "R click", type: mouse}
@@ -58,65 +58,65 @@ parse_config:
     "&mmv MOVE_DOWN": {t: "Mouse ↓", type: mouse}
     "&mmv MOVE_LEFT": {t: "Mouse ←", type: mouse}
     "&mmv MOVE_RIGHT": {t: "Mouse →", type: mouse}
-    "&msc SCRL_UP": {t: "↑", h: "scroll", type: mouse}
-    "&msc SCRL_DOWN": {t: "↓", h: "scroll", type: mouse}
-    "&msc SCRL_LEFT": {t: "←", h: "scroll", type: mouse}
-    "&msc SCRL_RIGHT": {t: "→", h: "scroll", type: mouse}
+    "&msc SCRL_UP": {t: "Scroll ↑", type: mouse}
+    "&msc SCRL_DOWN": {t: "Scroll ↓", type: mouse}
+    "&msc SCRL_LEFT": {t: "Scroll ←", type: mouse}
+    "&msc SCRL_RIGHT": {t: "Scroll →", type: mouse}
     # Autoshift layer: tap types the key, hold types it shifted
-    "&AS_v1_TKZ A": {t: "A", h: "shifted"}
-    "&AS_v1_TKZ B": {t: "B", h: "shifted"}
-    "&AS_v1_TKZ BSLH": {t: "\\", h: "shifted", type: sym}
-    "&AS_v1_TKZ C": {t: "C", h: "shifted"}
-    "&AS_v1_TKZ COMMA": {t: ",", h: "shifted", type: sym}
-    "&AS_v1_TKZ D": {t: "D", h: "shifted"}
-    "&AS_v1_TKZ DOT": {t: ".", h: "shifted", type: sym}
-    "&AS_v1_TKZ E": {t: "E", h: "shifted"}
-    "&AS_v1_TKZ EQUAL": {t: "=", h: "shifted", type: sym}
-    "&AS_v1_TKZ F": {t: "F", h: "shifted"}
-    "&AS_v1_TKZ FSLH": {t: "/", h: "shifted", type: sym}
-    "&AS_v1_TKZ G": {t: "G", h: "shifted"}
-    "&AS_v1_TKZ H": {t: "H", h: "shifted"}
-    "&AS_v1_TKZ I": {t: "I", h: "shifted"}
-    "&AS_v1_TKZ J": {t: "J", h: "shifted"}
-    "&AS_v1_TKZ K": {t: "K", h: "shifted"}
-    "&AS_v1_TKZ L": {t: "L", h: "shifted"}
-    "&AS_v1_TKZ LBKT": {t: "[", h: "shifted", type: sym}
-    "&AS_v1_TKZ M": {t: "M", h: "shifted"}
-    "&AS_v1_TKZ MINUS": {t: "-", h: "shifted", type: sym}
-    "&AS_v1_TKZ N": {t: "N", h: "shifted"}
-    "&AS_v1_TKZ N0": {t: "0", h: "shifted", type: num}
-    "&AS_v1_TKZ N1": {t: "1", h: "shifted", type: num}
-    "&AS_v1_TKZ N2": {t: "2", h: "shifted", type: num}
-    "&AS_v1_TKZ N3": {t: "3", h: "shifted", type: num}
-    "&AS_v1_TKZ N4": {t: "4", h: "shifted", type: num}
-    "&AS_v1_TKZ N5": {t: "5", h: "shifted", type: num}
-    "&AS_v1_TKZ N6": {t: "6", h: "shifted", type: num}
-    "&AS_v1_TKZ N7": {t: "7", h: "shifted", type: num}
-    "&AS_v1_TKZ N8": {t: "8", h: "shifted", type: num}
-    "&AS_v1_TKZ N9": {t: "9", h: "shifted", type: num}
-    "&AS_v1_TKZ O": {t: "O", h: "shifted"}
-    "&AS_v1_TKZ P": {t: "P", h: "shifted"}
-    "&AS_v1_TKZ Q": {t: "Q", h: "shifted"}
-    "&AS_v1_TKZ R": {t: "R", h: "shifted"}
-    "&AS_v1_TKZ S": {t: "S", h: "shifted"}
-    "&AS_v1_TKZ SEMI": {t: ";", h: "shifted", type: sym}
-    "&AS_v1_TKZ SQT": {t: "'", h: "shifted", type: sym}
-    "&AS_v1_TKZ T": {t: "T", h: "shifted"}
-    "&AS_v1_TKZ U": {t: "U", h: "shifted"}
-    "&AS_v1_TKZ V": {t: "V", h: "shifted"}
-    "&AS_v1_TKZ W": {t: "W", h: "shifted"}
-    "&AS_v1_TKZ X": {t: "X", h: "shifted"}
-    "&AS_v1_TKZ Y": {t: "Y", h: "shifted"}
-    "&AS_v1_TKZ Z": {t: "Z", h: "shifted"}
+    "&AS_v1_TKZ A": {t: "A", h: "Shift"}
+    "&AS_v1_TKZ B": {t: "B", h: "Shift"}
+    "&AS_v1_TKZ BSLH": {t: "\\", h: "Shift", type: sym}
+    "&AS_v1_TKZ C": {t: "C", h: "Shift"}
+    "&AS_v1_TKZ COMMA": {t: ",", h: "Shift", type: sym}
+    "&AS_v1_TKZ D": {t: "D", h: "Shift"}
+    "&AS_v1_TKZ DOT": {t: ".", h: "Shift", type: sym}
+    "&AS_v1_TKZ E": {t: "E", h: "Shift"}
+    "&AS_v1_TKZ EQUAL": {t: "=", h: "Shift", type: sym}
+    "&AS_v1_TKZ F": {t: "F", h: "Shift"}
+    "&AS_v1_TKZ FSLH": {t: "/", h: "Shift", type: sym}
+    "&AS_v1_TKZ G": {t: "G", h: "Shift"}
+    "&AS_v1_TKZ H": {t: "H", h: "Shift"}
+    "&AS_v1_TKZ I": {t: "I", h: "Shift"}
+    "&AS_v1_TKZ J": {t: "J", h: "Shift"}
+    "&AS_v1_TKZ K": {t: "K", h: "Shift"}
+    "&AS_v1_TKZ L": {t: "L", h: "Shift"}
+    "&AS_v1_TKZ LBKT": {t: "[", h: "Shift", type: sym}
+    "&AS_v1_TKZ M": {t: "M", h: "Shift"}
+    "&AS_v1_TKZ MINUS": {t: "-", h: "Shift", type: sym}
+    "&AS_v1_TKZ N": {t: "N", h: "Shift"}
+    "&AS_v1_TKZ N0": {t: "0", h: "Shift", type: num}
+    "&AS_v1_TKZ N1": {t: "1", h: "Shift", type: num}
+    "&AS_v1_TKZ N2": {t: "2", h: "Shift", type: num}
+    "&AS_v1_TKZ N3": {t: "3", h: "Shift", type: num}
+    "&AS_v1_TKZ N4": {t: "4", h: "Shift", type: num}
+    "&AS_v1_TKZ N5": {t: "5", h: "Shift", type: num}
+    "&AS_v1_TKZ N6": {t: "6", h: "Shift", type: num}
+    "&AS_v1_TKZ N7": {t: "7", h: "Shift", type: num}
+    "&AS_v1_TKZ N8": {t: "8", h: "Shift", type: num}
+    "&AS_v1_TKZ N9": {t: "9", h: "Shift", type: num}
+    "&AS_v1_TKZ O": {t: "O", h: "Shift"}
+    "&AS_v1_TKZ P": {t: "P", h: "Shift"}
+    "&AS_v1_TKZ Q": {t: "Q", h: "Shift"}
+    "&AS_v1_TKZ R": {t: "R", h: "Shift"}
+    "&AS_v1_TKZ S": {t: "S", h: "Shift"}
+    "&AS_v1_TKZ SEMI": {t: ";", h: "Shift", type: sym}
+    "&AS_v1_TKZ SQT": {t: "'", h: "Shift", type: sym}
+    "&AS_v1_TKZ T": {t: "T", h: "Shift"}
+    "&AS_v1_TKZ U": {t: "U", h: "Shift"}
+    "&AS_v1_TKZ V": {t: "V", h: "Shift"}
+    "&AS_v1_TKZ W": {t: "W", h: "Shift"}
+    "&AS_v1_TKZ X": {t: "X", h: "Shift"}
+    "&AS_v1_TKZ Y": {t: "Y", h: "Shift"}
+    "&AS_v1_TKZ Z": {t: "Z", h: "Shift"}
     # Keys with no mapping, drawn gray
     "&none": {t: "", type: none}
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
     "&HRM_right_pinky_v1_TKZ RCTRL SEMI": {t: ";", s: ":", h: "Ctrl", type: sym}
-    "&to LAYER_Typing": {t: "Typing", h: "toggle", type: layer}
-    "&to LAYER_HRM_macOS": {t: "Base", h: "toggle", type: layer}
-    "&mo LAYER_MouseSlow": {t: "Slow", h: "speed", type: mouse}
-    "&mo LAYER_MouseFast": {t: "Fast", h: "speed", type: mouse}
-    "&mo LAYER_MouseWarp": {t: "Warp", h: "speed", type: mouse}
+    "&to LAYER_Typing": {t: "Typing", type: layer}
+    "&to LAYER_HRM_macOS": {t: "Base", type: layer}
+    "&mo LAYER_MouseSlow": {t: "Slow speed", type: mouse}
+    "&mo LAYER_MouseFast": {t: "Fast speed", type: mouse}
+    "&mo LAYER_MouseWarp": {t: "Warp speed", type: mouse}
     "&bt BT_CLR_ALL": {t: "BT clear all", type: system}
   # Layer names as shown on layer keys
   layer_legend_map:

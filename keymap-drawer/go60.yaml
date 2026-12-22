@@ -124,52 +124,52 @@ layers:
   - {t: ▽, type: trans}
   Autoshift:
   - {t: ▽, type: trans}
-  - {t: '1', h: shifted, type: num}
-  - {t: '2', h: shifted, type: num}
-  - {t: '3', h: shifted, type: num}
-  - {t: '4', h: shifted, type: num}
-  - {t: '5', h: shifted, type: num}
-  - {t: '6', h: shifted, type: num}
-  - {t: '7', h: shifted, type: num}
-  - {t: '8', h: shifted, type: num}
-  - {t: '9', h: shifted, type: num}
-  - {t: '0', h: shifted, type: num}
+  - {t: '1', h: Shift, type: num}
+  - {t: '2', h: Shift, type: num}
+  - {t: '3', h: Shift, type: num}
+  - {t: '4', h: Shift, type: num}
+  - {t: '5', h: Shift, type: num}
+  - {t: '6', h: Shift, type: num}
+  - {t: '7', h: Shift, type: num}
+  - {t: '8', h: Shift, type: num}
+  - {t: '9', h: Shift, type: num}
+  - {t: '0', h: Shift, type: num}
   - {t: ▽, type: trans}
-  - {t: '=', h: shifted, type: sym}
-  - {t: Q, h: shifted}
-  - {t: W, h: shifted}
-  - {t: E, h: shifted}
-  - {t: R, h: shifted}
-  - {t: T, h: shifted}
-  - {t: Y, h: shifted}
-  - {t: U, h: shifted}
-  - {t: I, h: shifted}
-  - {t: O, h: shifted}
-  - {t: P, h: shifted}
-  - {t: \, h: shifted, type: sym}
-  - {t: '-', h: shifted, type: sym}
-  - {t: A, h: shifted}
-  - {t: S, h: shifted}
-  - {t: D, h: shifted}
-  - {t: F, h: shifted}
-  - {t: G, h: shifted}
-  - {t: H, h: shifted}
-  - {t: J, h: shifted}
-  - {t: K, h: shifted}
-  - {t: L, h: shifted}
-  - {t: ;, h: shifted, type: sym}
-  - {t: '''', h: shifted, type: sym}
+  - {t: '=', h: Shift, type: sym}
+  - {t: Q, h: Shift}
+  - {t: W, h: Shift}
+  - {t: E, h: Shift}
+  - {t: R, h: Shift}
+  - {t: T, h: Shift}
+  - {t: Y, h: Shift}
+  - {t: U, h: Shift}
+  - {t: I, h: Shift}
+  - {t: O, h: Shift}
+  - {t: P, h: Shift}
+  - {t: \, h: Shift, type: sym}
+  - {t: '-', h: Shift, type: sym}
+  - {t: A, h: Shift}
+  - {t: S, h: Shift}
+  - {t: D, h: Shift}
+  - {t: F, h: Shift}
+  - {t: G, h: Shift}
+  - {t: H, h: Shift}
+  - {t: J, h: Shift}
+  - {t: K, h: Shift}
+  - {t: L, h: Shift}
+  - {t: ;, h: Shift, type: sym}
+  - {t: '''', h: Shift, type: sym}
   - {t: ▽, type: trans}
-  - {t: Z, h: shifted}
-  - {t: X, h: shifted}
-  - {t: C, h: shifted}
-  - {t: V, h: shifted}
-  - {t: B, h: shifted}
-  - {t: N, h: shifted}
-  - {t: M, h: shifted}
-  - {t: ',', h: shifted, type: sym}
-  - {t: ., h: shifted, type: sym}
-  - {t: /, h: shifted, type: sym}
+  - {t: Z, h: Shift}
+  - {t: X, h: Shift}
+  - {t: C, h: Shift}
+  - {t: V, h: Shift}
+  - {t: B, h: Shift}
+  - {t: N, h: Shift}
+  - {t: M, h: Shift}
+  - {t: ',', h: Shift, type: sym}
+  - {t: ., h: Shift, type: sym}
+  - {t: /, h: Shift, type: sym}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -304,7 +304,7 @@ layers:
   - Esc
   - {type: none}
   - {type: none}
-  - {t: Base, h: toggle, type: layer}
+  - {t: Base, type: layer}
   Keypad:
   - {type: none}
   - {type: none}
@@ -381,10 +381,10 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: ←, h: scroll, type: mouse}
-  - {t: ↑, h: scroll, type: mouse}
-  - {t: ↓, h: scroll, type: mouse}
-  - {t: →, h: scroll, type: mouse}
+  - {t: Scroll ←, type: mouse}
+  - {t: Scroll ↑, type: mouse}
+  - {t: Scroll ↓, type: mouse}
+  - {t: Scroll →, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -392,10 +392,10 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Lock, s: Mouse, type: layer}
-  - {t: Ctrl, h: sticky, type: mod}
-  - {t: Opt, h: sticky, type: mod}
-  - {t: Cmd, h: sticky, type: mod}
-  - {t: Shift, h: sticky, type: mod}
+  - {t: Sticky Ctrl, type: mod}
+  - {t: Sticky Opt, type: mod}
+  - {t: Sticky Cmd, type: mod}
+  - {t: Sticky Shift, type: mod}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -405,9 +405,9 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Slow, h: speed, type: mouse}
-  - {t: Warp, h: speed, type: mouse}
-  - {t: Fast, h: speed, type: mouse}
+  - {t: Slow speed, type: mouse}
+  - {t: Warp speed, type: mouse}
+  - {t: Fast speed, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -629,7 +629,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: $$kbd_up$$, h: on/off, type: media}
+  - {t: Light on/off, type: media}
   - {t: $$kbd_dn$$, type: media}
   - {t: $$bright_dn$$, type: media}
   - {t: $$bright_up$$, type: media}
@@ -641,7 +641,7 @@ layers:
   - {t: Cmd, type: mod}
   - {t: Shift, type: mod}
   - {type: none}
-  - {t: $$mic$$, h: dictate, type: media}
+  - {t: $$mic$$, type: media}
   - {t: '$$mdi:skip-previous$$', type: media}
   - {t: '$$mdi:volume-minus$$', type: media}
   - {t: '$$mdi:volume-plus$$', type: media}
@@ -662,7 +662,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Base, h: toggle, type: layer}
+  - {t: Base, type: layer}
   - {type: none}
   - {type: none}
   - {type: none}
