@@ -348,7 +348,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: ., type: arith}
   - {t: '1', type: num}
   - {t: '2', type: num}
   - {t: '3', type: num}
@@ -357,9 +357,9 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
   - {t: '0', type: num}
-  - {t: ., type: arith}
+  - {type: none}
+  - {type: none}
   - {t: ▽, type: trans}
   - {type: none}
   - {type: none}
