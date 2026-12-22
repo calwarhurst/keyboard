@@ -20,6 +20,10 @@
 - Every change to the layout or firmware settings updates `LAYOUT.md` in the same commit: the description of the affected layers, a numbered entry under "Changes from TailorKey, and why" with the reason, and any new source the user pointed to under "External references".
 - After changing `go60/go60.keymap` or `go60/go60.conf`, build the firmware (`nix build .#firmware`; on Linux add `--option sandbox false`, see the README) and run `kb draw` or `keymap parse`/`keymap draw`, so a wrong key position shows up in the drawing.
 
+## Showing layers
+
+- When the user asks to see the layers, send one image per layer (not one tall image with every layer stacked), each drawn with `keymap draw --keys-only -s <Layer>` and the repo's `keymap-drawer/config.yaml`. Include every layer in the keymap that has keys of its own, including ones nothing switches to yet (say which those are); skip the all-transparent flag layers and the Mouse speed layers.
+
 ## Nix
 
 - Don't patch or override a package (`overrideAttrs`, overlays, source patches) without approval. Present it as an option first, with its cost.
