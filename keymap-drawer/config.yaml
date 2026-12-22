@@ -6,7 +6,6 @@ parse_config:
     "&thumb_v2_TKZ LAYER_NavHold ESC": {t: "Esc", h: "Nav", type: text}
     "&v_hyper 0 V": {t: "V", h: "Hyper"}
     "&tog LAYER_NavLock": {t: "Lock", s: "Nav", type: layer}
-    "&mo LAYER_GamingNum": {t: "1–9", h: "GamingNum", type: layer}
     "&thumb_v2_TKZ LAYER_Media LG(SPACE)": {t: "Launcher", h: "Media", type: layer}
     "&thumb_bspc LAYER_NumHold 0": {t: "Bksp", s: "Del", h: "Num", type: text}
     "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: text}
@@ -29,6 +28,12 @@ parse_config:
     "&ns_minus": {t: "-", type: arith}
     "&ns_fslh": {t: "/", type: arith}
     "&ns_equal": {t: "=", type: cmp}
+    # Gaming number row: digits without their Shift symbols
+    "&kp N1": {t: "1", type: num}
+    "&kp N2": {t: "2", type: num}
+    "&kp N3": {t: "3", type: num}
+    "&kp N4": {t: "4", type: num}
+    "&kp N5": {t: "5", type: num}
     "&num_4_lpar": {t: "4", s: "(", type: num}
     "&num_5_rpar": {t: "5", s: ")", type: num}
     "&ns_semi": ";"
@@ -308,7 +313,7 @@ draw_config:
     /* Combo diagrams (combos.svg): the keys pressed together */
     rect.key.held { fill: #ef7f8c; }
     /* The thumb key held to reach each layer, drawn the same on every layer (transparent ▽, in the combo diagrams' held colour); keep this list in step with the keymap */
-    g.layer-Symbol g.keypos-59 rect.key, g.layer-Num g.keypos-54 rect.key, g.layer-Function g.keypos-51 rect.key, g.layer-Nav g.keypos-50 rect.key, g.layer-GamingNum g.keypos-37 rect.key, g.layer-Mouse g.keypos-58 rect.key, g.layer-Media g.keypos-55 rect.key { fill: #ef7f8c; }
+    g.layer-Symbol g.keypos-59 rect.key, g.layer-Num g.keypos-54 rect.key, g.layer-Function g.keypos-51 rect.key, g.layer-Nav g.keypos-50 rect.key, g.layer-Mouse g.keypos-58 rect.key, g.layer-Media g.keypos-55 rect.key { fill: #ef7f8c; }
     /* Keys with a shifted legend: move the shifted and tap legends down together so the pair sits in the middle of the keycap top (keymap-drawer pins the shifted legend to the top edge); two-line legends already fill the key and stay put */
     g.key:has(text.shifted):not(:has(text.tap tspan)) text.shifted,
     g.key:has(text.shifted):not(:has(text.tap tspan)) text.tap { transform: translateY(6px); }

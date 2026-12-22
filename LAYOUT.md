@@ -18,7 +18,6 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Media | Hold the launcher key (left middle thumb) | Media keys, Bluetooth, lighting, layer switching, reset and bootloader |
 | Gaming | Nothing for now (the toggle was removed, 37); the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
-| GamingNum | Hold the key left of Z on Gaming | 1–9 on W E R / S D F / X C V, down each column |
 
 Prose (Base without home-row mods, and Space capitalizes sentences: see Techniques, Getreuer's keymap features), Autoshift (hold a key for its shifted character) and Gaming are still in the keymap, but nothing switches to them since their Media keys and the Gaming combo were removed (37). They're kept on purpose, for later.
 
@@ -307,8 +306,9 @@ In order. PR numbers are in this repo.
 59. **Num: Enter and Space back; ÷ × on the inner index (#9).** The right middle and outer thumbs are transparent again, so Enter and Space work while holding Num, and ÷ × moved from them to Y and H on the inner index column, above . on N.
 60. **Num: ( and ) on Shift + 4 and 5 (#9).** 4 and 5 are mod-morphs: plain they type 4 and 5, with Shift ( and ). They're also on Symbol (under the right index and middle fingers), but having them on Num lets you type a whole calculation in the launcher's calculator while Num is locked, without switching layers.
 61. **Gaming: no number row; GamingNum grid (#9).** Gaming's number row (1–5) went. Holding the key left of Z (the pinky; every Gaming thumb key is taken) turns on GamingNum, a 3×3 grid of 1–9 on W E R / S D F / X C V running down each column: W 1, S 2, X 3, E 4, D 5, C 6, R 7, F 8, V 9. It's a separate held key rather than Shift, so Shift + W (sprint) still works. GamingNum is a plain held layer with no lock.
-62. **Gaming: Esc where Tab was, Tab one row down (#9).** Esc moved from the left inner thumb to the top-row key left of Q, and Tab moved from there to the key left of A, so Gaming no longer uses the inner thumb (that open question is closed). The GamingNum hold went one row lower, to the key left of Z.
-63. **Number row and corner pinky keys empty everywhere (#9).** The number row and the bottom corner pinky keys are now empty (gray in the drawings) on every layer except Gaming: Prose and GamingNum no longer pass them through, and Autoshift lost its number row. Kept on purpose: Media's BT clear all on the right pinky corner (Principle 2's exception).
+62. **Gaming: Esc where Tab was, Tab one row down (#9).** Esc moved from the left inner thumb to the top-row key left of Q, and Tab moved from there to the key left of A, so Gaming no longer uses the inner thumb (that open question is closed).
+63. **Number row and corner pinky keys empty everywhere (#9).** The number row and the bottom corner pinky keys are now empty (gray in the drawings) on every layer except Gaming: Prose no longer passes them through, and Autoshift lost its number row. Kept on purpose: Media's BT clear all on the right pinky corner (Principle 2's exception).
+64. **Gaming: 1–5 back on the number row; no GamingNum (#9).** The GamingNum layer and its pinky hold (left of Z) went, and 1–5 are back on Gaming's number row for now. The drawing shows them without their Shift symbols.
 
 ## Open questions
 
