@@ -1806,9 +1806,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 105)" class="key none keypos-18">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(690, 105)" class="key arith keypos-18">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
+<use href="#mdi:division" xlink:href="#mdi:division" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:division"/>
 </g>
 <g transform="translate(750, 99)" class="key num keypos-19">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
@@ -1865,9 +1866,10 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(690, 165)" class="key none keypos-30">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(690, 165)" class="key arith keypos-30">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
+<use href="#mdi:multiplication" xlink:href="#mdi:multiplication" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:multiplication"/>
 </g>
 <g transform="translate(750, 159)" class="key num keypos-31">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key num side"/>
@@ -1989,15 +1991,15 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key trans"/>
 <text x="0" y="-4" class="key trans tap">▽</text>
 </g>
-<g transform="translate(622, 319) rotate(-30.0)" class="key arith keypos-58">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
-<use href="#mdi:division" xlink:href="#mdi:division" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:division"/>
+<g transform="translate(622, 319) rotate(-30.0)" class="key trans keypos-58">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key trans"/>
+<text x="0" y="-4" class="key trans tap">▽</text>
 </g>
-<g transform="translate(684, 294) rotate(-15.0)" class="key arith keypos-59">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key arith side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key arith"/>
-<use href="#mdi:multiplication" xlink:href="#mdi:multiplication" x="-13" y="-17" height="26" width="26.0" class="key arith tap glyph mdi:multiplication"/>
+<g transform="translate(684, 294) rotate(-15.0)" class="key trans keypos-59">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key trans"/>
+<text x="0" y="-4" class="key trans tap">▽</text>
 </g>
 </g>
 </g>

@@ -324,7 +324,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: '$$mdi:division$$', type: arith}
   - {t: '7', type: num}
   - {t: '8', type: num}
   - {t: '9', type: num}
@@ -336,7 +336,7 @@ layers:
   - {t: Cmd, type: mod}
   - {t: Shift, type: mod}
   - {type: none}
-  - {type: none}
+  - {t: '$$mdi:multiplication$$', type: arith}
   - {t: '4', type: num}
   - {t: '5', type: num}
   - {t: '6', type: num}
@@ -364,8 +364,8 @@ layers:
   - {type: none}
   - {type: none}
   - {t: ▽, type: trans}
-  - {t: '$$mdi:division$$', type: arith}
-  - {t: '$$mdi:multiplication$$', type: arith}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
   Mouse:
   - {type: none}
   - {type: none}
