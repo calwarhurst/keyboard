@@ -753,12 +753,12 @@
             >;
         };
 
-        // Num layer (hold Backspace, the left home thumb): right hand, 7 8 9 / 4 5 6 / 1 2 3 on the index, middle and ring columns (4 5 6 on J K L, the home position) with − + = on the pinky column (= next to 3); ÷ × on Y and H (inner index column) above . on N's key; 0 under 1 (on the lower-row inner key under M, a thumb key). Enter and Space show through from Base on the right middle and outer thumbs. Left hand: Ctrl Opt Cmd Shift on A S D F (Base's home-row-mod order, held like normal modifiers), the lock key and the held Backspace thumb.
+        // Num layer (hold Backspace, the left home thumb): right hand, 7 8 9 / 4 5 6 / 1 2 3 on the index, middle and ring columns (4 5 6 on J K L, the home position) with − + = on the pinky column (= next to 3); Shift + 4 and Shift + 5 give ( and ); ÷ × on Y and H (inner index column) above . on N's key; 0 under 1 (on the lower-row inner key under M, a thumb key). Enter and Space show through from Base on the right middle and outer thumbs. Left hand: Ctrl Opt Cmd Shift on A S D F (Base's home-row-mod order, held like normal modifiers), the lock key and the held Backspace thumb.
         layer_Num {
             bindings = <
   &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
   &none                  &none                  &none                  &none                  &none                  &none                  &kp KP_SLASH           &kp KP_N7              &kp KP_N8              &kp KP_N9              &kp KP_MINUS           &none
-  &tog LAYER_NumLock     &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &kp KP_MULTIPLY        &kp KP_N4              &kp KP_N5              &kp KP_N6              &kp KP_PLUS            &none
+  &tog LAYER_NumLock     &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &kp KP_MULTIPLY        &num_4_lpar            &num_5_rpar            &kp KP_N6              &kp KP_PLUS            &none
   &none                  &none                  &none                  &none                  &none                  &none                  &kp KP_DOT             &kp KP_N1              &kp KP_N2              &kp KP_N3              &ns_equal              &none
   &none                  &none                  &none                  &kp KP_N0              &none                  &none
   &trans                 &none                  &none                  &trans                 &trans                 &trans
@@ -1052,6 +1052,19 @@
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp EQUAL>, <&kp EQUAL>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+        // Num layer: 4 and 5 give ( and ) with Shift (the left home row's Shift on Num)
+        num_4_lpar: num_4_lpar {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp KP_N4>, <&kp LPAR>;
+            mods = <(MOD_LSFT|MOD_RSFT)>;
+        };
+        num_5_rpar: num_5_rpar {
+            compatible = "zmk,behavior-mod-morph";
+            #binding-cells = <0>;
+            bindings = <&kp KP_N5>, <&kp RPAR>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
         ns_semi: ns_semi {

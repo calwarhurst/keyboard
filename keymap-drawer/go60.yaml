@@ -337,8 +337,8 @@ layers:
   - {t: Shift, type: mod}
   - {type: none}
   - {t: '$$mdi:multiplication$$', type: arith}
-  - {t: '4', type: num}
-  - {t: '5', type: num}
+  - {t: '4', s: (, type: num}
+  - {t: '5', s: ), type: num}
   - {t: '6', type: num}
   - {t: '$$mdi:plus$$', type: arith}
   - {type: none}

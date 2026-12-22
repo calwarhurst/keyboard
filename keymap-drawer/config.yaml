@@ -28,6 +28,8 @@ parse_config:
     "&ns_minus": {t: "-", type: arith}
     "&ns_fslh": {t: "/", type: arith}
     "&ns_equal": {t: "=", type: cmp}
+    "&num_4_lpar": {t: "4", s: "(", type: num}
+    "&num_5_rpar": {t: "5", s: ")", type: num}
     "&ns_semi": ";"
     "&ns_lbkt": {t: "[", type: bracket}
     "&ns_rbkt": {t: "]", type: bracket}
