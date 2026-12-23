@@ -213,6 +213,11 @@
     };
 };
 
+// Touchpad Mouse layer: a touch turns Mouse on for 250 ms (&zip_temp_layer in the touchpad listeners above). Pressing any key other than Mouse's own keys turns it off at once, so the next key, a layer hold included, goes to the layers below. Mouse's own keys (excluded here) keep it on: Lock, sticky Ctrl Opt Cmd Shift, Slow Warp Fast, left and right click. Holding Enter (MouseHold) and locking Mouse turn Mouse on through the conditional layers instead, so they aren't affected. Update this list if Mouse's keys move.
+&zip_temp_layer {
+    excluded-positions = <24 25 26 27 28 38 39 40 54 55>;
+};
+
 &msc_input_listener {
     // LAYER_MouseSlow
     LAYER_MouseSlow {
@@ -802,15 +807,15 @@
             >;
         };
 
-        // Mouse layer (hold Enter, or touch a touchpad): sticky Ctrl Opt Cmd Shift on A S D F where Base has its home-row mods; Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb.
+        // Mouse layer (hold Enter, or touch a touchpad; a touch's Mouse layer turns off when any other key is pressed, see &zip_temp_layer): every key it doesn't use is transparent, so it never blocks the layers below (except the inner thumbs, which are empty on every layer). sticky Ctrl Opt Cmd Shift on A S D F where Base has its home-row mods; Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb.
         layer_Mouse {
             bindings = <
-  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
-  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
-  &lock_on LAYER_MouseLock LOCK_BLUE  &sk LCTRL   &sk LALT    &sk LGUI    &sk LSHFT   &none       &none       &none       &none       &none       &none       &none
-  &none       &none       &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &none       &none       &none       &none       &none       &none       &none
-  &none       &none       &none       &none       &none       &none
-  &mkp LCLK   &mkp RCLK   &none       &none       &trans      &none
+  &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans
+  &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans
+  &lock_on LAYER_MouseLock LOCK_BLUE  &sk LCTRL   &sk LALT    &sk LGUI    &sk LSHFT   &trans      &trans      &trans      &trans      &trans      &trans      &trans
+  &trans      &trans      &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &trans      &trans      &trans      &trans      &trans      &trans      &trans
+  &trans      &trans      &trans      &trans      &trans      &trans
+  &mkp LCLK   &mkp RCLK   &none       &none       &trans      &trans
             >;
         };
 

@@ -152,7 +152,8 @@ The right click on the right home thumb opens the context menu. macOS has no con
 
 ### Mouse
 
-- The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
+- The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms, or until a key other than Mouse's own (Lock, the sticky modifiers, Slow Warp Fast, the clicks) is pressed: then it goes off at once, so a layer hold or a typed letter right after a touch works normally.
+- Keys Mouse doesn't use are transparent, so Mouse never blocks the layer under it.
 - Sticky Ctrl Opt Cmd Shift on A S D F, where Base has its home-row mods.
 - No scroll keys: scroll is on Nav, below the arrows (the left touchpad scrolls too).
 - Slow, Warp and Fast on X C V.
@@ -379,10 +380,10 @@ In order. PR numbers are in this repo.
 98. **Principle 22: keep chords that are already memorized (#9).** Documentation only. It's why there are no dedicated undo, cut, copy, paste or screenshot keys.
 99. **`z ~/` on SymbolR (#9).** SymbolR's bottom-row pinky key (Base's `/`), which was empty, types `z ~/` in one tap, next to `../` and `./`: zoxide's `z` command, starting a path from the home directory.
 100. **Layers renumbered so KeyPeek matches the lock colours (#9).** SymbolL, SymbolR, Num, Nav and Mouse are now layers 2–6, the ones KeyPeek can colour separately, so the overlay uses the same colours as the lock lights. Function shares Mouse's blue (KeyPeek has no seventh colour; you chose this over removing Prose or giving Mouse Function's colour). The keys didn't change. Two side effects: Gaming is now above Mouse, so a touchpad touch no longer puts Mouse's sticky modifiers on WASD while gaming; and Mouse is now above Nav and SymbolR, so for 250 ms after a touchpad touch, Mouse's unmapped keys block Nav's and SymbolR's keys (as they already did SymbolL's and Num's).
+101. **Mouse never blocks; a key press ends a touch's Mouse layer (#9).** Mouse's unused keys are transparent instead of blocking, so the layers under it (Base, SymbolL, SymbolR, Num, Nav) come through. And the Mouse layer a touchpad touch turns on now goes off as soon as any key other than Mouse's own is pressed, instead of staying for 250 ms, so a layer hold or a letter right after a touch acts on the right layer (ZMK's temp-layer `excluded-positions`).
 
 ## Open questions
 
-- For 250 ms after a touchpad touch, the Mouse layer's unmapped keys block every layer below it (SymbolL, SymbolR, Num, Nav). Making Mouse's unmapped keys transparent would let those layers (and Base) through instead, at the cost of no longer blocking typing right after a touch.
 - Symbol layer, left as they are: `};` and `);` are outward rolls, but making them inward would mean swapping `(` `)` or `{` `}`, which breaks the bracket grouping (Principle 17). Pairs that cross the two layers, like `="` and `:/`, need a thumb change and can't be fixed without merging the layers back.
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
 
