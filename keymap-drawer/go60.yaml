@@ -1387,8 +1387,8 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: ',', type: punct}
-  - {t: ., type: punct}
+  - {t: ../, type: sym}
+  - {t: ./, type: sym}
   - ''''
   - {type: none}
   - {type: none}

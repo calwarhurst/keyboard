@@ -42,7 +42,9 @@ parse_config:
     "&ns_semi": ";"
     "&ns_lbkt": {t: "[", type: bracket}
     "&ns_rbkt": {t: "]", type: bracket}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&ns_comma": {t: ",", type: punct}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&ns_dot": {t: ".", type: punct}
     "&ns_sqt": "'"
     "&ns_bslh": "\\"
@@ -95,6 +97,8 @@ parse_config:
     # UNUSED (to remove after testing): no key in the keymap has this binding
     "&to LAYER_Prose": {t: "Prose", type: layer}
     "&to_base": {t: "Base", type: layer}
+    "&dotdot_slash": {t: "../", type: sym}
+    "&dot_slash": {t: "./", type: sym}
     "&caps_word": "Caps Word"
     "&mo LAYER_MouseSlow": {t: "Slow speed", type: mouse}
     "&mo LAYER_MouseFast": {t: "Fast speed", type: mouse}

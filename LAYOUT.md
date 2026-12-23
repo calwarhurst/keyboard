@@ -65,14 +65,16 @@ Pascal Getreuer's v2 symbol layer, 3×5 per hand, split into two layers so each 
 SymbolL (hold Space):      SymbolR (hold Backspace):
   ` < > - |                  { } $ ^
   ! * / = &                  ( ) ; "
-  ~ + [ ] %                  (empty) , . '
+  ~ + [ ] %                  (empty) ../ ./ '
   thumbs: _ ? \              thumbs: # @ :
 ```
 
 - SymbolL: left index on `=`. Left primary thumb keys, inside out: `_` (middle thumb), `?` (outer thumb), `\` (lower-row inner key). Shift Cmd Opt Ctrl on the right home row (J K L ;), held like normal modifiers.
 - SymbolR: right index on `(`. The right-hand symbols stay on the four home columns and the thumbs, so the inner index column is empty: Getreuer's ^ moved to the empty pinky top key, # to the lower-row inner key (Tab on Base) and @ to the middle thumb (Enter on Base). : is on the home thumb (Space on Base), so neither Space nor Enter shows through. Ctrl Opt Cmd Shift on the left home row (A S D F).
+- SymbolR has no , or .: Base has them one key below the home row. Its middle and ring bottom keys, where they were, type `../` and `./` (Nushell paths) as one key each.
 - Each has its own lock on the left outer home-row key.
-- Shift does nothing on the symbol keys: every shifted symbol has its own key, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `,` `.` `'` `\`) ignore Shift.
+- What they're tuned for: Nix, Nushell (interactive: lots of `.` and `/`, with `./` and `../`), Markdown (repeated `#` for headings and three backticks for code blocks), Helix's normal-mode keys (`:` `/` `?` `*` `%` `<` `>` `[` `]` `;` `,` `|` `!` `"` `~` `` ` ``), then Python and F#. From your home-manager-config: Helix has language servers for Nix, Markdown, Python, F#, Typst, Nushell, YAML, TOML, JSON and Just, and your own files are mostly Nix, Nushell and Markdown.
+- Shift does nothing on the symbol keys: every shifted symbol has its own key, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `'` `\`) ignore Shift.
 
 ### Media
 
@@ -256,7 +258,11 @@ Derived from the changes below; new changes should follow them, or update them.
 12. **Chords stay flat.** A chord (keys held together, including layer and modifier holds) shouldn't span more than 3 rows, and if it uses more than one of the four fingers (index, middle, ring, pinky; the thumb doesn't count), those fingers are all on the same row. Counted per hand, with the thumb keys (the thumb row and the lower-row inner key) as one row for the 3-row limit: a thumb hold plus home-row modifiers plus a home-row key is fine, and a thumb hold plus one finger on any row is fine. How the two V holds keep to it: shortcuts that combine an F-key with a modifier get remapped in the apps, so Function (held on V) never needs Num's modifiers; and Hyper shortcuts always use a right-hand key for the app, so Hyper on V never needs a second left-hand finger. (67, 68)
 13. **No same-finger vertical combos.** Some layouts put combos on two vertically adjacent keys pressed together with one finger (for example a key and the one below it). I'm not a fan: pressing two keys at once with one finger doubles the force needed. None are used here; the only combo, Caps Word, is both outer thumbs. (73)
 14. **Build it yourself.** Shaping the layout myself, one decision at a time, makes it easier to learn than adopting a finished one: I remember why each key is where it is, and the reason brings the position back. That's also why every change below records its reason. (83)
-15. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
+15. **Inward rolls for common programming bigrams.** From [Getreuer's symbol layer design principles](https://getreuer.info/posts/keyboards/symbol-layer/index.html#design-principles): the symbol pairs and triples most common in the languages I use most (Nix, Nushell, Markdown, Helix; see SymbolL and SymbolR) should be inward rolls, typed on one hand moving from the pinky toward the index finger. (85)
+16. **Outward rolls for the less common ones.** Not every bigram can roll inward; the rarer ones get the outward rolls. (85)
+17. **Group bracket pairs.** Opening and closing brackets sit together in a logical order ( `( )`, `{ }`, `[ ]`, `< >` ), which makes the layer easier to learn. (85)
+18. **No double-tapped symbols on the pinkies.** Symbols that are often typed twice or more in a row (`--`, `**`, `//`, `##`, three backticks, `''`, `==`) go on stronger fingers or the thumbs. (85)
+19. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 
 ## Changes from TailorKey, and why
 
@@ -346,9 +352,15 @@ In order. PR numbers are in this repo.
 82. **Media's Base key removed (#9).** It could only be reached from Base (and Prose, which nothing switches to): every locked layer covers Tab, so Media can't be held from one. The lock key already unlocks, so the Base key did nothing useful. Gaming keeps its own way back to Base.
 83. **Principle: build it yourself (#9).** Added Principle 14: building the layout yourself makes it easier to learn, because you remember why each key was placed where it is. Documentation only.
 84. **Comma leader noted, not implemented (#9).** Getreuer's comma leader (Super Leader) is in the Techniques table as a potential feature. You decided against it for now because comma-delimited alphanumeric data, where a comma is followed directly by a letter or digit, could set off sequences.
+85. **Symbol layer principles; ../ and ./ on SymbolR; no , or . on SymbolR (#9).** Added Principles 15–18 from Getreuer's symbol layer design principles (inward rolls for common bigrams, outward for rare ones, grouped bracket pairs, no double taps on the pinkies), and listed what the symbol layers are tuned for (Nix, Nushell, Markdown, Helix, then Python and F#). , and . left SymbolR because Base has them one key below the home row, and their keys now type `../` and `./` as one key each. Their mod-morphs (`ns_comma`, `ns_dot`) are labelled unused.
 
 ## Open questions
 
+- Symbol layer improvements, from Principles 15–18 and symbol counts in your own Nix, Nushell and Markdown files (not made yet):
+  - Swap `` ` `` (left pinky top) with `?` (left outer thumb). Three backticks open and close Markdown code blocks, so it's tapped three times on the pinky; `?` is rare in your files (67 against 883).
+  - Swap `$` (right ring top) with `@` (right middle thumb). `$` is about 6 times as common (755 against 115), `($` is Nushell's most common symbol pair (169) and is an outward roll up a row today, and `$$` would be on the thumb.
+  - Move `'` off the right pinky to the empty key below `(`. Nix's multi-line strings start and end with `''` (77 times), a double tap on the pinky. It splits the quotes up (`"` stays on the pinky home key, where `";` is an inward roll).
+  - Left as they are: `};` and `);` are outward rolls (219 together), but making them inward would mean swapping `(` `)` or `{` `}`, which breaks the bracket grouping (Principle 17). Pairs that cross the two layers, like `="` and `:/`, need a thumb change and can't be fixed without merging the layers back.
 - Which right-hand keys should Vicinae's left-hand Hyper shortcuts move to? Hyper + A (System Settings), D (Do Not Disturb), F (fullscreen), S (snippets) and V (clipboard history, which can't be typed now that V holds Hyper). Free right-hand keys: H O P U Y , . /
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
 

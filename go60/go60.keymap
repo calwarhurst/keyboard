@@ -920,13 +920,13 @@
   &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
-        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand, kept to the four home columns and the thumbs: { } $ ^ / ( ) ; " / , . ' on index to pinky, with his inner-index-column symbols moved out: ^ to the empty pinky top key, # to the lower-row inner key (Tab on Base), @ to the middle thumb (Enter on Base); : on the home thumb (Space on Base), so the index's bottom key is empty. Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand, kept to the four home columns and the thumbs: { } $ ^ / ( ) ; " / ../ ./ ' on index to pinky (, and . are left out: Base has them one key below the home row), with his inner-index-column symbols moved out: ^ to the empty pinky top key, # to the lower-row inner key (Tab on Base), @ to the middle thumb (Enter on Base); : on the home thumb (Space on Base), so the index's bottom key is empty. Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
         layer_SymbolR {
             bindings = <
   &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
   &none                    &none                    &none                    &none                    &none                    &none                    &none                    &kp LBRC                 &kp RBRC                 &kp DLLR                 &kp CARET                &none
-  &lock_on LAYER_SymbolRLock LOCK_ORANGE   &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &none                    &kp LPAR                 &kp RPAR                 &ns_semi                 &kp DQT                  &none
-  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &ns_comma                &ns_dot                  &ns_sqt                  &none
+  &lock_on LAYER_SymbolRLock LOCK_ORANGE  &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &none                    &kp LPAR                 &kp RPAR                 &ns_semi                 &kp DQT                  &none
+  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &dotdot_slash            &dot_slash               &ns_sqt                  &none
   &none                    &none                    &none                    &kp HASH                 &none                    &none
   &trans                   &none                    &none                    &none                    &kp AT                   &kp COLON
             >;
@@ -1053,6 +1053,21 @@
             bindings = <&kp EQUAL>, <&kp EQUAL>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
+        // Path prefixes for Nushell and other shells: ../ and ./ as one key each (SymbolR's middle and ring bottom keys, where , and . were).
+        dotdot_slash: dotdot_slash {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings = <&macro_tap &kp DOT &kp DOT &kp FSLH>;
+        };
+        dot_slash: dot_slash {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings = <&macro_tap &kp DOT &kp FSLH>;
+        };
         // Layer lock indicator: the lock key toggles the layer's lock flag, sets the layer's colour (second parameter, an RGB_COLOR_HSB value; the LOCK_* colours below) and turns the whole board's lights on; the same key on the lock flag layer (lock_off) unlocks and turns them off. The Go60 firmware can only light the whole board (per-key lighting isn't in MoErgo's ZMK): if per-key or per-layer lighting becomes available, or on a board that supports it, light only the inner index home keys (G and H) instead.
         lock_on: lock_on {
             compatible = "zmk,behavior-macro-two-param";
@@ -1108,12 +1123,14 @@
             bindings = <&kp RBKT>, <&kp RBKT>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
+        // UNUSED (to remove after testing): no key uses it since , and . left SymbolR
         ns_comma: ns_comma {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
             bindings = <&kp COMMA>, <&kp COMMA>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
+        // UNUSED (to remove after testing): no key uses it since , and . left SymbolR
         ns_dot: ns_dot {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
