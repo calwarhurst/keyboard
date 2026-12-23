@@ -957,15 +957,15 @@
   &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
-        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand (^ { } $ / # ( ) ; " / @ : , . '), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key. Space and Enter show through on the right thumbs.
+        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand, kept to the four home columns and the thumbs: { } $ ^ / ( ) ; " / : , . ' on index to pinky, with his inner-index-column symbols moved out: ^ to the empty pinky top key, # to the lower-row inner key (Tab on Base), @ to the middle thumb (Enter on Base). Space shows through on the outer thumb. Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
         layer_SymbolR {
             bindings = <
   &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
-  &none                    &none                    &none                    &none                    &none                    &none                    &kp CARET                &kp LBRC                 &kp RBRC                 &kp DLLR                 &none                    &none
-  &tog LAYER_SymbolRLock   &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &kp HASH                 &kp LPAR                 &kp RPAR                 &ns_semi                 &kp DQT                  &none
-  &none                    &none                    &none                    &none                    &none                    &none                    &kp AT                   &kp COLON                &ns_comma                &ns_dot                  &ns_sqt                  &none
-  &none                    &none                    &none                    &none                    &none                    &none
-  &trans                   &none                    &none                    &none                    &trans                   &trans
+  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &kp LBRC                 &kp RBRC                 &kp DLLR                 &kp CARET                &none
+  &tog LAYER_SymbolRLock   &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &none                    &kp LPAR                 &kp RPAR                 &ns_semi                 &kp DQT                  &none
+  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &kp COLON                &ns_comma                &ns_dot                  &ns_sqt                  &none
+  &none                    &none                    &none                    &kp HASH                 &none                    &none
+  &trans                   &none                    &none                    &none                    &kp AT                   &trans
             >;
         };
         // Flag layer (all transparent): turns on SymbolR through the conditional layers below.

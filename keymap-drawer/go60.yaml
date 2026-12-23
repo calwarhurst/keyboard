@@ -1422,11 +1422,11 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - ^
+  - {type: none}
   - {t: '{', type: bracket}
   - {t: '}', type: bracket}
   - $
-  - {type: none}
+  - ^
   - {type: none}
   - {t: Lock, s: SymbolR, type: layer}
   - {t: Ctrl, type: mod}
@@ -1434,7 +1434,7 @@ layers:
   - {t: Cmd, type: mod}
   - {t: Shift, type: mod}
   - {type: none}
-  - '#'
+  - {type: none}
   - {t: (, type: bracket}
   - {t: ), type: bracket}
   - ;
@@ -1446,7 +1446,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - '@'
+  - {type: none}
   - ':'
   - {t: ',', type: punct}
   - {t: ., type: punct}
@@ -1455,14 +1455,14 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {type: none}
+  - '#'
   - {type: none}
   - {type: none}
   - {t: ▽, type: trans}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - '@'
   - {t: ▽, type: trans}
   SymbolRHold:
   - {t: ▽, type: trans}

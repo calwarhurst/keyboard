@@ -63,13 +63,14 @@ Pascal Getreuer's v2 symbol layer, 3×5 per hand, split into two layers so each 
 
 ```
 SymbolL (hold Space):      SymbolR (hold Backspace):
-  ` < > - |                  ^ { } $ (empty)
-  ! * / = &                  # ( ) ; "
-  ~ + [ ] %                  @ : , . '
+  ` < > - |                  { } $ ^
+  ! * / = &                  ( ) ; "
+  ~ + [ ] %                  : , . '
+  thumbs: _ ? \              thumbs: # @
 ```
 
 - SymbolL: left index on `=`. Left primary thumb keys, inside out: `_` (middle thumb), `?` (outer thumb), `\` (lower-row inner key). Shift Cmd Opt Ctrl on the right home row (J K L ;), held like normal modifiers.
-- SymbolR: right index on `(`. Ctrl Opt Cmd Shift on the left home row (A S D F). Space and Enter show through on the right thumbs.
+- SymbolR: right index on `(`. The right-hand symbols stay on the four home columns and the thumbs, so the inner index column is empty: Getreuer's ^ moved to the empty pinky top key, # to the lower-row inner key (Tab on Base) and @ to the middle thumb (Enter on Base). Space shows through on the outer thumb. Ctrl Opt Cmd Shift on the left home row (A S D F).
 - Each has its own lock on the left outer home-row key.
 - Shift does nothing on the symbol keys: every shifted symbol has its own key, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `,` `.` `'` `\`) ignore Shift.
 
@@ -322,6 +323,7 @@ In order. PR numbers are in this repo.
 67. **Principle: chords stay flat (#9).** Added Principle 12: chords span at most 3 rows, and the fingers in a multi-finger chord are all on one row. Documentation only; Function on V and Hyper on V break it and are open questions.
 68. **Function and Hyper keep Principle 12 by convention (#9).** Shortcuts that combine an F-key with a modifier will be remapped in the apps, so Function on V is used without Num's modifiers. Hyper shortcuts always use a right-hand key for the app, so Hyper on V never needs a second left-hand finger. Vicinae still has Hyper + A, D, F, S and V, which need moving to right-hand keys in home-manager-config.
 69. **Symbol split; Num on the launcher; Media mirrored onto Tab (#9).** Symbol became SymbolL (Getreuer's left half on the left hand, held by Space) and SymbolR (his right half on the right hand, held by Backspace), each with modifiers on the other hand and its own lock, so every symbol is typed with the hand opposite the held thumb (Principle 11). Num moved from Backspace to the launcher key (left middle thumb). Media moved from the launcher to Tab and was mirrored onto the left hand, every key keeping its finger; BT clear all moved to the left pinky corner and Base to the left lower-row inner key.
+70. **SymbolR off the inner index column (#9).** You asked for the right-hand symbols to stay on the home columns or the thumbs. Getreuer's inner-index-column symbols moved: ^ to the empty pinky top key, # to the lower-row inner key and @ to the middle thumb, so Enter no longer shows through on SymbolR.
 
 ## Open questions
 
