@@ -235,6 +235,7 @@ From [Pascal Getreuer's QMK keymap](https://github.com/getreuer/qmk-keymap#my-ke
 | | Technique | In this keymap | Your call |
 |---|---|---|---|
 | ⏸️ | [Sentence Case](https://getreuer.info/posts/keyboards/sentence-case/index.html): Shift the first letter after a word, `.` `?` or `!`, and a space | On the Prose layer's Space only, from [zmk-sentence-case](https://github.com/rafaelromao/zmk-sentence-case) (Rafael Romão, MIT, 2026), added to the firmware build like the KeyPeek modules. After `.` `?` or `!` (within 2 s), Space arms a one-shot Shift that only a letter A–Z uses (within 1 s). Simpler than Getreuer's: it doesn't check that a word came before the punctuation or skip `e.g.`, `vs.` and `etc.`, and has no on/off switch, so it lives on Prose and Base's Space stays plain (code and Helix commands are never shifted). Nothing switches to Prose yet | You asked whether it can be done (55), then for it on the Typing layer, renamed Prose (56) |
+| ⏸️ | Comma leader ([Super Leader](https://getreuer.info/posts/keyboards/super-leader/index.html)): the comma key is also a leader key, so `,` followed by a short key sequence does an infrequent action, and `,` followed by Space or anything that isn't a sequence types normally | Not implemented. A potential feature: urob's [zmk-leader-key](https://github.com/urob/zmk-leader-key) module (v0.3) works with MoErgo's ZMK. It can't hold the comma back the way Getreuer's version does, so each sequence would start by deleting it | Not for now, because of comma-delimited alphanumeric data (CSV, lists like `a,b,c`): a comma followed directly by a letter or digit could set off a sequence instead of typing (84) |
 
 ## Principles
 
@@ -344,6 +345,7 @@ In order. PR numbers are in this repo.
 81. **Unused code labelled (#9).** Everything in the config that nothing uses is marked `UNUSED (to remove after testing)` (keymap and keymap-drawer config), and Prose and Gaming are marked `UNREACHABLE`. Nothing was removed yet: you're testing the build first.
 82. **Media's Base key removed (#9).** It could only be reached from Base (and Prose, which nothing switches to): every locked layer covers Tab, so Media can't be held from one. The lock key already unlocks, so the Base key did nothing useful. Gaming keeps its own way back to Base.
 83. **Principle: build it yourself (#9).** Added Principle 14: building the layout yourself makes it easier to learn, because you remember why each key was placed where it is. Documentation only.
+84. **Comma leader noted, not implemented (#9).** Getreuer's comma leader (Super Leader) is in the Techniques table as a potential feature. You decided against it for now because comma-delimited alphanumeric data, where a comma is followed directly by a letter or digit, could set off sequences.
 
 ## Open questions
 
