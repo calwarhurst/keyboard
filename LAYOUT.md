@@ -65,12 +65,12 @@ Pascal Getreuer's v2 symbol layer, 3×5 per hand, split into two layers so each 
 SymbolL (hold Space):      SymbolR (hold Backspace):
   ` < > - |                  { } $ ^
   ! * / = &                  ( ) ; "
-  ~ + [ ] %                  : , . '
-  thumbs: _ ? \              thumbs: # @
+  ~ + [ ] %                  (empty) , . '
+  thumbs: _ ? \              thumbs: # @ :
 ```
 
 - SymbolL: left index on `=`. Left primary thumb keys, inside out: `_` (middle thumb), `?` (outer thumb), `\` (lower-row inner key). Shift Cmd Opt Ctrl on the right home row (J K L ;), held like normal modifiers.
-- SymbolR: right index on `(`. The right-hand symbols stay on the four home columns and the thumbs, so the inner index column is empty: Getreuer's ^ moved to the empty pinky top key, # to the lower-row inner key (Tab on Base) and @ to the middle thumb (Enter on Base). Space shows through on the outer thumb. Ctrl Opt Cmd Shift on the left home row (A S D F).
+- SymbolR: right index on `(`. The right-hand symbols stay on the four home columns and the thumbs, so the inner index column is empty: Getreuer's ^ moved to the empty pinky top key, # to the lower-row inner key (Tab on Base) and @ to the middle thumb (Enter on Base). : is on the home thumb (Space on Base), so neither Space nor Enter shows through. Ctrl Opt Cmd Shift on the left home row (A S D F).
 - Each has its own lock on the left outer home-row key.
 - Shift does nothing on the symbol keys: every shifted symbol has its own key, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `,` `.` `'` `\`) ignore Shift.
 
@@ -325,6 +325,7 @@ In order. PR numbers are in this repo.
 69. **Symbol split; Num on the launcher; Media mirrored onto Tab (#9).** Symbol became SymbolL (Getreuer's left half on the left hand, held by Space) and SymbolR (his right half on the right hand, held by Backspace), each with modifiers on the other hand and its own lock, so every symbol is typed with the hand opposite the held thumb (Principle 11). Num moved from Backspace to the launcher key (left middle thumb). Media moved from the launcher to Tab and was mirrored onto the left hand, every key keeping its finger; BT clear all moved to the left pinky corner and Base to the left lower-row inner key.
 70. **SymbolR off the inner index column (#9).** You asked for the right-hand symbols to stay on the home columns or the thumbs. Getreuer's inner-index-column symbols moved: ^ to the empty pinky top key, # to the lower-row inner key and @ to the middle thumb, so Enter no longer shows through on SymbolR.
 71. **Media reads left to right (#9).** Mirroring Media onto the left hand had reversed it (Next, Vol +, Vol −, Prev from pinky to index). Now every pair goes left to decrease or go back, right to increase or go forward: Prev, Vol −, Vol +, Next on the home row and Light −, Bright −, Bright +, Light + on the top row.
+72. **: on SymbolR's home thumb (#9).** : moved from the index's bottom key to the right home thumb (Space on Base), which leaves that bottom key empty and Space no longer showing through on SymbolR.
 
 ## Open questions
 

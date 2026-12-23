@@ -1447,7 +1447,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - ':'
+  - {type: none}
   - {t: ',', type: punct}
   - {t: ., type: punct}
   - ''''
@@ -1463,7 +1463,7 @@ layers:
   - {type: none}
   - {type: none}
   - '@'
-  - {t: ▽, type: trans}
+  - ':'
   SymbolRHold:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
