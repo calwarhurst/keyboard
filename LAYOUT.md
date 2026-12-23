@@ -239,7 +239,8 @@ Derived from the changes below; new changes should follow them, or update them.
 8. **macOS first.** Use macOS conventions (Cmd + arrows instead of Home/End, Cmd + Space for the launcher) until Windows or NixOS support is worth the work.
 9. **Comfortable defaults.** Fast actions shouldn't be twitchy: slow scrolling by default, dim red backlight at startup. (2, 10)
 10. **Drawings show what I think, not what the firmware calls it.** Label keys as I conceptualise them (⌘C, not Cmd+C or a clipboard icon), use icons where they're clearer than words (volume, media, brightness, operators), drop clutter (no "KP"), show what Shift does, gray out unmapped keys and colour groups of keys. (24, 26)
-11. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
+11. **Hold with one hand, reach up with the other.** Inspired by Miryoku, where a layer's thumb key is on the opposite hand from the layer's keys: while a thumb holds a layer, avoid tapping keys above the home row on the same hand, because reaching up while that thumb is pressed in strains the hand. Do it only when it can't be avoided. Today Num, Function, Nav and Mouse follow it. Media's left bootloader key breaks it, but it's a rarely used key. Symbol breaks it: it's held by the right thumb and has ^ { } $ on the right top row (see Open questions). (65)
+12. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 
 ## Changes from TailorKey, and why
 
@@ -309,9 +310,11 @@ In order. PR numbers are in this repo.
 62. **Gaming: Esc where Tab was, Tab one row down (#9).** Esc moved from the left inner thumb to the top-row key left of Q, and Tab moved from there to the key left of A, so Gaming no longer uses the inner thumb (that open question is closed).
 63. **Number row and corner pinky keys empty everywhere (#9).** The number row and the bottom corner pinky keys are now empty (gray in the drawings) on every layer except Gaming: Prose no longer passes them through, and Autoshift lost its number row. Kept on purpose: Media's BT clear all on the right pinky corner (Principle 2's exception).
 64. **Gaming: 1–5 back on the number row; no GamingNum (#9).** The GamingNum layer and its pinky hold (left of Z) went, and 1–5 are back on Gaming's number row for now. The drawing shows them without their Shift symbols.
+65. **Principle: hold with one hand, reach up with the other (#9).** Added Principle 11, from Miryoku: a thumb hold shouldn't be combined with taps above the home row on the same hand, if avoidable. Documentation only; Symbol's right top row breaks it and is an open question.
 
 ## Open questions
 
+- Change Symbol to follow Principle 11? It's held by the right thumb (Space), but ^ { } $ sit on the right top row, above the home row on the same hand. Options include moving them to the left hand or the right home and bottom rows, or holding Symbol from a left thumb key instead.
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
 
 ## External references
