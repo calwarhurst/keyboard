@@ -254,7 +254,8 @@ Derived from the changes below; new changes should follow them, or update them.
 11. **Hold with one hand, reach up with the other.** Inspired by Miryoku, where a layer's thumb key is on the opposite hand from the layer's keys: while a thumb holds a layer, avoid tapping keys above the home row on the same hand, because reaching up while that thumb is pressed in strains the hand. Do it only when it can't be avoided. Every held layer follows it now: Symbol is split into SymbolL and SymbolR, each held by the opposite thumb, and Media is mirrored onto the left hand and held from the right Tab key. The bootloader keys on each half's outer column are the exception, being rarely used. (65, 69)
 12. **Chords stay flat.** A chord (keys held together, including layer and modifier holds) shouldn't span more than 3 rows, and if it uses more than one of the four fingers (index, middle, ring, pinky; the thumb doesn't count), those fingers are all on the same row. Counted per hand, with the thumb keys (the thumb row and the lower-row inner key) as one row for the 3-row limit: a thumb hold plus home-row modifiers plus a home-row key is fine, and a thumb hold plus one finger on any row is fine. How the two V holds keep to it: shortcuts that combine an F-key with a modifier get remapped in the apps, so Function (held on V) never needs Num's modifiers; and Hyper shortcuts always use a right-hand key for the app, so Hyper on V never needs a second left-hand finger. (67, 68)
 13. **No same-finger vertical combos.** Some layouts put combos on two vertically adjacent keys pressed together with one finger (for example a key and the one below it). I'm not a fan: pressing two keys at once with one finger doubles the force needed. None are used here; the only combo, Caps Word, is both outer thumbs. (73)
-14. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
+14. **Build it yourself.** Shaping the layout myself, one decision at a time, makes it easier to learn than adopting a finished one: I remember why each key is where it is, and the reason brings the position back. That's also why every change below records its reason. (83)
+15. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 
 ## Changes from TailorKey, and why
 
@@ -342,6 +343,7 @@ In order. PR numbers are in this repo.
 80. **Nav's right click on the right home thumb (#9).** Moved from ; to the right home thumb (Space on Base), for now.
 81. **Unused code labelled (#9).** Everything in the config that nothing uses is marked `UNUSED (to remove after testing)` (keymap and keymap-drawer config), and Prose and Gaming are marked `UNREACHABLE`. Nothing was removed yet: you're testing the build first.
 82. **Media's Base key removed (#9).** It could only be reached from Base (and Prose, which nothing switches to): every locked layer covers Tab, so Media can't be held from one. The lock key already unlocks, so the Base key did nothing useful. Gaming keeps its own way back to Base.
+83. **Principle: build it yourself (#9).** Added Principle 14: building the layout yourself makes it easier to learn, because you remember why each key was placed where it is. Documentation only.
 
 ## Open questions
 
