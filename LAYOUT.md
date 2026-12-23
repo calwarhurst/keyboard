@@ -76,23 +76,24 @@ SymbolL (hold Space):      SymbolR (hold Backspace):
 
 ### Media
 
-[Miryoku's media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media), mirrored onto the left hand and held from Tab. Volume, playback, screen brightness and backlight all go left to decrease (or go back) and right to increase (or go forward). Shift (right home row) gives a key's second action.
+[Miryoku's media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media), mirrored onto the left hand and held from Tab. Volume, playback and screen brightness all go left to decrease (or go back) and right to increase (or go forward). Shift (right home row) gives a key's second action.
 
 ```
           pinky     ring      middle    index   inner
-top:      Light −   Bright −  Bright +  Light +  Light on/off
+top:      (empty)   Bright −  Bright +  (empty)  (empty)
 home:     Prev      Vol −     Vol +     Next     Dictation
 bottom:   BT 3      BT 2      BT 1      BT 0     USB/BT
 corner:   BT clear all (left pinky corner)
 thumbs:   Play/Pause (outer), Mute (middle), Base (lower-row inner key, Esc on Base)
 ```
 
-- Prev, Vol −, Vol +, Next run left to right, as in Miryoku; the top row matches, with the backlight on the outer pair (like Prev / Next) and screen brightness on the inner pair (like the volume keys).
+- Prev, Vol −, Vol +, Next run left to right, as in Miryoku; screen brightness sits above the volume keys, the same way round.
 - BT 0–3: tap selects the profile, double-tap disconnects it, Shift + tap selects and clears it. USB/BT toggles the output; Shift + it forces USB.
 - Dictation taps Right Cmd twice: set macOS's dictation shortcut to "Press Right Command Key Twice" (System Settings → Keyboard → Dictation → Shortcut). Base's left Cmd (D) never triggers it, but the right-hand Cmd keys (K on Base, and the Cmd on SymbolL and Media) are Right Cmd, so tapping one twice on its own would too.
 - BT clear all is on the left pinky corner, at the end of the Bluetooth row: it unpairs every device, so a hard-to-reach key guards against pressing it by accident.
 - Right hand: Shift Cmd Opt Ctrl on the home row (J K L ;); nothing else.
 - Each half: bootloader on the top-row outer key, reset on the home-row outer key.
+- No keyboard backlight keys: they aren't needed for touch typing. The backlight is off at power-on and stays off. If it was on when the firmware was flashed, the keyboard's saved lighting state keeps it on until settings are reset (flash the settings-reset firmware to both halves).
 
 ### Num
 
@@ -328,6 +329,7 @@ In order. PR numbers are in this repo.
 71. **Media reads left to right (#9).** Mirroring Media onto the left hand had reversed it (Next, Vol +, Vol −, Prev from pinky to index). Now every pair goes left to decrease or go back, right to increase or go forward: Prev, Vol −, Vol +, Next on the home row and Light −, Bright −, Bright +, Light + on the top row.
 72. **: on SymbolR's home thumb (#9).** : moved from the index's bottom key to the right home thumb (Space on Base), which leaves that bottom key empty and Space no longer showing through on SymbolR.
 73. **Principle: no same-finger vertical combos (#9).** Added Principle 13: no combos on two vertically adjacent keys pressed with the same finger, because they double the force needed to press. Documentation only; the keymap has none.
+74. **Backlight keys removed (#9).** Media's backlight on/off, − and + keys went: they aren't needed for touch typing. The backlight is off at power-on, so it stays off, unless a lighting state saved on the keyboard turns it on (then reset the keyboard's settings).
 
 ## Open questions
 

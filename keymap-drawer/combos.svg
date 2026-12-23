@@ -6,12 +6,6 @@
 <svg id="bright_up">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.8" fill="currentColor"/><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="19.80" y1="12.00" x2="23.40" y2="12.00"/><line x1="17.52" y1="17.52" x2="20.06" y2="20.06"/><line x1="12.00" y1="19.80" x2="12.00" y2="23.40"/><line x1="6.48" y1="17.52" x2="3.94" y2="20.06"/><line x1="4.20" y1="12.00" x2="0.60" y2="12.00"/><line x1="6.48" y1="6.48" x2="3.94" y2="3.94"/><line x1="12.00" y1="4.20" x2="12.00" y2="0.60"/><line x1="17.52" y1="6.48" x2="20.06" y2="3.94"/></g></svg>
 </svg>
-<svg id="kbd_dn">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M9.2 17 A2.8 2.8 0 0 1 14.8 17 Z" fill="currentColor"/><line x1="1.5" y1="19.6" x2="22.5" y2="19.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g stroke="currentColor" stroke-width="1.8" stroke-linecap="round"><line x1="17.20" y1="17.00" x2="18.40" y2="17.00"/><line x1="15.68" y1="13.32" x2="16.53" y2="12.47"/><line x1="12.00" y1="11.80" x2="12.00" y2="10.60"/><line x1="8.32" y1="13.32" x2="7.47" y2="12.47"/><line x1="6.80" y1="17.00" x2="5.60" y2="17.00"/></g></svg>
-</svg>
-<svg id="kbd_up">
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><path d="M7.6 17 A4.4 4.4 0 0 1 16.4 17 Z" fill="currentColor"/><line x1="1.5" y1="19.6" x2="22.5" y2="19.6" stroke="currentColor" stroke-width="2" stroke-linecap="round"/><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="19.20" y1="17.00" x2="23.20" y2="17.00"/><line x1="17.09" y1="11.91" x2="19.92" y2="9.08"/><line x1="12.00" y1="9.80" x2="12.00" y2="5.80"/><line x1="6.91" y1="11.91" x2="4.08" y2="9.08"/><line x1="4.80" y1="17.00" x2="0.80" y2="17.00"/></g></svg>
-</svg>
 <svg id="mdi:division">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-division" viewBox="0 0 24 24"><path d="M19,13H5V11H19V13M12,5A2,2 0 0,1 14,7A2,2 0 0,1 12,9A2,2 0 0,1 10,7A2,2 0 0,1 12,5M12,15A2,2 0 0,1 14,17A2,2 0 0,1 12,19A2,2 0 0,1 10,17A2,2 0 0,1 12,15Z" /></svg>
 </svg>

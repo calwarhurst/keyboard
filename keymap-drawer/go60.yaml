@@ -624,11 +624,11 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Boot-loader, type: system}
-  - {t: $$kbd_dn$$, type: media}
+  - {type: none}
   - {t: $$bright_dn$$, type: media}
   - {t: $$bright_up$$, type: media}
-  - {t: $$kbd_up$$, type: media}
-  - {t: Light on/off, type: media}
+  - {type: none}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
