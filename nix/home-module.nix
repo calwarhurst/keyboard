@@ -34,8 +34,8 @@ in
       settings = lib.mkOption {
         type = with lib.types; attrsOf (oneOf [ str int bool float ]);
         default = {
-          position = "Bottom Right"; # Center, Top, Bottom, Top Left, Top Right, Bottom Left or Bottom Right
-          margin = 45; # "Distance from screen edge", in pixels
+          position = "Center"; # Center, Top, Bottom, Top Left, Top Right, Bottom Left or Bottom Right
+          margin = 45; # "Distance from screen edge", in pixels; Center ignores it, it's kept for the other positions
           size = 50; # "Key unit size", in pixels
           timeout = 0; # ms the overlay stays up after the layer is let go (KeyPeek's default 2000 shows Base for 2 s); 0 hides it at once
           activation_delay = 250; # ms a layer must be held before the overlay shows, so quick taps on a layer don't flash it
