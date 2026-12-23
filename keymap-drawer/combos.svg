@@ -6,20 +6,8 @@
 <svg id="bright_up">
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4.8" fill="currentColor"/><g stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="19.80" y1="12.00" x2="23.40" y2="12.00"/><line x1="17.52" y1="17.52" x2="20.06" y2="20.06"/><line x1="12.00" y1="19.80" x2="12.00" y2="23.40"/><line x1="6.48" y1="17.52" x2="3.94" y2="20.06"/><line x1="4.20" y1="12.00" x2="0.60" y2="12.00"/><line x1="6.48" y1="6.48" x2="3.94" y2="3.94"/><line x1="12.00" y1="4.20" x2="12.00" y2="0.60"/><line x1="17.52" y1="6.48" x2="20.06" y2="3.94"/></g></svg>
 </svg>
-<svg id="mdi:division">
-<svg xmlns="http://www.w3.org/2000/svg" id="mdi-division" viewBox="0 0 24 24"><path d="M19,13H5V11H19V13M12,5A2,2 0 0,1 14,7A2,2 0 0,1 12,9A2,2 0 0,1 10,7A2,2 0 0,1 12,5M12,15A2,2 0 0,1 14,17A2,2 0 0,1 12,19A2,2 0 0,1 10,17A2,2 0 0,1 12,15Z" /></svg>
-</svg>
-<svg id="mdi:minus">
-<svg xmlns="http://www.w3.org/2000/svg" id="mdi-minus" viewBox="0 0 24 24"><path d="M19,13H5V11H19V13Z" /></svg>
-</svg>
-<svg id="mdi:multiplication">
-<svg xmlns="http://www.w3.org/2000/svg" id="mdi-multiplication" viewBox="0 0 24 24"><path d="M11,3H13V10.27L19.29,6.64L20.29,8.37L14,12L20.3,15.64L19.3,17.37L13,13.72V21H11V13.73L4.69,17.36L3.69,15.63L10,12L3.72,8.36L4.72,6.63L11,10.26V3Z" /></svg>
-</svg>
 <svg id="mdi:play-pause">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-play-pause" viewBox="0 0 24 24"><path d="M3,5V19L11,12M13,19H16V5H13M18,5V19H21V5" /></svg>
-</svg>
-<svg id="mdi:plus">
-<svg xmlns="http://www.w3.org/2000/svg" id="mdi-plus" viewBox="0 0 24 24"><path d="M19,13H13V19H11V13H5V11H11V5H13V11H19V13Z" /></svg>
 </svg>
 <svg id="mdi:skip-next">
 <svg xmlns="http://www.w3.org/2000/svg" id="mdi-skip-next" viewBox="0 0 24 24"><path d="M16,18H18V6H16M6,18L14.5,12L6,6V18Z" /></svg>

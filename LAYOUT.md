@@ -82,8 +82,8 @@ SymbolL (hold Space):      SymbolR (hold Backspace):
 
 ```
           pinky     ring      middle    index   inner
-top:      (empty)   Bright −  Bright +  (empty)  (empty)
-home:     Prev      Vol −     Vol +     Next     Dictation
+top:      (empty)   Bright −  Bright +  Dictation (empty)
+home:     Prev      Vol −     Vol +     Next     (empty)
 bottom:   BT 3      BT 2      BT 1      BT 0     USB/BT
 corner:   BT clear all (left pinky corner)
 thumbs:   Play/Pause (outer), Mute (middle)
@@ -133,8 +133,8 @@ Hold Esc (left lower-row inner key).
 
 ```
 left home row:   Ctrl Opt Cmd Shift   (A S D F)
-right top row:   scroll ← ↓ ↑ →       (Y U I O, above the arrows)
 right home row:  ←  ↓  ↑  →           (H J K L, as in Vim)
+right bottom row: scroll ← ↓ ↑ →      (N M , ., below the arrows)
 right home thumb: R click             (Space on Base)
 ```
 
@@ -147,7 +147,7 @@ The right click on the right home thumb opens the context menu. macOS has no con
 
 - The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
 - Sticky Ctrl Opt Cmd Shift on A S D F, where Base has its home-row mods.
-- No scroll keys: scroll is on Nav, above the arrows (the left touchpad scrolls too).
+- No scroll keys: scroll is on Nav, below the arrows (the left touchpad scrolls too).
 - Slow, Warp and Fast on X C V.
 - Left click on the outer thumb, right click on the middle thumb.
 - No pointer-move keys, cut/copy/paste or back/forward.
@@ -162,7 +162,7 @@ Drawn in `keymap-drawer/combos.svg`.
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on SymbolL) and every non-number key of the numpad on Num (− + × ÷ = .). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base and Prose (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Media thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. Red: the thumb key held to reach the layer, drawn as a transparent ▽ on every layer (Symbol, Num, Function, Nav, Mouse, Media). On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. The small word on a key's bottom edge is always what holding the key does: a layer (Symbol, Num, Function, Nav, Mouse, Media) or a modifier (Ctrl, Opt, Cmd, Shift, Hyper). The small word on the top edge is what Shift does (or, on a Lock key, the layer it locks). Any other explanation sits on the key itself (Sticky Ctrl, Scroll ↑, Slow speed, Light on/off), or is left out where the icon says it (dictation's microphone). Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on SymbolL) and every non-number key of the numpad on Num (- + * / = .), drawn as the plain characters so they're the same size as the numbers. Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base and Prose (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Media thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. Red: the thumb key held to reach the layer, drawn as a transparent ▽ on every layer (Symbol, Num, Function, Nav, Mouse, Media). On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. The small word on a key's bottom edge is always what holding the key does: a layer (Symbol, Num, Function, Nav, Mouse, Media) or a modifier (Ctrl, Opt, Cmd, Shift, Hyper). The small word on the top edge is what Shift does (or, on a Lock key, the layer it locks). Any other explanation sits on the key itself (Sticky Ctrl, Scroll ↑, Slow speed, Light on/off), or is left out where the icon says it (dictation's microphone). Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
@@ -360,6 +360,7 @@ In order. PR numbers are in this repo.
 89. **No symbol counts from files (#9).** Symbol frequencies counted from code files were dropped as a basis, and their figures removed from this file: most code is AI-generated now, so the symbols in it weren't typed, whether in these repos or in general. The layout stays as it is; the reasons that remain come from the languages' syntax (Nushell's `($` and pipes, Nix's `''` strings and `x = y`, Markdown's code blocks). Collecting actual usage data, with a keylogger, is the priority (Possible future improvements).
 90. **Review of #9: starting point, one-shot Hyper, scroll above Nav, three thumb keys (#9).** From your review comments: the Starting point note now says TailorKey was only the starting point and the layout has moved toward smaller layouts like Miryoku. The left middle thumb's tap is a one-shot Hyper instead of the launcher (it still holds Num), so Hyper works with left-hand letters such as Vicinae's Hyper + A, D, F, S and V; the launcher is opened with Cmd + Space (hold D, tap Space). Mouse's scroll keys moved from the left top row to the right top row, directly above Nav's arrows (Y ← U ↓ I ↑ O →); this goes against Principle 11 when Mouse is held from Enter. Using only three thumb keys per hand is now a design choice, not a trial: the innermost one is uncomfortable to reach. And the keymap's "generated by the Go60 layout editor" header went, since the file is now written by hand and by AI, not by the editor.
 91. **No Hyper on V; scroll on Nav; touchpads turn on Mouse directly (#9).** The V hold for Hyper went, since the one-shot Hyper on the left middle thumb covers every letter; V is a plain V. The scroll keys moved from Mouse's right top row to Nav's (Y ← U ↓ I ↑ O →, directly above the arrows), where nothing was mapped, so they're held with the other hand (Esc) and Principle 11 holds again. The touchpads now turn on the Mouse layer itself instead of the MouseHold flag layer, so KeyPeek can tell a touch from holding Enter and show the overlay only for the hold (see the KeyPeek settings in the home-manager module, PR #7).
+92. **Num's operators drawn as plain characters; scroll below Nav's arrows; dictation above Next (#9).** Num's - + * / were drawn as icons (− + × ÷), a different size from the numbers; they're now the plain characters. Nav's scroll keys moved from the top row (Y U I O) to the bottom row, directly below the arrows (N ← M ↓ , ↑ . →). Media's dictation key moved from the inner index home key (G) to the top row above the index home key (R), next to screen brightness.
 
 ## Open questions
 

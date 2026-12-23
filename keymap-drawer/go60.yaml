@@ -263,11 +263,11 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: '$$mdi:division$$', type: arith}
+  - {t: /, type: arith}
   - {t: '7', s: (, type: num}
   - {t: '8', s: ), type: num}
   - {t: '9', type: num}
-  - {t: '$$mdi:minus$$', type: arith}
+  - {t: '-', type: arith}
   - {type: none}
   - {t: Lock, s: Num, type: layer}
   - {t: Ctrl, type: mod}
@@ -275,11 +275,11 @@ layers:
   - {t: Cmd, type: mod}
   - {t: Shift, type: mod}
   - {type: none}
-  - {t: '$$mdi:multiplication$$', type: arith}
+  - {t: '*', type: arith}
   - {t: '4', type: num}
   - {t: '5', type: num}
   - {t: '6', type: num}
-  - {t: '$$mdi:plus$$', type: arith}
+  - {t: +, type: arith}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -566,7 +566,7 @@ layers:
   - {type: none}
   - {t: $$bright_dn$$, type: media}
   - {t: $$bright_up$$, type: media}
-  - {type: none}
+  - {t: $$mic$$, type: media}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -579,7 +579,7 @@ layers:
   - {t: '$$mdi:volume-minus$$', type: media}
   - {t: '$$mdi:volume-plus$$', type: media}
   - {t: '$$mdi:skip-next$$', type: media}
-  - {t: $$mic$$, type: media}
+  - {type: none}
   - {type: none}
   - {t: Shift, type: mod}
   - {t: Cmd, type: mod}
@@ -1178,10 +1178,10 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Scroll ←, type: mouse}
-  - {t: Scroll ↓, type: mouse}
-  - {t: Scroll ↑, type: mouse}
-  - {t: Scroll →, type: mouse}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {t: Lock, s: Nav, type: layer}
@@ -1202,10 +1202,10 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
+  - {t: Scroll ←, type: mouse}
+  - {t: Scroll ↓, type: mouse}
+  - {t: Scroll ↑, type: mouse}
+  - {t: Scroll →, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}

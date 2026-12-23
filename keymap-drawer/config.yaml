@@ -223,10 +223,10 @@ parse_config:
     KP_N9: {t: "9", type: num}
     KP_DOT: {t: ".", type: arith}
     KP_NUM: {t: "Num Lock", type: arith}
-    KP_PLUS: {t: "$$mdi:plus$$", type: arith}
-    KP_MINUS: {t: "$$mdi:minus$$", type: arith}
-    KP_MULTIPLY: {t: "$$mdi:multiplication$$", type: arith}
-    KP_SLASH: {t: "$$mdi:division$$", type: arith}
+    KP_PLUS: {t: "+", type: arith}
+    KP_MINUS: {t: "-", type: arith}
+    KP_MULTIPLY: {t: "*", type: arith}
+    KP_SLASH: {t: "/", type: arith}
     KP_ENTER: {t: "$$mdi:keyboard-return$$", type: arith}
     PG_UP: {t: "PgUp", type: nav}
     PG_DN: {t: "PgDn", type: nav}
