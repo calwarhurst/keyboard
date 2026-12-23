@@ -720,19 +720,19 @@
             quick-tap-ms = <300>;
         };
 
-        // Mouse's sticky modifiers: like &sk, but they last until a click or a key press (30 s at most, in case nothing follows), not 1 s, so a modifier tapped before reaching for the click is still held. ignore-modifiers lets them stack. Clicks end them by tapping F24 (see mouse_click_*), because a mouse click isn't a key press to ZMK's sticky keys.
+        // Mouse's sticky modifiers: like &sk, but they last until a click or a key press (5 s at most, in case nothing follows), not 1 s, so a modifier tapped before reaching for the click is still held. ignore-modifiers lets them stack. Clicks end them by tapping F24 (see mouse_click_*), because a mouse click isn't a key press to ZMK's sticky keys.
         mouse_sk: mouse_sk {
             compatible = "zmk,behavior-sticky-key";
             #binding-cells = <1>;
-            release-after-ms = <30000>;
+            release-after-ms = <5000>;
             bindings = <&kp>;
             ignore-modifiers;
         };
-        // Keeps Mouse on after a sticky modifier is tapped on it: a sticky layer for the MouseStick flag layer, released right after the next key press that isn't a modifier (quick-release), a click's F24 included, or after 30 s.
+        // Keeps Mouse on after a sticky modifier is tapped on it: a sticky layer for the MouseStick flag layer, released right after the next key press that isn't a modifier (quick-release), a click's F24 included, or after 5 s.
         mouse_stick_layer: mouse_stick_layer {
             compatible = "zmk,behavior-sticky-key";
             #binding-cells = <1>;
-            release-after-ms = <30000>;
+            release-after-ms = <5000>;
             bindings = <&mo>;
             quick-release;
             ignore-modifiers;
