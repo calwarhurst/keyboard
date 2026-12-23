@@ -176,6 +176,7 @@ Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on SymbolL) and ever
 - Backlight: full saturation, minimum brightness (2%), off at power-on. It's only used as the layer lock indicator, in a colour per layer: SymbolL red, SymbolR orange, Num yellow, Nav green, Mouse blue, Function purple (`LOCK_*` in the keymap). Locking a layer turns it on in that colour, unlocking turns it off. There are no other lighting keys. A lighting state saved on the keyboard can bring it back on at power-on (for example after switching off with a layer locked); lock and unlock any layer to clear it.
 - Per-key lighting: the Go60's firmware (MoErgo's ZMK) can only light the whole board, so the lock indicator lights everything. **Change this** when per-key or per-layer lighting becomes available in the firmware, or on a different board that supports it: light only the inner index home keys (G and H) while a layer is locked.
 - ZMK Studio and KeyPeek's live layer overlay are enabled on the left half.
+- Layer order: Base 0, Prose 1, SymbolL 2, SymbolR 3, Num 4, Nav 5, Mouse 6, then MouseSlow, MouseFast, MouseWarp, Gaming, Media, Function and the hold and lock flag layers. KeyPeek has a colour for each of layers 0–5 and one shared colour for 6 and up, so SymbolL, SymbolR, Num, Nav and Mouse get their lock-light colours in the overlay (set in the home-manager module, PR #7), and Function, Media and Gaming share Mouse's blue. ZMK also needs Function above Num, each lock flag layer above its layer, and Prose below the held layers.
 
 ## Techniques
 
@@ -377,9 +378,11 @@ In order. PR numbers are in this repo.
 97. **Drawing: Function's keys labelled Fn (#9).** Num's key that holds Function (V) and Function's lock key are drawn as "Fn" instead of "Function", which only fit at a small size. Drawing only; the layer is still named Function in the keymap.
 98. **Principle 22: keep chords that are already memorized (#9).** Documentation only. It's why there are no dedicated undo, cut, copy, paste or screenshot keys.
 99. **`z ~/` on SymbolR (#9).** SymbolR's bottom-row pinky key (Base's `/`), which was empty, types `z ~/` in one tap, next to `../` and `./`: zoxide's `z` command, starting a path from the home directory.
+100. **Layers renumbered so KeyPeek matches the lock colours (#9).** SymbolL, SymbolR, Num, Nav and Mouse are now layers 2–6, the ones KeyPeek can colour separately, so the overlay uses the same colours as the lock lights. Function shares Mouse's blue (KeyPeek has no seventh colour; you chose this over removing Prose or giving Mouse Function's colour). The keys didn't change. Two side effects: Gaming is now above Mouse, so a touchpad touch no longer puts Mouse's sticky modifiers on WASD while gaming; and Mouse is now above Nav and SymbolR, so for 250 ms after a touchpad touch, Mouse's unmapped keys block Nav's and SymbolR's keys (as they already did SymbolL's and Num's).
 
 ## Open questions
 
+- For 250 ms after a touchpad touch, the Mouse layer's unmapped keys block every layer below it (SymbolL, SymbolR, Num, Nav). Making Mouse's unmapped keys transparent would let those layers (and Base) through instead, at the cost of no longer blocking typing right after a touch.
 - Symbol layer, left as they are: `};` and `);` are outward rolls, but making them inward would mean swapping `(` `)` or `{` `}`, which breaks the bracket grouping (Principle 17). Pairs that cross the two layers, like `="` and `:/`, need a thumb change and can't be fixed without merging the layers back.
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
 

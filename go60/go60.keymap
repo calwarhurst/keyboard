@@ -153,28 +153,28 @@
 #define LAYER_HRM_macOS 0
 #define LAYER_Prose 1
 #define LAYER_SymbolL 2
-#define LAYER_Gaming 3
+#define LAYER_SymbolR 3
 #define LAYER_Num 4
-#define LAYER_Mouse 5
-#define LAYER_MouseSlow 6
-#define LAYER_MouseFast 7
-#define LAYER_MouseWarp 8
-#define LAYER_Media 9
-#define LAYER_SymbolLHold 10
-#define LAYER_NumHold 11
-#define LAYER_MouseHold 12
-#define LAYER_SymbolLLock 13
-#define LAYER_NumLock 14
-#define LAYER_MouseLock 15
-#define LAYER_Function 16
-#define LAYER_FunctionHold 17
-#define LAYER_FunctionLock 18
-#define LAYER_Nav 19
-#define LAYER_NavHold 20
-#define LAYER_NavLock 21
-#define LAYER_SymbolR 22
-#define LAYER_SymbolRHold 23
-#define LAYER_SymbolRLock 24
+#define LAYER_Nav 5
+#define LAYER_Mouse 6
+#define LAYER_MouseSlow 7
+#define LAYER_MouseFast 8
+#define LAYER_MouseWarp 9
+#define LAYER_Gaming 10
+#define LAYER_Media 11
+#define LAYER_Function 12
+#define LAYER_SymbolLHold 13
+#define LAYER_SymbolLLock 14
+#define LAYER_SymbolRHold 15
+#define LAYER_SymbolRLock 16
+#define LAYER_NumHold 17
+#define LAYER_NumLock 18
+#define LAYER_NavHold 19
+#define LAYER_NavLock 20
+#define LAYER_MouseHold 21
+#define LAYER_MouseLock 22
+#define LAYER_FunctionHold 23
+#define LAYER_FunctionLock 24
 
 /* Layer lock colours (hue, saturation, brightness): full saturation at the lowest brightness, 2%. The two symbol layers are neighbours on the colour wheel. */
 #define LOCK_RED RGB_COLOR_HSB_VAL(0, 100, 2) /* SymbolL */
@@ -766,16 +766,15 @@
             >;
         };
 
-        // Gaming layer (nothing switches to it for now; back to Base: the right outer thumb, Space's key on Base): left half only, for playing with a mouse in the right hand. Esc Q W E R, Tab A S D F, Z X C V; 1–5 on the number row. Thumbs: Space (outer), Shift (middle), inner empty; Ctrl on the lower-row inner key.
-        // UNREACHABLE: Gaming: nothing switches to it (kept on purpose, for later)
-        layer_Gaming {
+        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand, kept to the four home columns and the thumbs. Index to pinky: { } | ^ / ( ) ; " / = ../ ./ z ~/. , and . are left out (Base has them one key below the home row); their keys type ../ and ./ as one key each. Changes from Getreuer: ^ on the empty pinky top key, # on the lower-row inner key (Tab on Base), $ on the middle thumb (Enter on Base; it's common in Nushell and Nix, and ($ and $$ were awkward on the ring finger), | on the ring top key in its place and = on the index's bottom key below ( (both are usually next to a space, so they're held by the thumb that isn't Space; they swapped with @ and ' on SymbolL), : on the home thumb (Space on Base). Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        layer_SymbolR {
             bindings = <
-  &none                  &kp N1                 &kp N2                 &kp N3                 &kp N4                 &kp N5                 &none                  &none                  &none                  &none                  &none                  &none
-  &none                  &kp ESC                &kp Q                  &kp W                  &kp E                  &kp R                  &none                  &none                  &none                  &none                  &none                  &none
-  &none                  &kp TAB                &kp A                  &kp S                  &kp D                  &kp F                  &none                  &none                  &none                  &none                  &none                  &none
-  &none                  &none                  &kp Z                  &kp X                  &kp C                  &kp V                  &none                  &none                  &none                  &none                  &none                  &none
-  &none                  &none                  &kp LCTRL              &none                  &none                  &none
-  &kp SPACE              &kp LSHFT              &none                  &none                  &none                  &to_base
+  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
+  &none       &none       &none       &none       &none       &none       &none       &kp LBRC    &kp RBRC    &kp PIPE    &kp CARET   &none
+  &lock_on LAYER_SymbolRLock LOCK_ORANGE  &kp LCTRL   &kp LALT    &kp LGUI    &kp LSHFT   &none       &none       &kp LPAR    &kp RPAR    &ns_semi    &kp DQT     &none
+  &none       &none       &none       &none       &none       &none       &none       &ns_equal   &dotdot_slash  &dot_slash  &z_home       &none
+  &none       &none       &none       &kp HASH    &none       &none
+  &trans      &none       &none       &none       &kp DLLR    &kp COLON
             >;
         };
 
@@ -788,6 +787,18 @@
   &none                  &none                  &none                  &none                  &mo LAYER_FunctionHold  &none                  &kp KP_DOT             &kp KP_N1              &kp KP_N2              &kp KP_N3              &ns_equal              &none
   &none                  &none                  &none                  &kp KP_N0              &none                  &none
   &trans                 &trans                 &none                  &trans                 &trans                 &trans
+            >;
+        };
+
+        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →), scroll directly below them (N ← M ↓ , ↑ . →; Shift + them: 3x faster), Homerow's click labels (F16, set as Homerow's shortcut in home-manager-config's programs/homerow.nix) above the index home key (U) and Homerow's scroll mode (F17) next to it (I), and a right click on the right home thumb (Space on Base) for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        layer_Nav {
+            bindings = <
+  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
+  &none       &none       &none       &none       &none       &none       &none       &kp F16     &kp F17     &none       &none       &none
+  &lock_on LAYER_NavLock LOCK_GREEN  &kp LCTRL   &kp LALT    &kp LGUI    &kp LSHFT   &none       &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   &none       &none
+  &none       &none       &none       &none       &none       &none       &nav_scroll_left  &nav_scroll_down  &nav_scroll_up  &nav_scroll_right  &none       &none
+  &none       &none       &trans      &none       &none       &none
+  &none       &none       &none       &none       &none       &mkp RCLK
             >;
         };
 
@@ -836,6 +847,19 @@
             >;
         };
 
+        // Gaming layer (nothing switches to it for now; back to Base: the right outer thumb, Space's key on Base): left half only, for playing with a mouse in the right hand. Esc Q W E R, Tab A S D F, Z X C V; 1–5 on the number row. Thumbs: Space (outer), Shift (middle), inner empty; Ctrl on the lower-row inner key.
+        // UNREACHABLE: Gaming: nothing switches to it (kept on purpose, for later)
+        layer_Gaming {
+            bindings = <
+  &none                  &kp N1                 &kp N2                 &kp N3                 &kp N4                 &kp N5                 &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &kp ESC                &kp Q                  &kp W                  &kp E                  &kp R                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &kp TAB                &kp A                  &kp S                  &kp D                  &kp F                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &none                  &kp Z                  &kp X                  &kp C                  &kp V                  &none                  &none                  &none                  &none                  &none                  &none
+  &none                  &none                  &kp LCTRL              &none                  &none                  &none
+  &kp SPACE              &kp LSHFT              &none                  &none                  &none                  &to_base
+            >;
+        };
+
         // Media layer (hold Tab, the right lower-row inner key): Miryoku's media layer (github.com/manna-harbour/miryoku/tree/master/docs/reference#media) mirrored onto the left hand, so it's held by the opposite thumb (Principle 11); with every pair reading left to decrease, right to increase. Home row, pinky to index: previous, volume down, volume up, next; dictation on the top row above the index home key (R on Base). Top row: screen brightness − / + on ring / middle. No backlight keys: the backlight is off at power-on (Go60 default) and stays off. Bottom row: output toggle (Shift: USB) on the inner index key, BT 0–3 index to pinky (double-tap: disconnect; Shift: select and clear), BT clear all on the left pinky corner (hard to reach on purpose: it unpairs everything). Left thumbs: play/pause (outer), mute (middle). Right: Shift Cmd Opt Ctrl on the home row for the Shift actions. Bootloader and reset on each half's outer column.
         layer_Media {
             bindings = <
@@ -845,72 +869,6 @@
   &bt BT_CLR_ALL  &bt_m_3     &bt_m_2     &bt_m_1     &bt_m_0     &out_m      &none       &none       &none       &none       &none       &none
   &none       &none       &none       &trans      &none       &none
   &kp C_PP    &kp C_MUTE  &none       &none       &none       &none
-            >;
-        };
-        // Flag layer (all transparent): turns on SymbolL through the conditional layers below.
-        layer_SymbolLHold {
-            bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
-        // Flag layer (all transparent): turns on Num through the conditional layers below.
-        layer_NumHold {
-            bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
-        // Flag layer (all transparent): turns on Mouse through the conditional layers below.
-        layer_MouseHold {
-            bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
-        // Flag layer: turns on SymbolL through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
-        layer_SymbolLLock {
-            bindings = <
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &lock_off LAYER_SymbolLLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
-            >;
-        };
-        // Flag layer: turns on Num through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
-        layer_NumLock {
-            bindings = <
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &lock_off LAYER_NumLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
-            >;
-        };
-        // Flag layer: turns on Mouse through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
-        layer_MouseLock {
-            bindings = <
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &lock_off LAYER_MouseLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
 
@@ -925,8 +883,9 @@
   &trans                   &trans                   &none                    &none                    &none                    &none
             >;
         };
-        // Flag layer (all transparent): turns on Function through the conditional layers below.
-        layer_FunctionHold {
+
+        // Flag layer (all transparent): turns on SymbolL through the conditional layers below.
+        layer_SymbolLHold {
             bindings = <
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
   &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
@@ -936,61 +895,19 @@
   &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
-        // Flag layer: turns on Function through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
-        layer_FunctionLock {
+
+        // Flag layer: turns on SymbolL through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
+        layer_SymbolLLock {
             bindings = <
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &lock_off LAYER_FunctionLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &lock_off LAYER_SymbolLLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
-        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →), scroll directly below them (N ← M ↓ , ↑ . →; Shift + them: 3x faster), Homerow's click labels (F16, set as Homerow's shortcut in home-manager-config's programs/homerow.nix) above the index home key (U) and Homerow's scroll mode (F17) next to it (I), and a right click on the right home thumb (Space on Base) for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
-        layer_Nav {
-            bindings = <
-  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
-  &none       &none       &none       &none       &none       &none       &none       &kp F16     &kp F17     &none       &none       &none
-  &lock_on LAYER_NavLock LOCK_GREEN  &kp LCTRL   &kp LALT    &kp LGUI    &kp LSHFT   &none       &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   &none       &none
-  &none       &none       &none       &none       &none       &none       &nav_scroll_left  &nav_scroll_down  &nav_scroll_up  &nav_scroll_right  &none       &none
-  &none       &none       &trans      &none       &none       &none
-  &none       &none       &none       &none       &none       &mkp RCLK
-            >;
-        };
-        // Flag layer (all transparent): turns on Nav through the conditional layers below.
-        layer_NavHold {
-            bindings = <
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-  &trans  &trans  &trans  &trans  &trans  &trans
-            >;
-        };
-        // Flag layer: turns on Nav through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
-        layer_NavLock {
-            bindings = <
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &lock_off LAYER_NavLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
-  &trans     &trans     &trans     &trans     &trans     &trans
-            >;
-        };
-        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand, kept to the four home columns and the thumbs. Index to pinky: { } | ^ / ( ) ; " / = ../ ./ z ~/. , and . are left out (Base has them one key below the home row); their keys type ../ and ./ as one key each. Changes from Getreuer: ^ on the empty pinky top key, # on the lower-row inner key (Tab on Base), $ on the middle thumb (Enter on Base; it's common in Nushell and Nix, and ($ and $$ were awkward on the ring finger), | on the ring top key in its place and = on the index's bottom key below ( (both are usually next to a space, so they're held by the thumb that isn't Space; they swapped with @ and ' on SymbolL), : on the home thumb (Space on Base). Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
-        layer_SymbolR {
-            bindings = <
-  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
-  &none       &none       &none       &none       &none       &none       &none       &kp LBRC    &kp RBRC    &kp PIPE    &kp CARET   &none
-  &lock_on LAYER_SymbolRLock LOCK_ORANGE  &kp LCTRL   &kp LALT    &kp LGUI    &kp LSHFT   &none       &none       &kp LPAR    &kp RPAR    &ns_semi    &kp DQT     &none
-  &none       &none       &none       &none       &none       &none       &none       &ns_equal   &dotdot_slash  &dot_slash  &z_home       &none
-  &none       &none       &none       &kp HASH    &none       &none
-  &trans      &none       &none       &none       &kp DLLR    &kp COLON
-            >;
-        };
+
         // Flag layer (all transparent): turns on SymbolR through the conditional layers below.
         layer_SymbolRHold {
             bindings = <
@@ -1002,12 +919,109 @@
   &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
+
         // Flag layer: turns on SymbolR through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
         layer_SymbolRLock {
             bindings = <
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &lock_off LAYER_SymbolRLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+            >;
+        };
+
+        // Flag layer (all transparent): turns on Num through the conditional layers below.
+        layer_NumHold {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        // Flag layer: turns on Num through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
+        layer_NumLock {
+            bindings = <
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &lock_off LAYER_NumLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+            >;
+        };
+
+        // Flag layer (all transparent): turns on Nav through the conditional layers below.
+        layer_NavHold {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        // Flag layer: turns on Nav through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
+        layer_NavLock {
+            bindings = <
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &lock_off LAYER_NavLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+            >;
+        };
+
+        // Flag layer (all transparent): turns on Mouse through the conditional layers below.
+        layer_MouseHold {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        // Flag layer: turns on Mouse through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
+        layer_MouseLock {
+            bindings = <
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &lock_off LAYER_MouseLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans
+            >;
+        };
+
+        // Flag layer (all transparent): turns on Function through the conditional layers below.
+        layer_FunctionHold {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        // Flag layer: turns on Function through the conditional layers below. Its only key is the unlock on the left outer home-row key, which also turns the lights off (lock_off).
+        layer_FunctionLock {
+            bindings = <
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
+  &lock_off LAYER_FunctionLock  &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans

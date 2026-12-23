@@ -21,6 +21,7 @@
 - Hyper is a one-shot on the left middle thumb's tap (hold: Num), so it works with any letter, left-hand ones included. Shortcuts that combine an F-key with a modifier get remapped in the apps rather than given room on the keyboard.
 - Every change to the layout or firmware settings updates `LAYOUT.md` in the same commit: the description of the affected layers, a numbered entry under "Changes from TailorKey, and why" with the reason, and any new source the user pointed to under "External references".
 - After changing `go60/go60.keymap` or `go60/go60.conf`, build the firmware (`nix build .#firmware`; on Linux add `--option sandbox false`, see the README) and run `kb draw` or `keymap parse`/`keymap draw`, so a wrong key position shows up in the drawing.
+- Layer order matters for KeyPeek's overlay colours: it colours layers 0–5 separately and every layer from 6 up the same. Keep SymbolL, SymbolR, Num, Nav and Mouse at 2–6 (Base 0, Prose 1). A new layer goes after them, and the KeyPeek settings in the home-manager module (PR #7: `visible_layers` and the `layer_color_*` values) must be updated whenever layer numbers change.
 
 ## Showing layers
 
