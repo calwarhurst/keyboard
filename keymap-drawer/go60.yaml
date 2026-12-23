@@ -56,7 +56,7 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Bksp, h: SymbolR, s: Del, type: text}
-  - {t: Launcher, h: Num, type: layer}
+  - {t: Sticky Hyper, h: Num, type: layer}
   - {type: none}
   - {type: none}
   - {t: Enter, h: Mouse, type: text}
@@ -320,14 +320,14 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: Scroll ←, type: mouse}
-  - {t: Scroll ↑, type: mouse}
   - {t: Scroll ↓, type: mouse}
+  - {t: Scroll ↑, type: mouse}
   - {t: Scroll →, type: mouse}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
   - {type: none}
   - {type: none}
   - {t: Lock, s: Mouse, type: layer}

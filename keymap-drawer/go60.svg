@@ -482,7 +482,9 @@ rect.key.punct { fill: #a9c1e8; }
 <g transform="translate(398, 319) rotate(30.0)" class="key layer keypos-55">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key layer"/>
-<text x="0" y="-4" class="key layer tap"><tspan style="font-size: 88%">Launcher</tspan></text>
+<text x="0" y="-4" class="key layer tap">
+<tspan x="0" dy="-0.9em">Sticky</tspan><tspan x="0" dy="1.2em">Hyper</tspan>
+</text>
 <a href="#Num">
 <text x="0" y="26" class="key layer hold layer-activator">Num</text>
 </a></g>
@@ -1682,49 +1684,49 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
-<g transform="translate(150, 105)" class="key mouse keypos-14">
+<g transform="translate(150, 105)" class="key none keypos-14">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+</g>
+<g transform="translate(210, 90)" class="key none keypos-15">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+</g>
+<g transform="translate(270, 99)" class="key none keypos-16">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+</g>
+<g transform="translate(330, 105)" class="key none keypos-17">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+</g>
+<g transform="translate(690, 105)" class="key mouse keypos-18">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
 <text x="0" y="-4" class="key mouse tap">
 <tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">←</tspan>
 </text>
 </g>
-<g transform="translate(210, 90)" class="key mouse keypos-15">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
-<text x="0" y="-4" class="key mouse tap">
-<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">↑</tspan>
-</text>
-</g>
-<g transform="translate(270, 99)" class="key mouse keypos-16">
+<g transform="translate(750, 99)" class="key mouse keypos-19">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
 <text x="0" y="-4" class="key mouse tap">
 <tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">↓</tspan>
 </text>
 </g>
-<g transform="translate(330, 105)" class="key mouse keypos-17">
+<g transform="translate(810, 90)" class="key mouse keypos-20">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
+<text x="0" y="-4" class="key mouse tap">
+<tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">↑</tspan>
+</text>
+</g>
+<g transform="translate(870, 105)" class="key mouse keypos-21">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key mouse side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key mouse"/>
 <text x="0" y="-4" class="key mouse tap">
 <tspan x="0" dy="-0.6em">Scroll</tspan><tspan x="0" dy="1.2em">→</tspan>
 </text>
-</g>
-<g transform="translate(690, 105)" class="key none keypos-18">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
-</g>
-<g transform="translate(750, 99)" class="key none keypos-19">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
-</g>
-<g transform="translate(810, 90)" class="key none keypos-20">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
-</g>
-<g transform="translate(870, 105)" class="key none keypos-21">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
 </g>
 <g transform="translate(930, 144)" class="key none keypos-22">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>

@@ -7,7 +7,7 @@ parse_config:
     "&thumb_v2_TKZ LAYER_NavHold ESC": {t: "Esc", h: "Nav", type: text}
     "&v_hyper 0 V": {t: "V", h: "Hyper"}
     "&lock_on LAYER_NavLock LOCK_GREEN": {t: "Lock", s: "Nav", type: layer}
-    "&thumb_v2_TKZ LAYER_NumHold LG(SPACE)": {t: "Launcher", h: "Num", type: layer}
+    "&hyper_num LAYER_NumHold 0": {t: "Sticky Hyper", h: "Num", type: layer}
     "&thumb_v2_TKZ LAYER_Media TAB": {t: "Tab", h: "Media", type: text}
     "&thumb_bspc LAYER_SymbolRHold 0": {t: "Bksp", s: "Del", h: "SymbolR", type: text}
     "&thumb_v2_TKZ LAYER_MouseHold RET": {t: "Enter", h: "Mouse", type: text}
