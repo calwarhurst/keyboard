@@ -63,17 +63,17 @@ Pascal Getreuer's v2 symbol layer, 3×5 per hand, split into two layers so each 
 
 ```
 SymbolL (hold Space):      SymbolR (hold Backspace):
-  ` < > - |                  { } $ ^
+  ` < > - |                  { } @ ^
   ! * / = &                  ( ) ; "
-  ~ + [ ] %                  (empty) ../ ./ '
-  thumbs: _ ? \              thumbs: # @ :
+  ~ + [ ] %                  ' ../ ./ (empty)
+  thumbs: _ ? \              thumbs: # $ :
 ```
 
 - SymbolL: left index on `=`. Left primary thumb keys, inside out: `_` (middle thumb), `?` (outer thumb), `\` (lower-row inner key). Shift Cmd Opt Ctrl on the right home row (J K L ;), held like normal modifiers.
-- SymbolR: right index on `(`. The right-hand symbols stay on the four home columns and the thumbs, so the inner index column is empty: Getreuer's ^ moved to the empty pinky top key, # to the lower-row inner key (Tab on Base) and @ to the middle thumb (Enter on Base). : is on the home thumb (Space on Base), so neither Space nor Enter shows through. Ctrl Opt Cmd Shift on the left home row (A S D F).
+- SymbolR: right index on `(`. The right-hand symbols stay on the four home columns and the thumbs, so the inner index column is empty: Getreuer's ^ moved to the empty pinky top key and # to the lower-row inner key (Tab on Base). $ is on the middle thumb (Enter on Base), because it's common in Nushell and Nix and `($` and `$$` were awkward on the ring finger; @ took its place on the ring top key. ' is below ( on the index's bottom key, because Nix's `''` strings were a pinky double tap. : is on the home thumb (Space on Base), so neither Space nor Enter shows through. Ctrl Opt Cmd Shift on the left home row (A S D F).
 - SymbolR has no , or .: Base has them one key below the home row. Its middle and ring bottom keys, where they were, type `../` and `./` (Nushell paths) as one key each.
 - Each has its own lock on the left outer home-row key.
-- What they're tuned for: Nix, Nushell (interactive: lots of `.` and `/`, with `./` and `../`), Markdown (repeated `#` for headings and three backticks for code blocks), Helix's normal-mode keys (`:` `/` `?` `*` `%` `<` `>` `[` `]` `;` `,` `|` `!` `"` `~` `` ` ``), then Python and F#. From your home-manager-config: Helix has language servers for Nix, Markdown, Python, F#, Typst, Nushell, YAML, TOML, JSON and Just, and your own files are mostly Nix, Nushell and Markdown.
+- What they're tuned for: Nix, Nushell (interactive: lots of `.` and `/`, with `./` and `../`), Markdown (repeated `#` for headings and three backticks for code blocks), Helix's normal-mode keys (`:` `/` `?` `*` `%` `<` `>` `[` `]` `;` `,` `|` `!` `"` `~` `` ` ``), common TUI keybindings (`?` for help or the command palette, `/` to search, `:` for commands, `q` to quit), then Python and F#. `?` also comes up a lot when prompting AI agents, so it stays on a primary thumb key. From your home-manager-config: Helix has language servers for Nix, Markdown, Python, F#, Typst, Nushell, YAML, TOML, JSON and Just, and your own files are mostly Nix, Nushell and Markdown.
 - Shift does nothing on the symbol keys: every shifted symbol has its own key, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `'` `\`) ignore Shift.
 
 ### Media
@@ -353,14 +353,12 @@ In order. PR numbers are in this repo.
 83. **Principle: build it yourself (#9).** Added Principle 14: building the layout yourself makes it easier to learn, because you remember why each key was placed where it is. Documentation only.
 84. **Comma leader noted, not implemented (#9).** Getreuer's comma leader (Super Leader) is in the Techniques table as a potential feature. You decided against it for now because comma-delimited alphanumeric data, where a comma is followed directly by a letter or digit, could set off sequences.
 85. **Symbol layer principles; ../ and ./ on SymbolR; no , or . on SymbolR (#9).** Added Principles 15–18 from Getreuer's symbol layer design principles (inward rolls for common bigrams, outward for rare ones, grouped bracket pairs, no double taps on the pinkies), and listed what the symbol layers are tuned for (Nix, Nushell, Markdown, Helix, then Python and F#). , and . left SymbolR because Base has them one key below the home row, and their keys now type `../` and `./` as one key each. Their mod-morphs (`ns_comma`, `ns_dot`) are labelled unused.
+86. **$ on a thumb, ' below ( on SymbolR; TUI keybindings (#9).** From the suggestions in 85: $ and @ swapped, so $ (common in Nushell and Nix, and in Nushell's `($`) is on the right middle thumb and @ on the ring top key; ' moved from the pinky's bottom key to the index's, below (, so Nix's `''` is no longer a pinky double tap. The symbol layers are now also tuned for common TUI keybindings, where `?` opens help or a command palette; with its use when prompting AI agents, that's why `?` keeps its thumb key instead of swapping with `` ` ``.
 
 ## Open questions
 
-- Symbol layer improvements, from Principles 15–18 and symbol counts in your own Nix, Nushell and Markdown files (not made yet):
-  - Swap `` ` `` (left pinky top) with `?` (left outer thumb). Three backticks open and close Markdown code blocks, so it's tapped three times on the pinky; `?` is rare in your files (67 against 883).
-  - Swap `$` (right ring top) with `@` (right middle thumb). `$` is about 6 times as common (755 against 115), `($` is Nushell's most common symbol pair (169) and is an outward roll up a row today, and `$$` would be on the thumb.
-  - Move `'` off the right pinky to the empty key below `(`. Nix's multi-line strings start and end with `''` (77 times), a double tap on the pinky. It splits the quotes up (`"` stays on the pinky home key, where `";` is an inward roll).
-  - Left as they are: `};` and `);` are outward rolls (219 together), but making them inward would mean swapping `(` `)` or `{` `}`, which breaks the bracket grouping (Principle 17). Pairs that cross the two layers, like `="` and `:/`, need a thumb change and can't be fixed without merging the layers back.
+- Symbol layer: `` ` `` is still on the left pinky's top key, where Markdown's three-backtick code blocks make it a pinky triple tap (against Principle 18). Swapping it with `?` on the left outer thumb was suggested and turned down: `?` is used often for TUI help and command palettes and when prompting AI agents, so it keeps its thumb key. Another spot for `` ` `` is still open.
+  - Also left as they are: `};` and `);` are outward rolls (219 together), but making them inward would mean swapping `(` `)` or `{` `}`, which breaks the bracket grouping (Principle 17). Pairs that cross the two layers, like `="` and `:/`, need a thumb change and can't be fixed without merging the layers back.
 - Which right-hand keys should Vicinae's left-hand Hyper shortcuts move to? Hyper + A (System Settings), D (Do Not Disturb), F (fullscreen), S (snippets) and V (clipboard history, which can't be typed now that V holds Hyper). Free right-hand keys: H O P U Y , . /
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
 
