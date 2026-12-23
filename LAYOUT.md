@@ -272,6 +272,7 @@ Derived from the changes below; new changes should follow them, or update them.
 19. **Symbols next to a space go on SymbolR.** SymbolL is held on Space, so a symbol typed right after a space means tapping Space and then holding it, which Space's quick-tap window (150 ms) can turn into a repeated Space; and a symbol followed by a space means letting go of Space and tapping it again with the same thumb. Symbols usually next to a space (`=`, `|`, `"`, `(`, `#`, `{`, `}`, `:`) go on SymbolR, held by the other thumb. SymbolR doesn't pass Space through (`:` keeps the right home thumb), so Space still needs the left thumb released first. (87)
 20. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 21. **Group by concept, but don't let a group own a layer.** Grouping keys by concept (numbers together, media together) makes a layout easier to learn. But don't limit a layer to one group of keycodes: doing that leads to filling its spare keys with keycodes nobody needs, and to overlooking prime spots for keys that are used often. (93)
+22. **Keep chords that are already memorized.** Shortcuts like Cmd + C or Cmd + Shift + 5 stay as chords through the home-row mods. Some layouts give such actions their own keys to save fingers, but I'd rather keep the muscle memory and spend the space on shortcuts I haven't memorized or that are awkward to press, where seeing the key in the drawing helps more. (98)
 
 ## Changes from TailorKey, and why
 
@@ -374,6 +375,7 @@ In order. PR numbers are in this repo.
 95. **Homerow scroll mode on Nav (#9).** I on Nav sends F17, Homerow's scroll-mode shortcut (set in home-manager-config), next to the click-labels key on U. Scroll mode's Tab switches between the scrollable panes in the active window, which Nav's scroll keys can't do; while it's on, Homerow's keys work on Base. Nav's scroll keys stay for everyday scrolling.
 96. **Drawing: long labels shrink to fit (#9).** Labels wider than 5 characters are drawn smaller so they stay inside the key (keymap-drawer's `shrink_wide_legends`, lowered from its default of 7). Before, 6- and 7-letter words like Scroll and Homerow spilled over the key edges. Drawing only; the keymap is unchanged.
 97. **Drawing: Function's keys labelled Fn (#9).** Num's key that holds Function (V) and Function's lock key are drawn as "Fn" instead of "Function", which only fit at a small size. Drawing only; the layer is still named Function in the keymap.
+98. **Principle 22: keep chords that are already memorized (#9).** Documentation only. It's why there are no dedicated undo, cut, copy, paste or screenshot keys.
 
 ## Open questions
 
