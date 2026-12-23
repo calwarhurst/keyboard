@@ -36,7 +36,7 @@ in
         default = {
           position = "Center"; # Center, Top, Bottom, Top Left, Top Right, Bottom Left or Bottom Right
           margin = 45; # "Distance from screen edge", in pixels; Center ignores it, it's kept for the other positions
-          size = 50; # "Key unit size", in pixels
+          size = 75; # "Key unit size", in pixels. The Go60 is 6.5 keys tall, so 75 makes the overlay about 490 px tall: half the height of a 982 px tall screen (14" MacBook Pro at its default scaling). For half of another screen: its height in points / 13.
           timeout = 0; # ms the overlay stays up after the layer is let go (KeyPeek's default 2000 shows Base for 2 s); 0 hides it at once
           activation_delay = 250; # ms a layer must be held before the overlay shows, so quick taps on a layer don't flash it
           visible_layers = "0xfffffe1f"; # Bitmask of layers that may show the overlay (bit i = layer i): every layer except Mouse (5) and MouseSlow, MouseFast and MouseWarp (6-8), so touching a touchpad (which turns on Mouse itself) shows nothing, while holding Enter (the MouseHold flag layer, 12, which turns Mouse on) or locking Mouse still shows it. Update it if go60.keymap's layer numbers change.
