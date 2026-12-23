@@ -41,7 +41,7 @@ layers:
   - Z
   - X
   - C
-  - {t: V, h: Hyper}
+  - V
   - B
   - N
   - M
@@ -324,10 +324,10 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Scroll ←, type: mouse}
-  - {t: Scroll ↓, type: mouse}
-  - {t: Scroll ↑, type: mouse}
-  - {t: Scroll →, type: mouse}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {t: Lock, s: Mouse, type: layer}
@@ -1178,10 +1178,10 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
+  - {t: Scroll ←, type: mouse}
+  - {t: Scroll ↓, type: mouse}
+  - {t: Scroll ↑, type: mouse}
+  - {t: Scroll →, type: mouse}
   - {type: none}
   - {type: none}
   - {t: Lock, s: Nav, type: layer}

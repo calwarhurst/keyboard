@@ -233,7 +233,7 @@
 
 // Left touchpad scroll speed: TailorKey sent its movement to scroll unscaled, which scrolls far too fast on macOS. Everything below is divided by about 16 (base 1/16, MouseSlow 1/40, MouseFast 3/32, MouseWarp 9/32, keeping TailorKey's order slow < base < fast < warp). Raise or lower the base 1 16 to tune it.
 &cirque_lh_listener {
-    input-processors = <&zip_xy_scaler 1 16>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_MouseHold 250>;
+    input-processors = <&zip_xy_scaler 1 16>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_Mouse 250>;
     layer_MouseSlow {
         layers = <LAYER_MouseSlow>;
         input-processors = <&zip_xy_scaler 1 40>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
@@ -250,7 +250,7 @@
 
 // Right touchpad pointer speed: TailorKey's MouseFast speed (4x) is the normal speed here. MouseSlow is TailorKey's old normal speed (1x), MouseFast is its old MouseWarp (6x) and MouseWarp is 12x.
 &cirque_rh_listener {
-    input-processors = <&zip_xy_scaler 4 1>, <&zip_temp_layer LAYER_MouseHold 250>;
+    input-processors = <&zip_xy_scaler 4 1>, <&zip_temp_layer LAYER_Mouse 250>;
     layer_MouseSlow {
         layers = <LAYER_MouseSlow>;
         input-processors = <&zip_xy_scaler 1 1>;
@@ -325,32 +325,9 @@
             bindings = <&kp BSPC>, <&kp DEL>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-
-        // V: tap V, hold Hyper (⌘⌃⌥⇧, each modifier pressed as its own key). Timing as the left index home-row mod (tap-preferred, 190 ms, not after typing within 100 ms), but without hold-trigger-key-positions, so Hyper + a left-hand letter (A S D F) works too. Use as &v_hyper 0 V.
-        v_hyper: v_hyper {
-            compatible = "zmk,behavior-hold-tap";
-            #binding-cells = <2>;
-            flavor = "tap-preferred";
-            tapping-term-ms = <190>;
-            quick-tap-ms = <300>;
-            require-prior-idle-ms = <100>;
-            bindings = <&hyper_held>, <&kp>;
-        };
     };
     macros {
-        // Held Hyper: presses each modifier as its own key. A modifier function such as &kp LG(LA(LC(LSHFT))) doesn't work: ZMK holds only the last modifier (Shift) as a real key and drops the others when the next key is pressed, so Hyper + J arrived as Shift + J.
-        hyper_held: hyper_held {
-            compatible = "zmk,behavior-macro";
-            #binding-cells = <0>;
-            wait-ms = <0>;
-            tap-ms = <0>;
-            bindings
-                = <&macro_press &kp LGUI &kp LALT &kp LCTRL &kp LSHFT>
-                , <&macro_pause_for_release>
-                , <&macro_release &kp LGUI &kp LALT &kp LCTRL &kp LSHFT>
-                ;
-        };
-        // One-shot Hyper: taps the four sticky modifiers, which stack (sticky keys ignore each other's modifiers), so the next key press gets all four; they let go after it, or after 1 s with no key. Four separate &sk keys because a modifier function such as &sk LG(LA(LC(LSHFT))) would keep only Shift as a real key (see hyper_held).
+        // One-shot Hyper: taps the four sticky modifiers, which stack (sticky keys ignore each other's modifiers), so the next key press gets all four; they let go after it, or after 1 s with no key. Four separate &sk keys because a modifier function such as &sk LG(LA(LC(LSHFT))) would keep only Shift as a real key: ZMK holds only the last modifier as a real key and drops the others when the next key is pressed.
         hyper_once: hyper_once {
             compatible = "zmk,behavior-macro";
             #binding-cells = <0>;
@@ -680,14 +657,14 @@
     keymap {
         compatible = "zmk,keymap";
 
-        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Each hand uses only these three: the innermost thumb key is uncomfortable to reach, so it's never mapped (a design choice). Left, inside out: inner thumb empty, one-shot Hyper on the middle thumb (hold: Num), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: SymbolR; Backspace is always here), Esc on the lower-row inner key (hold: Nav). Right: Space on the home thumb (hold: SymbolL), Enter on the middle thumb (hold: Mouse), Tab under M (hold: Media). Lower row: nothing else (arrows are on Nav). V: hold for Hyper. The launcher (Vicinae) is Cmd + Space: hold D and tap Space. The four corner keys are unused on every layer except Gaming's left side. No number row: digits are on Num (hold the left middle thumb) and their Shift symbols ! @ # $ % ^ & * ( ) on SymbolL and SymbolR. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
-        // Inner right thumb (was Right Option, then Hyper): empty. Hyper (⌘⌃⌥⇧) for app and window hotkeys is held on V (&v_hyper).
+        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Each hand uses only these three: the innermost thumb key is uncomfortable to reach, so it's never mapped (a design choice). Left, inside out: inner thumb empty, one-shot Hyper on the middle thumb (hold: Num), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: SymbolR; Backspace is always here), Esc on the lower-row inner key (hold: Nav). Right: Space on the home thumb (hold: SymbolL), Enter on the middle thumb (hold: Mouse), Tab under M (hold: Media). Lower row: nothing else (arrows are on Nav). The launcher (Vicinae) is Cmd + Space: hold D and tap Space. The four corner keys are unused on every layer except Gaming's left side. No number row: digits are on Num (hold the left middle thumb) and their Shift symbols ! @ # $ % ^ & * ( ) on SymbolL and SymbolR. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
+        // Inner right thumb (was Right Option, then Hyper): empty. Hyper (⌘⌃⌥⇧) for app and window hotkeys is a one-shot on the left middle thumb (&hyper_num).
         layer_HRM_macOS {
             bindings = <
   &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
   &kp EQUAL              &kp Q                  &kp W                  &kp E                  &kp R                  &kp T                  &kp Y                  &kp U                  &kp I                  &kp O                  &kp P                  &kp BSLH
   &kp MINUS              &HRM_left_pinky_v1_TKZ LCTRL A  &HRM_left_ring_v1_TKZ LALT S  &HRM_left_middy_v1_TKZ LGUI D  &HRM_left_index_v1_TKZ LSHFT F  &kp G                  &kp H                  &HRM_right_index_v1_TKZ RSHFT J  &HRM_right_middy_v1_TKZ RGUI K  &HRM_right_ring_v1_TKZ RALT L  &HRM_right_pinky_v1_TKZ RCTRL SEMI  &kp SQT
-  &none                  &kp Z                  &kp X                  &kp C                  &v_hyper 0 V           &kp B                  &kp N                  &kp M                  &kp COMMA              &kp DOT                &kp FSLH               &none
+  &none                  &kp Z                  &kp X                  &kp C                  &kp V                  &kp B                  &kp N                  &kp M                  &kp COMMA              &kp DOT                &kp FSLH               &none
   &none                  &none                  &thumb_v2_TKZ LAYER_NavHold ESC  &thumb_v2_TKZ LAYER_Media TAB  &none                  &none
   &thumb_bspc LAYER_SymbolRHold 0  &hyper_num LAYER_NumHold 0  &none                  &none                  &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolLHold SPACE
             >;
@@ -743,11 +720,11 @@
             >;
         };
 
-        // Mouse layer (hold Enter, or touch a touchpad): sticky Ctrl Opt Cmd Shift on A S D F where Base has its home-row mods; scroll on the right top row, directly above Nav's arrows (Y left, U down, I up, O right, like Vim's hjkl); Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb.
+        // Mouse layer (hold Enter, or touch a touchpad): sticky Ctrl Opt Cmd Shift on A S D F where Base has its home-row mods; Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb.
         layer_Mouse {
             bindings = <
   &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
-  &none       &none       &none       &none       &none       &none       &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &none       &none
+  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
   &lock_on LAYER_MouseLock LOCK_BLUE  &sk LCTRL   &sk LALT    &sk LGUI    &sk LSHFT   &none       &none       &none       &none       &none       &none       &none
   &none       &none       &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &none       &none       &none       &none       &none       &none       &none
   &none       &none       &none       &none       &none       &none
@@ -899,15 +876,15 @@
   &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
-        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →) and a right click on the right home thumb (Space on Base) for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →), scroll directly above them (Y ← U ↓ I ↑ O →), and a right click on the right home thumb (Space on Base) for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
         layer_Nav {
             bindings = <
-  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
-  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
-  &lock_on LAYER_NavLock LOCK_GREEN  &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &kp LEFT                 &kp DOWN                 &kp UP                   &kp RIGHT                &none                    &none
-  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
-  &none                    &none                    &trans                   &none                    &none                    &none
-  &none                    &none                    &none                    &none                    &none                    &mkp RCLK
+  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
+  &none       &none       &none       &none       &none       &none       &msc SCRL_LEFT  &msc SCRL_DOWN  &msc SCRL_UP  &msc SCRL_RIGHT  &none       &none
+  &lock_on LAYER_NavLock LOCK_GREEN  &kp LCTRL   &kp LALT    &kp LGUI    &kp LSHFT   &none       &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   &none       &none
+  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
+  &none       &none       &trans      &none       &none       &none
+  &none       &none       &none       &none       &none       &mkp RCLK
             >;
         };
         // Flag layer (all transparent): turns on Nav through the conditional layers below.

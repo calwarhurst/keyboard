@@ -5,7 +5,6 @@ parse_config:
     # UNUSED (to remove after testing): no key in the keymap has this binding
     "&magic LAYER_Media 0": "Media"
     "&thumb_v2_TKZ LAYER_NavHold ESC": {t: "Esc", h: "Nav", type: text}
-    "&v_hyper 0 V": {t: "V", h: "Hyper"}
     "&lock_on LAYER_NavLock LOCK_GREEN": {t: "Lock", s: "Nav", type: layer}
     "&hyper_num LAYER_NumHold 0": {t: "Sticky Hyper", h: "Num", type: layer}
     "&thumb_v2_TKZ LAYER_Media TAB": {t: "Tab", h: "Media", type: text}

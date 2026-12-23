@@ -55,9 +55,7 @@ Lock is the left outer home-row key, tapped while holding SymbolL, SymbolR, Num,
 - Empty: the number row and the four corner keys. They're empty on every layer except Gaming, and except Media's BT clear all on a pinky corner (the left one now that Media is mirrored), which you put there on purpose.
 - Left primary thumb keys, inside out: one-shot Hyper on the middle thumb (hold: Num), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: SymbolR; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Nav). Backspace is on the left home thumb on Base and every layer that passes through to it, Num included. The launcher (Vicinae) is opened with its usual shortcut, Cmd + Space: hold D (Cmd) and tap Space. The left inner thumb is empty. 
 - Right thumbs, inside out: empty inner thumb, Enter (hold: Mouse), Space (hold: SymbolL), and Tab on the lower-row inner key under M (hold: Media).
-- Hyper (⌘⌃⌥⇧, for app and window hotkeys), two ways:
-  - One-shot: tap the left middle thumb, then the letter. This works with any letter, left-hand ones included (Hyper + A, S, D, F, V), since nothing has to be held. It lets go after the next key, or after 1 s.
-  - Held: hold V and tap a right-hand letter. V's hold has the left index home-row mod's timing (tap-preferred, 190 ms, not within 100 ms of typing).
+- Hyper (⌘⌃⌥⇧, for app and window hotkeys): tap the left middle thumb, then the letter. It's a one-shot, so any letter works, left-hand ones included (Hyper + A, S, D, F, V). It lets go after the next key, or after 1 s. V is a plain V.
 
 ### SymbolL and SymbolR
 
@@ -118,7 +116,7 @@ thumbs:   Play/Pause (outer), Mute (middle)
 
 ### Function
 
-Hold Num (Backspace), then hold V, the key below the left index home key. The F-keys sit on the right hand over Num's numbers, each F-key on its digit, with F10–F12 down the pinky column right after F9, F6 and F3:
+Hold Num (left middle thumb), then hold V, the key below the left index home key. The F-keys sit on the right hand over Num's numbers, each F-key on its digit, with F10–F12 down the pinky column right after F9, F6 and F3:
 
 ```
           index  middle  ring  pinky
@@ -131,10 +129,11 @@ Num's Ctrl Opt Cmd Shift on A S D F show through, so Cmd + F5 and the like work.
 
 ### Nav
 
-Hold Esc (left lower-row inner key). A start: arrows only, for now.
+Hold Esc (left lower-row inner key).
 
 ```
 left home row:   Ctrl Opt Cmd Shift   (A S D F)
+right top row:   scroll ← ↓ ↑ →       (Y U I O, above the arrows)
 right home row:  ←  ↓  ↑  →           (H J K L, as in Vim)
 right home thumb: R click             (Space on Base)
 ```
@@ -148,7 +147,7 @@ The right click on the right home thumb opens the context menu. macOS has no con
 
 - The right touchpad moves the pointer; the left one scrolls (at 1/16 of TailorKey's speed). Touching either turns the Mouse layer on for 250 ms.
 - Sticky Ctrl Opt Cmd Shift on A S D F, where Base has its home-row mods.
-- Scroll on the right top row, directly above Nav's arrows: Y ←, U ↓, I ↑, O → (Vim's `hjkl` order, as on Nav). Holding Mouse from Enter and reaching up with the same hand goes against Principle 11; it doesn't apply when Mouse comes on from touching a touchpad.
+- No scroll keys: scroll is on Nav, above the arrows (the left touchpad scrolls too).
 - Slow, Warp and Fast on X C V.
 - Left click on the outer thumb, right click on the middle thumb.
 - No pointer-move keys, cut/copy/paste or back/forward.
@@ -204,7 +203,7 @@ Checked against Getreuer's [Home row mods are hard to use](https://getreuer.info
 | 🚫 | Auto Shift (hold a key for its shifted character) instead of Shift | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Removed | Nothing switched to the layer, so you had it removed (78) |
 | 🟡 | Mods in the same positions on every layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Num, Mouse and SymbolR have them on the left home row and Media and SymbolL on the right home row, in Base's order; Function shows Num's through | You asked for Mouse's to match Base, then moved them to the left hand (46, 47), and asked for them on Num (53) |
 | 🟡 | One-shot (Callum-style) mods on a layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Only Mouse's sticky Ctrl Opt Cmd Shift on the left home row | You asked for their Base positions, then the left hand (46, 47) |
-| 🟡 | One-shot Hyper and Meh (tap, then the letter) | TailorKey | One-shot Hyper on the left middle thumb; no Meh | You asked for tap-then-letter Hyper on the right inner thumb (1), then moved Hyper to a hold on Esc and emptied that thumb (35), then removed the M + Tab one-shot Hyper because Hyper was already on a thumb and the one-shot Meh because you don't use it (36), then moved Hyper's hold to V (54), then asked for a one-shot Hyper on the left middle thumb, for Hyper with left-hand letters (90) |
+| 🟡 | One-shot Hyper and Meh (tap, then the letter) | TailorKey | One-shot Hyper on the left middle thumb; no Meh | You asked for tap-then-letter Hyper on the right inner thumb (1), then moved Hyper to a hold on Esc and emptied that thumb (35), then removed the M + Tab one-shot Hyper because Hyper was already on a thumb and the one-shot Meh because you don't use it (36), then moved Hyper's hold to V (54), then asked for a one-shot Hyper on the left middle thumb, for Hyper with left-hand letters (90), and removed the V hold (91) |
 | ❌ | A dedicated Shift key besides the HRM, or mods on the thumbs | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | The thumb Shift went in change 5: the F and J HRMs already give Shift | |
 | ❌ | Home row layers (layer-taps on the home row) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Layers are held from thumb keys | |
 | ❌ | Bottom-row mods | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Mods stay on the home row | |
@@ -256,7 +255,7 @@ Derived from the changes below; new changes should follow them, or update them.
 9. **Comfortable defaults.** Fast actions shouldn't be twitchy: slow scrolling by default, dim red backlight at startup. (2, 10)
 10. **Drawings show what I think, not what the firmware calls it.** Label keys as I conceptualise them (⌘C, not Cmd+C or a clipboard icon), use icons where they're clearer than words (volume, media, brightness, operators), drop clutter (no "KP"), show what Shift does, gray out unmapped keys and colour groups of keys. (24, 26)
 11. **Hold with one hand, reach up with the other.** Inspired by Miryoku, where a layer's thumb key is on the opposite hand from the layer's keys: while a thumb holds a layer, avoid tapping keys above the home row on the same hand, because reaching up while that thumb is pressed in strains the hand. Do it only when it can't be avoided. Every held layer follows it now: Symbol is split into SymbolL and SymbolR, each held by the opposite thumb, and Media is mirrored onto the left hand and held from the right Tab key. The bootloader keys on each half's outer column are the exception, being rarely used. (65, 69)
-12. **Chords stay flat.** A chord (keys held together, including layer and modifier holds) shouldn't span more than 3 rows, and if it uses more than one of the four fingers (index, middle, ring, pinky; the thumb doesn't count), those fingers are all on the same row. Counted per hand, with the thumb keys (the thumb row and the lower-row inner key) as one row for the 3-row limit: a thumb hold plus home-row modifiers plus a home-row key is fine, and a thumb hold plus one finger on any row is fine. How the two V holds keep to it: shortcuts that combine an F-key with a modifier get remapped in the apps, so Function (held on V) never needs Num's modifiers; and Hyper on V is only used with right-hand letters, so it never needs a second left-hand finger; Hyper with a left-hand letter uses the one-shot Hyper instead. (67, 68, 90)
+12. **Chords stay flat.** A chord (keys held together, including layer and modifier holds) shouldn't span more than 3 rows, and if it uses more than one of the four fingers (index, middle, ring, pinky; the thumb doesn't count), those fingers are all on the same row. Counted per hand, with the thumb keys (the thumb row and the lower-row inner key) as one row for the 3-row limit: a thumb hold plus home-row modifiers plus a home-row key is fine, and a thumb hold plus one finger on any row is fine. How Function on V keeps to it: shortcuts that combine an F-key with a modifier get remapped in the apps, so Function (held on V) never needs Num's modifiers. (67, 68)
 13. **No same-finger vertical combos.** Some layouts put combos on two vertically adjacent keys pressed together with one finger (for example a key and the one below it). I'm not a fan: pressing two keys at once with one finger doubles the force needed. None are used here; the only combo, Caps Word, is both outer thumbs. (73)
 14. **Build it yourself.** Shaping the layout myself, one decision at a time, makes it easier to learn than adopting a finished one: I remember why each key is where it is, and the reason brings the position back. That's also why every change below records its reason. (83)
 15. **Inward rolls for common programming bigrams.** From [Getreuer's symbol layer design principles](https://getreuer.info/posts/keyboards/symbol-layer/index.html#design-principles): the symbol pairs and triples most common in the languages I use most (Nix, Nushell, Markdown, Helix; see SymbolL and SymbolR) should be inward rolls, typed on one hand moving from the pinky toward the index finger. (85)
@@ -360,6 +359,7 @@ In order. PR numbers are in this repo.
 88. **Keylogger idea noted (#9).** Added a Possible future improvements section: measure symbol frequency with a keylogger and put the most frequent symbols on the easiest keys. Documentation only.
 89. **No symbol counts from files (#9).** Symbol frequencies counted from code files were dropped as a basis, and their figures removed from this file: most code is AI-generated now, so the symbols in it weren't typed, whether in these repos or in general. The layout stays as it is; the reasons that remain come from the languages' syntax (Nushell's `($` and pipes, Nix's `''` strings and `x = y`, Markdown's code blocks). Collecting actual usage data, with a keylogger, is the priority (Possible future improvements).
 90. **Review of #9: starting point, one-shot Hyper, scroll above Nav, three thumb keys (#9).** From your review comments: the Starting point note now says TailorKey was only the starting point and the layout has moved toward smaller layouts like Miryoku. The left middle thumb's tap is a one-shot Hyper instead of the launcher (it still holds Num), so Hyper works with left-hand letters such as Vicinae's Hyper + A, D, F, S and V; the launcher is opened with Cmd + Space (hold D, tap Space). Mouse's scroll keys moved from the left top row to the right top row, directly above Nav's arrows (Y ← U ↓ I ↑ O →); this goes against Principle 11 when Mouse is held from Enter. Using only three thumb keys per hand is now a design choice, not a trial: the innermost one is uncomfortable to reach. And the keymap's "generated by the Go60 layout editor" header went, since the file is now written by hand and by AI, not by the editor.
+91. **No Hyper on V; scroll on Nav; touchpads turn on Mouse directly (#9).** The V hold for Hyper went, since the one-shot Hyper on the left middle thumb covers every letter; V is a plain V. The scroll keys moved from Mouse's right top row to Nav's (Y ← U ↓ I ↑ O →, directly above the arrows), where nothing was mapped, so they're held with the other hand (Esc) and Principle 11 holds again. The touchpads now turn on the Mouse layer itself instead of the MouseHold flag layer, so KeyPeek can tell a touch from holding Enter and show the overlay only for the hold (see the KeyPeek settings in the home-manager module, PR #7).
 
 ## Open questions
 
