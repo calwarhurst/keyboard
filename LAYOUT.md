@@ -46,7 +46,7 @@ Lock is the left outer home-row key, tapped while holding SymbolL, SymbolR, Num,
 
 **Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys are left empty for now (see Principle 2). A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
 
-**Layer lock:** while holding SymbolL, SymbolR, Num, Mouse, Function or Nav, tap the left outer home-row key to keep the layer on. Tap it again to unlock.
+**Layer lock:** while holding SymbolL, SymbolR, Num, Mouse, Function or Nav, tap the left outer home-row key to keep the layer on. The whole board lights up (dim red) while a layer is locked. Tap the key again to unlock, which turns the lights off.
 
 ### Base
 
@@ -153,7 +153,7 @@ Drawn in `keymap-drawer/combos.svg`.
 
 | Keys | Result |
 |---|---|
-| Backspace + Space (both home thumbs) | Caps Lock |
+| Backspace + Space (both home thumbs) | Caps Word: capitals until the end of the word |
 
 ### Drawing colours
 
@@ -161,7 +161,8 @@ Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on SymbolL) and ever
 
 ### Firmware settings
 
-- Backlight starts solid red, full saturation, minimum brightness (2%), off at power-on. A lighting state saved on the keyboard overrides this until settings are reset.
+- Backlight: solid red, full saturation, minimum brightness (2%), off at power-on. It's only used as the layer lock indicator: locking a layer turns it on, unlocking (or Media's Base key) turns it off. There are no other lighting keys. A lighting state saved on the keyboard can bring it back on at power-on (for example after switching off with a layer locked); lock and unlock any layer to clear it.
+- Per-key lighting: the Go60's firmware (MoErgo's ZMK) can only light the whole board, so the lock indicator lights everything. **Change this** when per-key or per-layer lighting becomes available in the firmware, or on a different board that supports it: light only the inner index home keys (G and H) while a layer is locked.
 - ZMK Studio and KeyPeek's live layer overlay are enabled on the left half.
 
 ## Techniques
@@ -189,7 +190,7 @@ Checked against Getreuer's [Home row mods are hard to use](https://getreuer.info
 | ❌ | Mods apply on key down while undecided, so Shift + click has no lag (QMK's Speculative Hold, ZMK's `hold-while-undecided`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Not set | Offered, not decided yet |
 | ❌ | A hold released with no other key types the letter (Retro Tapping, `retro-tap`; Sunaku's "Shift forgiveness" with `hold-while-undecided`) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Sunaku](https://sunaku.github.io/home-row-mods.html) | Not set; Getreuer doesn't recommend it with timeless-style HRMs | |
 | ❌ | Cancel a mod pressed together with a key on the same hand (Sunaku's bilateral enforcement) | [Sunaku](https://sunaku.github.io/home-row-mods.html) | TailorKey's Standard variant leaves it out | Compared when you asked about Sunaku; no change asked for |
-| ❌ | Caps Word: capitals until the end of the word | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | `&caps_word` isn't used; Caps Lock is Backspace + Space | |
+| ✅ | Caps Word: capitals until the end of the word | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Backspace + Space (both home thumbs) | You asked for it in place of Caps Lock (75) |
 | ❌ | Sentence capitalisation (Sentence Case, or a ". + one-shot Shift" macro) | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Not here; Sentence Case is a QMK module | |
 | ❌ | Comma-Media: comma then a letter capitalises it, double comma is Caps Word, hold comma is Caps Lock | [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Not here | |
 | ⏸️ | A gaming layer without HRMs, since HRMs add input lag | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Gaming exists | You removed its toggle for now and asked to keep the layer for later (37) |
@@ -213,7 +214,7 @@ From the [Hands Down home page](https://sites.google.com/alanreiser.com/handsdow
 |---|---|---|---|
 | ❌ | A Hands Down alpha layout (Neu is the recommended one) instead of QWERTY | Base is TailorKey's QWERTY | |
 | ❌ | A letter on the thumb opposite Space (T, R, N, H or E in the "thumbs up" variants) | The thumbs hold layers and editing keys | |
-| ❌ | Combos for shortcuts (cut, copy, paste, select all, quit, find and more) in their QWERTY spots | Caps Lock is the only combo | You removed the F-key, Ctrl-Tab and Cmd-Tab combos (36), and the cut/copy/paste keys on Num (42) and Mouse (46) |
+| ❌ | Combos for shortcuts (cut, copy, paste, select all, quit, find and more) in their QWERTY spots | Caps Word is the only combo | You removed the F-key, Ctrl-Tab and Cmd-Tab combos (36), and the cut/copy/paste keys on Num (42) and Mouse (46) |
 | ❌ | Diacritic combos placed around the letters they change | Not here | |
 | ❌ | H-digraph combos (TH CH WH SH GH PH) | Not here | |
 | ❌ | Pronoun combos (I'll, you'll, we'll …), which respect Shift and Caps Lock | Not here | |
@@ -249,7 +250,7 @@ Derived from the changes below; new changes should follow them, or update them.
 10. **Drawings show what I think, not what the firmware calls it.** Label keys as I conceptualise them (⌘C, not Cmd+C or a clipboard icon), use icons where they're clearer than words (volume, media, brightness, operators), drop clutter (no "KP"), show what Shift does, gray out unmapped keys and colour groups of keys. (24, 26)
 11. **Hold with one hand, reach up with the other.** Inspired by Miryoku, where a layer's thumb key is on the opposite hand from the layer's keys: while a thumb holds a layer, avoid tapping keys above the home row on the same hand, because reaching up while that thumb is pressed in strains the hand. Do it only when it can't be avoided. Every held layer follows it now: Symbol is split into SymbolL and SymbolR, each held by the opposite thumb, and Media is mirrored onto the left hand and held from the right Tab key. The bootloader keys on each half's outer column are the exception, being rarely used. (65, 69)
 12. **Chords stay flat.** A chord (keys held together, including layer and modifier holds) shouldn't span more than 3 rows, and if it uses more than one of the four fingers (index, middle, ring, pinky; the thumb doesn't count), those fingers are all on the same row. Counted per hand, with the thumb keys (the thumb row and the lower-row inner key) as one row for the 3-row limit: a thumb hold plus home-row modifiers plus a home-row key is fine, and a thumb hold plus one finger on any row is fine. How the two V holds keep to it: shortcuts that combine an F-key with a modifier get remapped in the apps, so Function (held on V) never needs Num's modifiers; and Hyper shortcuts always use a right-hand key for the app, so Hyper on V never needs a second left-hand finger. (67, 68)
-13. **No same-finger vertical combos.** Some layouts put combos on two vertically adjacent keys pressed together with one finger (for example a key and the one below it). I'm not a fan: pressing two keys at once with one finger doubles the force needed. None are used here; the only combo, Caps Lock, is both outer thumbs. (73)
+13. **No same-finger vertical combos.** Some layouts put combos on two vertically adjacent keys pressed together with one finger (for example a key and the one below it). I'm not a fan: pressing two keys at once with one finger doubles the force needed. None are used here; the only combo, Caps Word, is both outer thumbs. (73)
 14. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 
 ## Changes from TailorKey, and why
@@ -330,6 +331,8 @@ In order. PR numbers are in this repo.
 72. **: on SymbolR's home thumb (#9).** : moved from the index's bottom key to the right home thumb (Space on Base), which leaves that bottom key empty and Space no longer showing through on SymbolR.
 73. **Principle: no same-finger vertical combos (#9).** Added Principle 13: no combos on two vertically adjacent keys pressed with the same finger, because they double the force needed to press. Documentation only; the keymap has none.
 74. **Backlight keys removed (#9).** Media's backlight on/off, − and + keys went: they aren't needed for touch typing. The backlight is off at power-on, so it stays off, unless a lighting state saved on the keyboard turns it on (then reset the keyboard's settings).
+75. **Caps Word instead of Caps Lock (#9).** Backspace + Space now turns on Caps Word (ZMK's `&caps_word`): letters are capitals until a key that isn't a letter, digit, _, Backspace or Delete, such as Space or -. That covers constants like MAX_SIZE without having to switch Caps Lock off again. There's no Caps Lock key any more.
+76. **Layer lock lights (#9).** Locking a layer turns the whole board's lights on and unlocking turns them off (`lock_on` / `lock_off` macros: the lock toggle plus RGB on or off; Media's Base key turns them off too). You wanted only the inner index home keys (G and H) lit, but the Go60's firmware can only light the whole board; the Firmware settings section notes to change it if per-key lighting becomes possible.
 
 ## Open questions
 

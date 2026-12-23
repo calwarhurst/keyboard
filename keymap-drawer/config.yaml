@@ -5,7 +5,7 @@ parse_config:
     "&magic LAYER_Media 0": "Media"
     "&thumb_v2_TKZ LAYER_NavHold ESC": {t: "Esc", h: "Nav", type: text}
     "&v_hyper 0 V": {t: "V", h: "Hyper"}
-    "&tog LAYER_NavLock": {t: "Lock", s: "Nav", type: layer}
+    "&lock_on LAYER_NavLock": {t: "Lock", s: "Nav", type: layer}
     "&thumb_v2_TKZ LAYER_NumHold LG(SPACE)": {t: "Launcher", h: "Num", type: layer}
     "&thumb_v2_TKZ LAYER_Media TAB": {t: "Tab", h: "Media", type: text}
     "&thumb_bspc LAYER_SymbolRHold 0": {t: "Bksp", s: "Del", h: "SymbolR", type: text}
@@ -13,17 +13,17 @@ parse_config:
     "&space_v3_TKZ LAYER_SymbolLHold SPACE": {t: "Space", h: "SymbolL", type: text}
     # Prose layer: Space that capitalizes the next sentence (Sentence Case)
     "&space_sentence LAYER_SymbolLHold 0": {t: "Space Aa", h: "SymbolL", type: text}
-    "&tog LAYER_SymbolLLock": {t: "Lock", s: "SymbolL", type: layer}
-    "&tog LAYER_SymbolRLock": {t: "Lock", s: "SymbolR", type: layer}
-    "&tog LAYER_NumLock": {t: "Lock", s: "Num", type: layer}
+    "&lock_on LAYER_SymbolLLock": {t: "Lock", s: "SymbolL", type: layer}
+    "&lock_on LAYER_SymbolRLock": {t: "Lock", s: "SymbolR", type: layer}
+    "&lock_on LAYER_NumLock": {t: "Lock", s: "Num", type: layer}
     # Mouse layer: sticky (one-shot) modifiers, coloured as modifiers
     "&sk LCTRL": {t: "Sticky Ctrl", type: mod}
     "&sk LALT": {t: "Sticky Opt", type: mod}
     "&sk LGUI": {t: "Sticky Cmd", type: mod}
     "&sk LSHFT": {t: "Sticky Shift", type: mod}
-    "&tog LAYER_FunctionLock": {t: "Lock", s: "Function", type: layer}
+    "&lock_on LAYER_FunctionLock": {t: "Lock", s: "Function", type: layer}
     "&mo LAYER_FunctionHold": {t: "Function", type: layer}
-    "&tog LAYER_MouseLock": {t: "Lock", s: "Mouse", type: layer}
+    "&lock_on LAYER_MouseLock": {t: "Lock", s: "Mouse", type: layer}
     "&bspc_del": {t: "Bksp", s: "Del", type: text}
     # Symbol layer keys that ignore Shift: no Shift label
     "&ns_grave": "`"
@@ -127,7 +127,8 @@ parse_config:
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
     "&HRM_right_pinky_v1_TKZ RCTRL SEMI": {t: ";", s: ":", h: "Ctrl", type: sym}
     "&to LAYER_Prose": {t: "Prose", type: layer}
-    "&to LAYER_HRM_macOS": {t: "Base", type: layer}
+    "&to_base": {t: "Base", type: layer}
+    "&caps_word": "Caps Word"
     "&mo LAYER_MouseSlow": {t: "Slow speed", type: mouse}
     "&mo LAYER_MouseFast": {t: "Fast speed", type: mouse}
     "&mo LAYER_MouseWarp": {t: "Warp speed", type: mouse}
