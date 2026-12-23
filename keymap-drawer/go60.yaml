@@ -1179,7 +1179,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: Homerow, type: nav}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -1202,10 +1202,10 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Scroll ←, type: mouse}
-  - {t: Scroll ↓, type: mouse}
-  - {t: Scroll ↑, type: mouse}
-  - {t: Scroll →, type: mouse}
+  - {t: Scroll ←, s: ⇧ fast, type: mouse}
+  - {t: Scroll ↓, s: ⇧ fast, type: mouse}
+  - {t: Scroll ↑, s: ⇧ fast, type: mouse}
+  - {t: Scroll →, s: ⇧ fast, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}

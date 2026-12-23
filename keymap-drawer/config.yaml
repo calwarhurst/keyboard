@@ -85,10 +85,18 @@ parse_config:
     "&mmv MOVE_LEFT": {t: "Mouse ←", type: mouse}
     # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mmv MOVE_RIGHT": {t: "Mouse →", type: mouse}
+    # UNUSED (to remove after testing): these four &msc SCRL entries; Nav uses &nav_scroll_*
     "&msc SCRL_UP": {t: "Scroll ↑", type: mouse}
     "&msc SCRL_DOWN": {t: "Scroll ↓", type: mouse}
     "&msc SCRL_LEFT": {t: "Scroll ←", type: mouse}
     "&msc SCRL_RIGHT": {t: "Scroll →", type: mouse}
+    # Nav's scroll keys: Shift + them scrolls 3x faster
+    "&nav_scroll_up": {t: "Scroll ↑", s: "⇧ fast", type: mouse}
+    "&nav_scroll_down": {t: "Scroll ↓", s: "⇧ fast", type: mouse}
+    "&nav_scroll_left": {t: "Scroll ←", s: "⇧ fast", type: mouse}
+    "&nav_scroll_right": {t: "Scroll →", s: "⇧ fast", type: mouse}
+    # Homerow (homerow.app): show the click labels (its default shortcut, Cmd + Shift + Space)
+    "&kp LG(LS(SPACE))": {t: "Homerow", type: nav}
     # Keys with no mapping, drawn gray
     "&none": {t: "", type: none}
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
