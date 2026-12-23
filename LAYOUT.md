@@ -38,7 +38,7 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 | Media | Hold Tab (right lower-row inner key) | Let go |
 | Gaming | No way in for now | Right outer thumb (Space's key on Base) |
 
-Lock is the left outer home-row key, tapped while holding SymbolL, SymbolR, Num, Mouse, Function or Nav. Media's Base key (left lower-row inner key) only helps from Base: every locked layer covers Tab, so tap Lock again instead.
+Lock is the left outer home-row key, tapped while holding SymbolL, SymbolR, Num, Mouse, Function or Nav.
 
 **Thumb keys:** each hand has four: the three keys of the thumb row plus the lower-row inner key next to them, which is the 4th thumb key counting from the inner end (Esc on the left, Tab on the right on Base). It is pressed with the thumb, so it counts as a thumb key everywhere: in layouts, in the drawings' colours and in these notes.
 
@@ -84,7 +84,7 @@ top:      (empty)   Bright −  Bright +  (empty)  (empty)
 home:     Prev      Vol −     Vol +     Next     Dictation
 bottom:   BT 3      BT 2      BT 1      BT 0     USB/BT
 corner:   BT clear all (left pinky corner)
-thumbs:   Play/Pause (outer), Mute (middle), Base (lower-row inner key, Esc on Base)
+thumbs:   Play/Pause (outer), Mute (middle)
 ```
 
 - Prev, Vol −, Vol +, Next run left to right, as in Miryoku; screen brightness sits above the volume keys, the same way round.
@@ -164,7 +164,7 @@ Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on SymbolL) and ever
 
 ### Firmware settings
 
-- Backlight: full saturation, minimum brightness (2%), off at power-on. It's only used as the layer lock indicator, in a colour per layer: SymbolL red, SymbolR orange, Num yellow, Nav green, Mouse blue, Function purple (`LOCK_*` in the keymap). Locking a layer turns it on in that colour, unlocking (or Media's Base key) turns it off. There are no other lighting keys. A lighting state saved on the keyboard can bring it back on at power-on (for example after switching off with a layer locked); lock and unlock any layer to clear it.
+- Backlight: full saturation, minimum brightness (2%), off at power-on. It's only used as the layer lock indicator, in a colour per layer: SymbolL red, SymbolR orange, Num yellow, Nav green, Mouse blue, Function purple (`LOCK_*` in the keymap). Locking a layer turns it on in that colour, unlocking turns it off. There are no other lighting keys. A lighting state saved on the keyboard can bring it back on at power-on (for example after switching off with a layer locked); lock and unlock any layer to clear it.
 - Per-key lighting: the Go60's firmware (MoErgo's ZMK) can only light the whole board, so the lock indicator lights everything. **Change this** when per-key or per-layer lighting becomes available in the firmware, or on a different board that supports it: light only the inner index home keys (G and H) while a layer is locked.
 - ZMK Studio and KeyPeek's live layer overlay are enabled on the left half.
 
@@ -245,7 +245,7 @@ Derived from the changes below; new changes should follow them, or update them.
    - **For now, never use the inner thumb keys.** I'm trying a three-thumb-key layout (outer thumb, middle thumb, lower-row inner key on each hand) to see if it works, so nothing goes on the inner thumbs on any layer until I say otherwise. (42)
 3. **Remove what isn't used.** Delete keys, layers and features I don't use rather than keep them just in case: the Cursor layer, lighting effects, hue and saturation keys, Home and End, Gaming's right half. (4, 10, 14, 18, 19)
 4. **One place for each thing.** Don't duplicate a key on the same layer or across Base without a reason: Tab only on the thumb, one 0 on Num and Enter only on its thumb, and Shift doesn't reach symbols that already have their own key on the symbol layers. (13, 21, 25)
-5. **One way to do each thing.** Locking a layer is always the same key (left outer home-row key while holding the layer); returning to Base is always Media + the same key. (16)
+5. **One way to do each thing.** Locking a layer is always the same key (left outer home-row key while holding the layer); returning to Base from a locked layer is always that same key again. (16, 82)
 6. **Group by concept, mirror what I know.** Related keys sit together and follow familiar patterns: media mirrors the arrow keys, Bluetooth keys are together on one row, F-keys sit over the numbers, navigation and editing on the left of Num with the numbers on the right. (8, 12, 15)
 7. **Follow proven designs.** Borrow from established layouts (TailorKey, Getreuer's symbol layer, Miryoku's media layer, Sunaku's home-row mods) instead of inventing, and note the source. (7, 15)
 8. **macOS first.** Use macOS conventions (Cmd + arrows instead of Home/End, Cmd + Space for the launcher) until Windows or NixOS support is worth the work.
@@ -341,6 +341,7 @@ In order. PR numbers are in this repo.
 79. **Right click on Nav (#9).** A context-menu key went on Nav's ; (right pinky home), next to the arrows. macOS has no context-menu key, so it's a mouse right click, which opens the menu at the mouse pointer.
 80. **Nav's right click on the right home thumb (#9).** Moved from ; to the right home thumb (Space on Base), for now.
 81. **Unused code labelled (#9).** Everything in the config that nothing uses is marked `UNUSED (to remove after testing)` (keymap and keymap-drawer config), and Prose and Gaming are marked `UNREACHABLE`. Nothing was removed yet: you're testing the build first.
+82. **Media's Base key removed (#9).** It could only be reached from Base (and Prose, which nothing switches to): every locked layer covers Tab, so Media can't be held from one. The lock key already unlocks, so the Base key did nothing useful. Gaming keeps its own way back to Base.
 
 ## Open questions
 

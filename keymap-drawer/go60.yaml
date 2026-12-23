@@ -600,7 +600,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Base, type: layer}
+  - {type: none}
   - {t: ▽, type: trans}
   - {type: none}
   - {type: none}
