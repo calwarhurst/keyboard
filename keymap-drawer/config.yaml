@@ -270,6 +270,8 @@ parse_config:
       left_ctrl+left_alt+left_gui+left_shift: "Hyper"
       left_ctrl+left_alt+left_shift: "Meh"
 draw_config:
+  # Labels wider than 5 characters are drawn smaller so they fit inside the key (keymap-drawer shrinks them to 5 / width of the font size, down to 60%); its default, 7, let 6- and 7-letter words like Scroll and Homerow spill over the edges
+  shrink_wide_legends: 5
   # Screen brightness icons drawn like a MacBook's F1 / F2 keys: the same sun, small (down) and large (up)
   glyphs:
     # Microphone, for the dictation key
