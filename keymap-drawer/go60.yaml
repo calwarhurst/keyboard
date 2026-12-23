@@ -624,10 +624,10 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Boot-loader, type: system}
-  - {t: $$kbd_up$$, type: media}
-  - {t: $$bright_up$$, type: media}
-  - {t: $$bright_dn$$, type: media}
   - {t: $$kbd_dn$$, type: media}
+  - {t: $$bright_dn$$, type: media}
+  - {t: $$bright_up$$, type: media}
+  - {t: $$kbd_up$$, type: media}
   - {t: Light on/off, type: media}
   - {type: none}
   - {type: none}
@@ -636,10 +636,10 @@ layers:
   - {type: none}
   - {t: Boot-loader, type: system}
   - {t: Reset, type: system}
-  - {t: '$$mdi:skip-next$$', type: media}
-  - {t: '$$mdi:volume-plus$$', type: media}
-  - {t: '$$mdi:volume-minus$$', type: media}
   - {t: '$$mdi:skip-previous$$', type: media}
+  - {t: '$$mdi:volume-minus$$', type: media}
+  - {t: '$$mdi:volume-plus$$', type: media}
+  - {t: '$$mdi:skip-next$$', type: media}
   - {t: $$mic$$, type: media}
   - {type: none}
   - {t: Shift, type: mod}

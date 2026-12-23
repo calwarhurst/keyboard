@@ -3218,22 +3218,22 @@ rect.key.punct { fill: #a9c1e8; }
 <g transform="translate(90, 144)" class="key media keypos-13">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#kbd_up" xlink:href="#kbd_up" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph kbd_up"/>
+<use href="#kbd_dn" xlink:href="#kbd_dn" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph kbd_dn"/>
 </g>
 <g transform="translate(150, 105)" class="key media keypos-14">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#bright_up" xlink:href="#bright_up" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph bright_up"/>
+<use href="#bright_dn" xlink:href="#bright_dn" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph bright_dn"/>
 </g>
 <g transform="translate(210, 90)" class="key media keypos-15">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#bright_dn" xlink:href="#bright_dn" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph bright_dn"/>
+<use href="#bright_up" xlink:href="#bright_up" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph bright_up"/>
 </g>
 <g transform="translate(270, 99)" class="key media keypos-16">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#kbd_dn" xlink:href="#kbd_dn" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph kbd_dn"/>
+<use href="#kbd_up" xlink:href="#kbd_up" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph kbd_up"/>
 </g>
 <g transform="translate(330, 105)" class="key media keypos-17">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
@@ -3277,22 +3277,22 @@ rect.key.punct { fill: #a9c1e8; }
 <g transform="translate(90, 204)" class="key media keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#mdi:skip-next" xlink:href="#mdi:skip-next" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:skip-next"/>
+<use href="#mdi:skip-previous" xlink:href="#mdi:skip-previous" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:skip-previous"/>
 </g>
 <g transform="translate(150, 165)" class="key media keypos-26">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#mdi:volume-plus" xlink:href="#mdi:volume-plus" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:volume-plus"/>
+<use href="#mdi:volume-minus" xlink:href="#mdi:volume-minus" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:volume-minus"/>
 </g>
 <g transform="translate(210, 150)" class="key media keypos-27">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#mdi:volume-minus" xlink:href="#mdi:volume-minus" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:volume-minus"/>
+<use href="#mdi:volume-plus" xlink:href="#mdi:volume-plus" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:volume-plus"/>
 </g>
 <g transform="translate(270, 159)" class="key media keypos-28">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key media"/>
-<use href="#mdi:skip-previous" xlink:href="#mdi:skip-previous" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:skip-previous"/>
+<use href="#mdi:skip-next" xlink:href="#mdi:skip-next" x="-13" y="-17" height="26" width="26.0" class="key media tap glyph mdi:skip-next"/>
 </g>
 <g transform="translate(330, 165)" class="key media keypos-29">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key media side"/>

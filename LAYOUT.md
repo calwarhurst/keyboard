@@ -76,18 +76,18 @@ SymbolL (hold Space):      SymbolR (hold Backspace):
 
 ### Media
 
-[Miryoku's media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media), mirrored onto the left hand and held from Tab, so each key keeps its finger. Shift (right home row) gives a key's second action.
+[Miryoku's media layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference#media), mirrored onto the left hand and held from Tab. Volume, playback, screen brightness and backlight all go left to decrease (or go back) and right to increase (or go forward). Shift (right home row) gives a key's second action.
 
 ```
           pinky     ring      middle    index   inner
-top:      Light +   Bright +  Bright −  Light −  Light on/off
-home:     Next      Vol +     Vol −     Prev     Dictation
+top:      Light −   Bright −  Bright +  Light +  Light on/off
+home:     Prev      Vol −     Vol +     Next     Dictation
 bottom:   BT 3      BT 2      BT 1      BT 0     USB/BT
 corner:   BT clear all (left pinky corner)
 thumbs:   Play/Pause (outer), Mute (middle), Base (lower-row inner key, Esc on Base)
 ```
 
-- Prev, Vol −, Vol +, Next run index to pinky, as in Miryoku (← ↓ ↑ → by finger).
+- Prev, Vol −, Vol +, Next run left to right, as in Miryoku; the top row matches, with the backlight on the outer pair (like Prev / Next) and screen brightness on the inner pair (like the volume keys).
 - BT 0–3: tap selects the profile, double-tap disconnects it, Shift + tap selects and clears it. USB/BT toggles the output; Shift + it forces USB.
 - Dictation taps Right Cmd twice: set macOS's dictation shortcut to "Press Right Command Key Twice" (System Settings → Keyboard → Dictation → Shortcut). Base's left Cmd (D) never triggers it, but the right-hand Cmd keys (K on Base, and the Cmd on SymbolL and Media) are Right Cmd, so tapping one twice on its own would too.
 - BT clear all is on the left pinky corner, at the end of the Bluetooth row: it unpairs every device, so a hard-to-reach key guards against pressing it by accident.
@@ -324,6 +324,7 @@ In order. PR numbers are in this repo.
 68. **Function and Hyper keep Principle 12 by convention (#9).** Shortcuts that combine an F-key with a modifier will be remapped in the apps, so Function on V is used without Num's modifiers. Hyper shortcuts always use a right-hand key for the app, so Hyper on V never needs a second left-hand finger. Vicinae still has Hyper + A, D, F, S and V, which need moving to right-hand keys in home-manager-config.
 69. **Symbol split; Num on the launcher; Media mirrored onto Tab (#9).** Symbol became SymbolL (Getreuer's left half on the left hand, held by Space) and SymbolR (his right half on the right hand, held by Backspace), each with modifiers on the other hand and its own lock, so every symbol is typed with the hand opposite the held thumb (Principle 11). Num moved from Backspace to the launcher key (left middle thumb). Media moved from the launcher to Tab and was mirrored onto the left hand, every key keeping its finger; BT clear all moved to the left pinky corner and Base to the left lower-row inner key.
 70. **SymbolR off the inner index column (#9).** You asked for the right-hand symbols to stay on the home columns or the thumbs. Getreuer's inner-index-column symbols moved: ^ to the empty pinky top key, # to the lower-row inner key and @ to the middle thumb, so Enter no longer shows through on SymbolR.
+71. **Media reads left to right (#9).** Mirroring Media onto the left hand had reversed it (Next, Vol +, Vol −, Prev from pinky to index). Now every pair goes left to decrease or go back, right to increase or go forward: Prev, Vol −, Vol +, Next on the home row and Light −, Bright −, Bright +, Light + on the top row.
 
 ## Open questions
 
