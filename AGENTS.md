@@ -25,6 +25,7 @@
 ## Showing layers
 
 - When the user asks to see the layers, send one image per layer (not one tall image with every layer stacked), each drawn with `keymap draw --keys-only -s <Layer>` and the repo's `keymap-drawer/config.yaml`. Include every layer in the keymap that has keys of its own, including ones nothing switches to yet (say which those are); skip the all-transparent flag layers and the Mouse speed layers.
+- Every time you draw layers, look at the images before sending them and check that every label fits inside its key: no text spilling past a key's edge or overlapping a neighbouring key or legend. The user has asked for this to be fixed several times. If a label doesn't fit, fix it before sending: shorten the label in `keymap-drawer/config.yaml`, or adjust `draw_config` (for example `shrink_wide_legends`, now 5). Check this for new or renamed keys too, not just the layer that changed.
 
 ## Nix
 
