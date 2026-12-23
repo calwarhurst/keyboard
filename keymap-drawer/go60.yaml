@@ -52,15 +52,15 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Esc, h: Nav, type: text}
-  - {t: Tab, type: text}
+  - {t: Tab, h: Media, type: text}
   - {type: none}
   - {type: none}
-  - {t: Bksp, h: Num, s: Del, type: text}
-  - {t: Launcher, h: Media, type: layer}
+  - {t: Bksp, h: SymbolR, s: Del, type: text}
+  - {t: Launcher, h: Num, type: layer}
   - {type: none}
   - {type: none}
   - {t: Enter, h: Mouse, type: text}
-  - {t: Space, h: Symbol, type: text}
+  - {t: Space, h: SymbolL, type: text}
   Prose:
   - {type: none}
   - {type: none}
@@ -121,7 +121,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - {t: Space Aa, h: Symbol, type: text}
+  - {t: Space Aa, h: SymbolL, type: text}
   Autoshift:
   - {type: none}
   - {type: none}
@@ -183,7 +183,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  Symbol:
+  SymbolL:
   - {type: none}
   - {type: none}
   - {type: none}
@@ -202,23 +202,23 @@ layers:
   - {t: '>', type: cmp}
   - {t: '-', type: arith}
   - '|'
-  - ^
-  - {t: '{', type: bracket}
-  - {t: '}', type: bracket}
-  - $
   - {type: none}
   - {type: none}
-  - {t: Lock, s: Symbol, type: layer}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: Lock, s: SymbolL, type: layer}
   - {t: '!', type: cmp}
   - {t: '*', type: arith}
   - {t: /, type: arith}
   - {t: '=', type: cmp}
   - '&'
-  - '#'
-  - {t: (, type: bracket}
-  - {t: ), type: bracket}
-  - ;
-  - '"'
+  - {type: none}
+  - {t: Shift, type: mod}
+  - {t: Cmd, type: mod}
+  - {t: Opt, type: mod}
+  - {t: Ctrl, type: mod}
   - {type: none}
   - {type: none}
   - '~'
@@ -226,11 +226,11 @@ layers:
   - {t: '[', type: bracket}
   - {t: ']', type: bracket}
   - '%'
-  - '@'
-  - ':'
-  - {t: ',', type: punct}
-  - {t: ., type: punct}
-  - ''''
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -241,7 +241,7 @@ layers:
   - '?'
   - _
   - {type: none}
-  - {t: ▽, type: trans}
+  - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   Gaming:
@@ -361,7 +361,7 @@ layers:
   - {type: none}
   - {type: none}
   - {t: ▽, type: trans}
-  - {type: none}
+  - {t: ▽, type: trans}
   - {type: none}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -624,54 +624,54 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Boot-loader, type: system}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {t: Light on/off, type: media}
-  - {t: $$kbd_dn$$, type: media}
-  - {t: $$bright_dn$$, type: media}
-  - {t: $$bright_up$$, type: media}
   - {t: $$kbd_up$$, type: media}
+  - {t: $$bright_up$$, type: media}
+  - {t: $$bright_dn$$, type: media}
+  - {t: $$kbd_dn$$, type: media}
+  - {t: Light on/off, type: media}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: Boot-loader, type: system}
   - {t: Reset, type: system}
-  - {t: Ctrl, type: mod}
-  - {t: Opt, type: mod}
-  - {t: Cmd, type: mod}
-  - {t: Shift, type: mod}
-  - {type: none}
-  - {t: $$mic$$, type: media}
-  - {t: '$$mdi:skip-previous$$', type: media}
-  - {t: '$$mdi:volume-minus$$', type: media}
-  - {t: '$$mdi:volume-plus$$', type: media}
   - {t: '$$mdi:skip-next$$', type: media}
+  - {t: '$$mdi:volume-plus$$', type: media}
+  - {t: '$$mdi:volume-minus$$', type: media}
+  - {t: '$$mdi:skip-previous$$', type: media}
+  - {t: $$mic$$, type: media}
+  - {type: none}
+  - {t: Shift, type: mod}
+  - {t: Cmd, type: mod}
+  - {t: Opt, type: mod}
+  - {t: Ctrl, type: mod}
   - {t: Reset, type: system}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {t: USB/BT, s: USB, type: system}
-  - {t: BT 0, s: clear, type: system}
-  - {t: BT 1, s: clear, type: system}
-  - {t: BT 2, s: clear, type: system}
-  - {t: BT 3, s: clear, type: system}
   - {t: BT clear all, type: system}
+  - {t: BT 3, s: clear, type: system}
+  - {t: BT 2, s: clear, type: system}
+  - {t: BT 1, s: clear, type: system}
+  - {t: BT 0, s: clear, type: system}
+  - {t: USB/BT, s: USB, type: system}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
   - {t: Base, type: layer}
-  - {type: none}
-  - {type: none}
-  - {type: none}
   - {t: ▽, type: trans}
   - {type: none}
   - {type: none}
-  - {t: '$$mdi:volume-off$$', type: media}
   - {t: '$$mdi:play-pause$$', type: media}
-  SymbolHold:
+  - {t: '$$mdi:volume-off$$', type: media}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  SymbolLHold:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -854,7 +854,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  SymbolLock:
+  SymbolLLock:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1093,7 +1093,7 @@ layers:
   - {type: none}
   - {type: none}
   - {t: ▽, type: trans}
-  - {type: none}
+  - {t: ▽, type: trans}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -1343,6 +1343,189 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   NavLock:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  SymbolR:
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - ^
+  - {t: '{', type: bracket}
+  - {t: '}', type: bracket}
+  - $
+  - {type: none}
+  - {type: none}
+  - {t: Lock, s: SymbolR, type: layer}
+  - {t: Ctrl, type: mod}
+  - {t: Opt, type: mod}
+  - {t: Cmd, type: mod}
+  - {t: Shift, type: mod}
+  - {type: none}
+  - '#'
+  - {t: (, type: bracket}
+  - {t: ), type: bracket}
+  - ;
+  - '"'
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - '@'
+  - ':'
+  - {t: ',', type: punct}
+  - {t: ., type: punct}
+  - ''''
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: ▽, type: trans}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  SymbolRHold:
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  SymbolRLock:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
