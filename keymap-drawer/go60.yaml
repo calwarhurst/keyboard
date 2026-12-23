@@ -52,7 +52,7 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Esc, h: Nav, type: text}
-  - {t: Tab, h: Function, type: text}
+  - {t: Tab, type: text}
   - {type: none}
   - {type: none}
   - {t: Bksp, h: Num, s: Del, type: text}
@@ -325,8 +325,8 @@ layers:
   - {type: none}
   - {type: none}
   - {t: '$$mdi:division$$', type: arith}
-  - {t: '7', type: num}
-  - {t: '8', type: num}
+  - {t: '7', s: (, type: num}
+  - {t: '8', s: ), type: num}
   - {t: '9', type: num}
   - {t: '$$mdi:minus$$', type: arith}
   - {type: none}
@@ -337,8 +337,8 @@ layers:
   - {t: Shift, type: mod}
   - {type: none}
   - {t: '$$mdi:multiplication$$', type: arith}
-  - {t: '4', s: (, type: num}
-  - {t: '5', s: ), type: num}
+  - {t: '4', type: num}
+  - {t: '5', type: num}
   - {t: '6', type: num}
   - {t: '$$mdi:plus$$', type: arith}
   - {type: none}
@@ -346,7 +346,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: Function, type: layer}
   - {type: none}
   - {t: ., type: arith}
   - {t: '1', type: num}
@@ -1052,17 +1052,22 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
+  - {type: none}
   - {t: F7, type: fn}
   - {t: F8, type: fn}
   - {t: F9, type: fn}
   - {t: F10, type: fn}
   - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
   - {t: Lock, s: Function, type: layer}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {t: ▽, type: trans}
+  - {type: none}
   - {type: none}
   - {t: F4, type: fn}
   - {t: F5, type: fn}
@@ -1073,7 +1078,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: ▽, type: trans}
   - {type: none}
   - {type: none}
   - {t: F1, type: fn}
@@ -1087,12 +1092,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
-  - {type: none}
   - {t: ▽, type: trans}
-  - {type: none}
-  - {type: none}
-  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}

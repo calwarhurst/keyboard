@@ -13,7 +13,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Base (`HRM_macOS`) | Default | QWERTY with home-row mods |
 | Symbol | Hold Space | Programming symbols (Getreuer's v2 layout) |
 | Num | Hold Backspace (left home thumb) | Number pad on the right hand; modifiers on the left |
-| Function | Hold Tab (right lower-row inner key) | F1–F12 on the left hand |
+| Function | Hold Num, then V | F1–F12 on the right hand, over Num's numbers |
 | Nav | Hold Esc (left lower-row inner key) | Vim-style arrows on the right hand; modifiers on the left |
 | Mouse | Hold Enter, or touch either touchpad | Clicks, scroll and pointer speed |
 | Media | Hold the launcher key (left middle thumb) | Media keys, Bluetooth, lighting, layer switching, reset and bootloader |
@@ -29,7 +29,7 @@ Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed
 |---|---|---|
 | Symbol | Hold Space (right outer thumb) | Let go. If locked: tap Lock again |
 | Num | Hold Backspace (left home thumb) | Let go. If locked: tap Lock again |
-| Function | Hold Tab (right lower-row inner key) | Let go. If locked: tap Lock again |
+| Function | Hold Backspace (Num), then V | Let go. If locked: tap Lock again |
 | Nav | Hold Esc (left lower-row inner key) | Let go. If locked: tap Lock again |
 | Mouse | Hold Enter (right middle thumb), or touch a touchpad (on for 250 ms after the last touch) | Let go / stop touching. If locked: tap Lock again |
 | MouseSlow/Fast/Warp | Hold a home-row key while on Mouse | Let go |
@@ -51,7 +51,7 @@ Lock is the left outer home-row key, tapped while holding Symbol, Num, Mouse, Fu
 - Home-row mods, same on both hands from the outside in: Ctrl, Opt, Cmd, Shift (A S D F and ; L K J).
 - No number row: digits are on Num (hold Backspace), and their Shift symbols ! @ # $ % ^ & * ( ) are on Symbol. Left outer column: `=` (top row) and `-` (home row). Right outer column: `\` and `'`. Lower row: only Esc and Tab, the thumbs' lower-row inner keys; the arrows are on Nav. No Home or End: Cmd + ← / → does that on macOS.
 - Empty: the number row and the four corner keys. They're empty on every layer except Gaming, and except Media's BT clear all on the right pinky corner, which you put there on purpose.
-- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Media), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Num; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Nav). Backspace is on the left home thumb on Base and every layer that passes through to it, Num included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M (hold: Function).
+- Left primary thumb keys, inside out: launcher on the middle thumb (hold: Media), Backspace on the outer thumb, the home thumb (Shift + Backspace = Delete; hold: Num; tap then hold repeats Backspace), Esc on the lower-row inner key (hold: Nav). Backspace is on the left home thumb on Base and every layer that passes through to it, Num included. The launcher key sends Cmd + Space, which opens Vicinae. The left inner thumb is empty. Tab is on the right lower row, under M.
 - Right thumbs, inside out: empty inner thumb, Enter (hold: Mouse), Space (hold: Symbol).
 - Hyper (⌘⌃⌥⇧, for app and window hotkeys): hold V and tap the letter. V's hold has the left index home-row mod's timing (tap-preferred, 190 ms, not within 100 ms of typing), but any key can follow it, so Hyper + A S D F work too. Hyper + V can't be typed any more.
 
@@ -100,22 +100,23 @@ thumbs:   (inner empty), Mute, Play/Pause, Base (lower-row key under M)
 ```
 
 - 0 is under 1, on the lower-row inner key under M (a thumb key, Tab's key on Base). . is left of 1, on N's key (inner index column). = has no Shift action, as on the Symbol layer.
-- Shift + 4 gives ( and Shift + 5 gives ), so a whole calculation can be typed in the launcher's calculator with Num locked (Shift is the left home row's F on Num).
+- Shift + 7 gives ( and Shift + 8 gives ), so a whole calculation can be typed in the launcher's calculator with Num locked (Shift is the left home row's F on Num). Not on 4 and 5, so Cmd + Shift + 4 and 5 (macOS screenshots) still work.
+- Hold V (below F) for Function.
 - ÷ and × are on Y and H (the inner index column), above . on N. Enter and Space show through from Base on the right middle and outer thumbs.
 - Left hand: Ctrl Opt Cmd Shift on A S D F, in Base's home-row-mod order, held like normal modifiers (for Cmd + 1, Shift + arrows over numbers and the like). Otherwise empty, apart from the lock key and the held Backspace thumb.
 
 ### Function
 
-Hold Tab (right lower-row inner key). The F-keys sit on the left hand: a 3×3 grid in reading order on the ring, middle and index fingers (as in [Miryoku's function layer](https://github.com/manna-harbour/miryoku/tree/master/docs/reference)), with F10–F12 down the inner index column right after it:
+Hold Num (Backspace), then hold V, the key below the left index home key. The F-keys sit on the right hand over Num's numbers, each F-key on its digit, with F10–F12 down the pinky column right after F9, F6 and F3:
 
 ```
-          pinky  ring  middle  index  inner
-top:      —      F7    F8      F9     F10
-home:     —      F4    F5      F6     F11
-bottom:   —      F1    F2      F3     F12
+          index  middle  ring  pinky
+top:      F7     F8      F9    F10
+home:     F4     F5      F6    F11
+bottom:   F1     F2      F3    F12
 ```
 
-Lock on the left outer home-row key; everything else is empty.
+Num's Ctrl Opt Cmd Shift on A S D F show through, so Cmd + F5 and the like work. Lock on the left outer home-row key; everything else is empty.
 
 ### Nav
 
@@ -311,6 +312,7 @@ In order. PR numbers are in this repo.
 63. **Number row and corner pinky keys empty everywhere (#9).** The number row and the bottom corner pinky keys are now empty (gray in the drawings) on every layer except Gaming: Prose no longer passes them through, and Autoshift lost its number row. Kept on purpose: Media's BT clear all on the right pinky corner (Principle 2's exception).
 64. **Gaming: 1–5 back on the number row; no GamingNum (#9).** The GamingNum layer and its pinky hold (left of Z) went, and 1–5 are back on Gaming's number row for now. The drawing shows them without their Shift symbols.
 65. **Principle: hold with one hand, reach up with the other (#9).** Added Principle 11, from Miryoku: a thumb hold shouldn't be combined with taps above the home row on the same hand, if avoidable. Documentation only; Symbol's right top row breaks it and is an open question.
+66. **Function from Num + V; ( ) on 7 and 8; Tab plain (#9).** Function moved from holding Tab to holding V while on Num, with the F-keys on the right hand over Num's numbers (F1 on 1 and so on) and F10–F12 on the pinky column after F9, F6, F3. That follows Principle 11: the left hand holds both keys and the right hand taps. Tab is a plain Tab now. Shift + ( ) moved from Num's 4 and 5 to 7 and 8, because Shift + 4 and 5 broke Cmd + Shift + 4 and 5, the macOS screenshot shortcuts.
 
 ## Open questions
 

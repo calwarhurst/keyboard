@@ -186,7 +186,7 @@ rect.key.mouse { fill: #e7f2b8; }
 /* Combo diagrams (combos.svg): the keys pressed together */
 rect.key.held { fill: #ef7f8c; }
 /* The thumb key held to reach each layer, drawn the same on every layer (transparent ▽, in the combo diagrams' held colour); keep this list in step with the keymap */
-g.layer-Symbol g.keypos-59 rect.key, g.layer-Num g.keypos-54 rect.key, g.layer-Function g.keypos-51 rect.key, g.layer-Nav g.keypos-50 rect.key, g.layer-Mouse g.keypos-58 rect.key, g.layer-Media g.keypos-55 rect.key { fill: #ef7f8c; }
+g.layer-Symbol g.keypos-59 rect.key, g.layer-Num g.keypos-54 rect.key, g.layer-Function g.keypos-54 rect.key, g.layer-Function g.keypos-40 rect.key, g.layer-Nav g.keypos-50 rect.key, g.layer-Mouse g.keypos-58 rect.key, g.layer-Media g.keypos-55 rect.key { fill: #ef7f8c; }
 /* Keys with a shifted legend: move the shifted and tap legends down together so the pair sits in the middle of the keycap top (keymap-drawer pins the shifted legend to the top edge); two-line legends already fill the key and stay put */
 g.key:has(text.shifted):not(:has(text.tap tspan)) text.shifted,
 g.key:has(text.shifted):not(:has(text.tap tspan)) text.tap { transform: translateY(6px); }

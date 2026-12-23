@@ -693,7 +693,7 @@
     keymap {
         compatible = "zmk,keymap";
 
-        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Inner thumbs are unused for now, to try a three-thumb-key layout. Left, inside out: inner thumb empty, launcher (Cmd + Space, Vicinae; hold: Media), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: Num; Backspace is always here), Esc on the lower-row inner key (hold: Nav). Lower row: Tab under M (hold: Function); nothing else (arrows are on Nav). V: hold for Hyper. The four corner keys are unused on every layer except Gaming's left side. No number row: digits are on Num (hold Backspace) and their Shift symbols ! @ # $ % ^ & * ( ) on Symbol. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
+        // Primary thumb keys: on each hand, the three outer keys of the thumb row (outer thumb, middle thumb, and the lower-row inner key) are the easiest to reach, so a layer whose lower-row inner key is free and inner thumb is used shifts its thumb keys one key outward. Inner thumbs are unused for now, to try a three-thumb-key layout. Left, inside out: inner thumb empty, launcher (Cmd + Space, Vicinae; hold: Media), Backspace on the outer thumb, the home thumb (Shift + it: Delete; hold: Num; Backspace is always here), Esc on the lower-row inner key (hold: Nav). Lower row: Tab under M; nothing else (arrows are on Nav). V: hold for Hyper. The four corner keys are unused on every layer except Gaming's left side. No number row: digits are on Num (hold Backspace) and their Shift symbols ! @ # $ % ^ & * ( ) on Symbol. Left pinky outer column: = on the top row (where TailorKey had Tab, now on the thumb) and - on the home row.
         // Inner right thumb (was Right Option, then Hyper): empty. Hyper (⌘⌃⌥⇧) for app and window hotkeys is held on V (&v_hyper).
         layer_HRM_macOS {
             bindings = <
@@ -701,7 +701,7 @@
   &kp EQUAL              &kp Q                  &kp W                  &kp E                  &kp R                  &kp T                  &kp Y                  &kp U                  &kp I                  &kp O                  &kp P                  &kp BSLH
   &kp MINUS              &HRM_left_pinky_v1_TKZ LCTRL A  &HRM_left_ring_v1_TKZ LALT S  &HRM_left_middy_v1_TKZ LGUI D  &HRM_left_index_v1_TKZ LSHFT F  &kp G                  &kp H                  &HRM_right_index_v1_TKZ RSHFT J  &HRM_right_middy_v1_TKZ RGUI K  &HRM_right_ring_v1_TKZ RALT L  &HRM_right_pinky_v1_TKZ RCTRL SEMI  &kp SQT
   &none                  &kp Z                  &kp X                  &kp C                  &v_hyper 0 V           &kp B                  &kp N                  &kp M                  &kp COMMA              &kp DOT                &kp FSLH               &none
-  &none                  &none                  &thumb_v2_TKZ LAYER_NavHold ESC  &thumb_v2_TKZ LAYER_FunctionHold TAB  &none                  &none
+  &none                  &none                  &thumb_v2_TKZ LAYER_NavHold ESC  &kp TAB                &none                  &none
   &thumb_bspc LAYER_NumHold 0  &thumb_v2_TKZ LAYER_Media LG(SPACE)  &none                  &none                  &thumb_v2_TKZ LAYER_MouseHold RET  &space_v3_TKZ LAYER_SymbolHold SPACE
             >;
         };
@@ -753,13 +753,13 @@
             >;
         };
 
-        // Num layer (hold Backspace, the left home thumb): right hand, 7 8 9 / 4 5 6 / 1 2 3 on the index, middle and ring columns (4 5 6 on J K L, the home position) with − + = on the pinky column (= next to 3); Shift + 4 and Shift + 5 give ( and ); ÷ × on Y and H (inner index column) above . on N's key; 0 under 1 (on the lower-row inner key under M, a thumb key). Enter and Space show through from Base on the right middle and outer thumbs. Left hand: Ctrl Opt Cmd Shift on A S D F (Base's home-row-mod order, held like normal modifiers), the lock key and the held Backspace thumb.
+        // Num layer (hold Backspace, the left home thumb): right hand, 7 8 9 / 4 5 6 / 1 2 3 on the index, middle and ring columns (4 5 6 on J K L, the home position) with − + = on the pinky column (= next to 3); Shift + 7 and Shift + 8 give ( and ); hold V (below the left index home key) for Function; ÷ × on Y and H (inner index column) above . on N's key; 0 under 1 (on the lower-row inner key under M, a thumb key). Enter and Space show through from Base on the right middle and outer thumbs. Left hand: Ctrl Opt Cmd Shift on A S D F (Base's home-row-mod order, held like normal modifiers), the lock key and the held Backspace thumb.
         layer_Num {
             bindings = <
   &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none                  &none
-  &none                  &none                  &none                  &none                  &none                  &none                  &kp KP_SLASH           &kp KP_N7              &kp KP_N8              &kp KP_N9              &kp KP_MINUS           &none
-  &tog LAYER_NumLock     &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &kp KP_MULTIPLY        &num_4_lpar            &num_5_rpar            &kp KP_N6              &kp KP_PLUS            &none
-  &none                  &none                  &none                  &none                  &none                  &none                  &kp KP_DOT             &kp KP_N1              &kp KP_N2              &kp KP_N3              &ns_equal              &none
+  &none                  &none                  &none                  &none                  &none                  &none                  &kp KP_SLASH           &num_7_lpar            &num_8_rpar            &kp KP_N9              &kp KP_MINUS           &none
+  &tog LAYER_NumLock     &kp LCTRL              &kp LALT               &kp LGUI               &kp LSHFT              &none                  &kp KP_MULTIPLY        &kp KP_N4              &kp KP_N5              &kp KP_N6              &kp KP_PLUS            &none
+  &none                  &none                  &none                  &none                  &mo LAYER_FunctionHold  &none                  &kp KP_DOT             &kp KP_N1              &kp KP_N2              &kp KP_N3              &ns_equal              &none
   &none                  &none                  &none                  &kp KP_N0              &none                  &none
   &trans                 &none                  &none                  &trans                 &trans                 &trans
             >;
@@ -888,15 +888,15 @@
             >;
         };
 
-        // Function layer (hold Tab, the right lower-row inner key): F-keys on the left hand, a 3×3 grid in reading order, F7 F8 F9 / F4 F5 F6 / F1 F2 F3, on the ring, middle and index fingers, with F10 F11 F12 down the inner index column (T G B on Base). The pinky column is empty. Lock on the left outer home-row key, as on every lockable layer.
+        // Function layer (hold Num, then V, the key below the left index home key): F-keys on the right hand over Num's numbers, F7 F8 F9 / F4 F5 F6 / F1 F2 F3 on the index, middle and ring fingers (each F-key on its digit), with F10 F11 F12 down the pinky column right after F9 F6 F3. Num's left-hand modifiers show through (Ctrl Opt Cmd Shift on A S D F). Lock on the left outer home-row key, as on every lockable layer.
         layer_Function {
             bindings = <
-  &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none      &none
-  &none      &none      &kp F7     &kp F8     &kp F9     &kp F10    &none      &none      &none      &none      &none      &none
-  &tog LAYER_FunctionLock  &none      &kp F4     &kp F5     &kp F6     &kp F11    &none      &none      &none      &none      &none      &none
-  &none      &none      &kp F1     &kp F2     &kp F3     &kp F12    &none      &none      &none      &none      &none      &none
-  &none      &none      &none      &trans     &none      &none
-  &none      &none      &none      &none      &none      &none
+  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
+  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &kp F7                   &kp F8                   &kp F9                   &kp F10                  &none
+  &tog LAYER_FunctionLock  &trans                   &trans                   &trans                   &trans                   &none                    &none                    &kp F4                   &kp F5                   &kp F6                   &kp F11                  &none
+  &none                    &none                    &none                    &none                    &trans                   &none                    &none                    &kp F1                   &kp F2                   &kp F3                   &kp F12                  &none
+  &none                    &none                    &none                    &none                    &none                    &none
+  &trans                   &none                    &none                    &none                    &none                    &none
             >;
         };
         // Flag layer (all transparent): turns on Function through the conditional layers below.
@@ -1054,17 +1054,17 @@
             bindings = <&kp EQUAL>, <&kp EQUAL>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        // Num layer: 4 and 5 give ( and ) with Shift (the left home row's Shift on Num)
-        num_4_lpar: num_4_lpar {
+        // Num layer: 7 and 8 give ( and ) with Shift (the left home row's Shift on Num). Not on 4 and 5, so Cmd + Shift + 4 / 5 (macOS screenshots) still work
+        num_7_lpar: num_7_lpar {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&kp KP_N4>, <&kp LPAR>;
+            bindings = <&kp KP_N7>, <&kp LPAR>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
-        num_5_rpar: num_5_rpar {
+        num_8_rpar: num_8_rpar {
             compatible = "zmk,behavior-mod-morph";
             #binding-cells = <0>;
-            bindings = <&kp KP_N5>, <&kp RPAR>;
+            bindings = <&kp KP_N8>, <&kp RPAR>;
             mods = <(MOD_LSFT|MOD_RSFT)>;
         };
         ns_semi: ns_semi {
