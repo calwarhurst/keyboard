@@ -131,10 +131,11 @@ Hold Esc (left lower-row inner key). A start: arrows only, for now.
 
 ```
 left home row:   Ctrl Opt Cmd Shift   (A S D F)
-right home row:  ←  ↓  ↑  →  R click  (H J K L, as in Vim; right click on ;)
+right home row:  ←  ↓  ↑  →           (H J K L, as in Vim)
+right home thumb: R click             (Space on Base)
 ```
 
-The right click on ; opens the context menu. macOS has no context-menu key, so it's a mouse right click: the menu opens at the mouse pointer, not at the text cursor. On NixOS or Windows the Menu key (`K_APPLICATION`) would open it at the text cursor instead.
+The right click on the right home thumb opens the context menu. macOS has no context-menu key, so it's a mouse right click: the menu opens at the mouse pointer, not at the text cursor. On NixOS or Windows the Menu key (`K_APPLICATION`) would open it at the text cursor instead.
 
 - Modifiers are plain ones, held like Num's (Shift + arrows selects, Opt + arrows moves by word, Cmd + arrows to line or document ends).
 - Lock on the left outer home-row key, as on the other held layers.
@@ -338,6 +339,7 @@ In order. PR numbers are in this repo.
 77. **A colour per locked layer (#9).** The lock lights now show which layer is locked: SymbolL red, SymbolR orange, Num yellow, Nav green, Mouse blue, Function purple, all at the lowest brightness. The lock key passes the colour to `lock_on`.
 78. **Autoshift removed (#9).** Nothing switched to the Autoshift layer since 37, so the layer, its three helper behaviours and its drawing labels went, and the layers after it moved down one number. Prose and Gaming stay for later.
 79. **Right click on Nav (#9).** A context-menu key went on Nav's ; (right pinky home), next to the arrows. macOS has no context-menu key, so it's a mouse right click, which opens the menu at the mouse pointer.
+80. **Nav's right click on the right home thumb (#9).** Moved from ; to the right home thumb (Space on Base), for now.
 
 ## Open questions
 

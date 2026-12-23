@@ -874,15 +874,15 @@
   &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
-        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →) and a right click on ; for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →) and a right click on the right home thumb (Space on Base) for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
         layer_Nav {
             bindings = <
   &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
   &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
-  &lock_on LAYER_NavLock LOCK_GREEN  &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &kp LEFT                 &kp DOWN                 &kp UP                   &kp RIGHT                &mkp RCLK                &none
+  &lock_on LAYER_NavLock LOCK_GREEN  &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &kp LEFT                 &kp DOWN                 &kp UP                   &kp RIGHT                &none                    &none
   &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
   &none                    &none                    &trans                   &none                    &none                    &none
-  &none                    &none                    &none                    &none                    &none                    &none
+  &none                    &none                    &none                    &none                    &none                    &mkp RCLK
             >;
         };
         // Flag layer (all transparent): turns on Nav through the conditional layers below.

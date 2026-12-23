@@ -1194,7 +1194,7 @@ layers:
   - {t: ↓, type: nav}
   - {t: ↑, type: nav}
   - {t: →, type: nav}
-  - {t: R click, type: mouse}
+  - {type: none}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -1219,7 +1219,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {type: none}
+  - {t: R click, type: mouse}
   NavHold:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
