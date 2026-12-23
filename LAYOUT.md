@@ -65,13 +65,13 @@ Pascal Getreuer's v2 symbol layer, 3×5 per hand, split into two layers so each 
 SymbolL (hold Space):      SymbolR (hold Backspace):
   % < > - @                  { } | ^
   ! * / ' &                  ( ) ; "
-  ~ + [ ] `                  = ../ ./ (empty)
+  ~ + [ ] `                  = ../ ./ z ~/
   thumbs: _ ? \              thumbs: # $ :
 ```
 
 - SymbolL: left index on `'`. Changes from Getreuer: `` ` `` and `%` swapped, so `` ` `` is on the inner index's bottom key (three backticks open and close a Markdown code block), and `=` and `|` moved to SymbolR (see Principle 19), swapped with `'` (index home) and `@` (inner index top). Left primary thumb keys, inside out: `_` (middle thumb), `?` (outer thumb), `\` (lower-row inner key). Shift Cmd Opt Ctrl on the right home row (J K L ;), held like normal modifiers.
 - SymbolR: right index on `(`. The right-hand symbols stay on the four home columns and the thumbs, so the inner index column is empty: Getreuer's ^ moved to the empty pinky top key and # to the lower-row inner key (Tab on Base). $ is on the middle thumb (Enter on Base), because it's common in Nushell and Nix and `($` and `$$` were awkward on the ring finger; `|` took its place on the ring top key, and `=` is on the index's bottom key below `(`: both are usually next to a space (Principle 19). : is on the home thumb (Space on Base), so neither Space nor Enter shows through. Ctrl Opt Cmd Shift on the left home row (A S D F).
-- SymbolR has no , or .: Base has them one key below the home row. Its middle and ring bottom keys, where they were, type `../` and `./` (Nushell paths) as one key each.
+- SymbolR has no , or .: Base has them one key below the home row. Its middle and ring bottom keys, where they were, type `../` and `./` (Nushell paths) as one key each, and the pinky bottom key next to them types `z ~/` (zoxide's `z`, starting from the home directory).
 - Each has its own lock on the left outer home-row key.
 - What they're tuned for: Nix, Nushell (interactive: lots of `.` and `/`, with `./` and `../`), Markdown (repeated `#` for headings and three backticks for code blocks), Helix's normal-mode keys (`:` `/` `?` `*` `%` `<` `>` `[` `]` `;` `,` `|` `!` `"` `~` `` ` ``), common TUI keybindings (`?` for help or the command palette, `/` to search, `:` for commands, `q` to quit), then Python and F#. `?` also comes up a lot when prompting AI agents, so it stays on a primary thumb key. The languages come from what I write by hand and from the language servers set up for Helix in home-manager-config (Nix, Markdown, Python, F#, Typst, Nushell, YAML, TOML, JSON, Just). Symbol counts from code files are not used: most code is AI-generated now, so the symbols in it weren't typed. Real usage data is still to be collected (see Possible future improvements).
 - Shift does nothing on the symbol keys: every shifted symbol has its own key, so the unshifted ones (`` ` `` `-` `/` `=` `[` `]` `;` `'` `\`) ignore Shift.
@@ -376,6 +376,7 @@ In order. PR numbers are in this repo.
 96. **Drawing: long labels shrink to fit (#9).** Labels wider than 5 characters are drawn smaller so they stay inside the key (keymap-drawer's `shrink_wide_legends`, lowered from its default of 7). Before, 6- and 7-letter words like Scroll and Homerow spilled over the key edges. Drawing only; the keymap is unchanged.
 97. **Drawing: Function's keys labelled Fn (#9).** Num's key that holds Function (V) and Function's lock key are drawn as "Fn" instead of "Function", which only fit at a small size. Drawing only; the layer is still named Function in the keymap.
 98. **Principle 22: keep chords that are already memorized (#9).** Documentation only. It's why there are no dedicated undo, cut, copy, paste or screenshot keys.
+99. **`z ~/` on SymbolR (#9).** SymbolR's bottom-row pinky key (Base's `/`), which was empty, types `z ~/` in one tap, next to `../` and `./`: zoxide's `z` command, starting a path from the home directory.
 
 ## Open questions
 

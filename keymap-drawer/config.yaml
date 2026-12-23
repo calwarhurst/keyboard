@@ -108,6 +108,7 @@ parse_config:
     "&to_base": {t: "Base", type: layer}
     "&dotdot_slash": {t: "../", type: sym}
     "&dot_slash": {t: "./", type: sym}
+    "&z_home": {t: "z ~/", type: sym}
     "&caps_word": "Caps Word"
     "&mo LAYER_MouseSlow": {t: "Slow speed", type: mouse}
     "&mo LAYER_MouseFast": {t: "Fast speed", type: mouse}

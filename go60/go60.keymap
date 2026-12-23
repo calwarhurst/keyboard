@@ -980,15 +980,15 @@
   &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
-        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand, kept to the four home columns and the thumbs. Index to pinky: { } | ^ / ( ) ; " / = ../ ./ (empty). , and . are left out (Base has them one key below the home row); their keys type ../ and ./ as one key each. Changes from Getreuer: ^ on the empty pinky top key, # on the lower-row inner key (Tab on Base), $ on the middle thumb (Enter on Base; it's common in Nushell and Nix, and ($ and $$ were awkward on the ring finger), | on the ring top key in its place and = on the index's bottom key below ( (both are usually next to a space, so they're held by the thumb that isn't Space; they swapped with @ and ' on SymbolL), : on the home thumb (Space on Base). Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        // SymbolR layer (hold Backspace, the left home thumb): the right half of Getreuer's symbol layer on the right hand, kept to the four home columns and the thumbs. Index to pinky: { } | ^ / ( ) ; " / = ../ ./ z ~/. , and . are left out (Base has them one key below the home row); their keys type ../ and ./ as one key each. Changes from Getreuer: ^ on the empty pinky top key, # on the lower-row inner key (Tab on Base), $ on the middle thumb (Enter on Base; it's common in Nushell and Nix, and ($ and $$ were awkward on the ring finger), | on the ring top key in its place and = on the index's bottom key below ( (both are usually next to a space, so they're held by the thumb that isn't Space; they swapped with @ and ' on SymbolL), : on the home thumb (Space on Base). Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
         layer_SymbolR {
             bindings = <
-  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none                    &none
-  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &kp LBRC                 &kp RBRC                 &kp PIPE                 &kp CARET                &none
-  &lock_on LAYER_SymbolRLock LOCK_ORANGE  &kp LCTRL                &kp LALT                 &kp LGUI                 &kp LSHFT                &none                    &none                    &kp LPAR                 &kp RPAR                 &ns_semi                 &kp DQT                  &none
-  &none                    &none                    &none                    &none                    &none                    &none                    &none                    &ns_equal                &dotdot_slash            &dot_slash               &none                    &none
-  &none                    &none                    &none                    &kp HASH                 &none                    &none
-  &trans                   &none                    &none                    &none                    &kp DLLR                 &kp COLON
+  &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
+  &none       &none       &none       &none       &none       &none       &none       &kp LBRC    &kp RBRC    &kp PIPE    &kp CARET   &none
+  &lock_on LAYER_SymbolRLock LOCK_ORANGE  &kp LCTRL   &kp LALT    &kp LGUI    &kp LSHFT   &none       &none       &kp LPAR    &kp RPAR    &ns_semi    &kp DQT     &none
+  &none       &none       &none       &none       &none       &none       &none       &ns_equal   &dotdot_slash  &dot_slash  &z_home       &none
+  &none       &none       &none       &kp HASH    &none       &none
+  &trans      &none       &none       &none       &kp DLLR    &kp COLON
             >;
         };
         // Flag layer (all transparent): turns on SymbolR through the conditional layers below.
@@ -1127,6 +1127,14 @@
             wait-ms = <0>;
             tap-ms = <0>;
             bindings = <&macro_tap &kp DOT &kp FSLH>;
+        };
+        // "z ~/" (zoxide's z command, starting from the home directory), typed in one tap: on SymbolR's bottom-row pinky key, next to ../ and ./
+        z_home: z_home {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings = <&macro_tap &kp Z &kp SPACE &kp TILDE &kp FSLH>;
         };
         // Layer lock indicator: the lock key toggles the layer's lock flag, sets the layer's colour (second parameter, an RGB_COLOR_HSB value; the LOCK_* colours below) and turns the whole board's lights on; the same key on the lock flag layer (lock_off) unlocks and turns them off. The Go60 firmware can only light the whole board (per-key lighting isn't in MoErgo's ZMK): if per-key or per-layer lighting becomes available, or on a board that supports it, light only the inner index home keys (G and H) instead.
         lock_on: lock_on {

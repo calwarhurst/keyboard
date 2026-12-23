@@ -1389,7 +1389,7 @@ layers:
   - {t: '=', type: cmp}
   - {t: ../, type: sym}
   - {t: ./, type: sym}
-  - {type: none}
+  - {t: z ~/, type: sym}
   - {type: none}
   - {type: none}
   - {type: none}
