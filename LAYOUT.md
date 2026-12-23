@@ -145,7 +145,7 @@ The right click on the right home thumb opens the context menu. macOS has no con
 - Lock on the left outer home-row key, as on the other held layers.
 - Scroll: Shift (F) + a scroll key scrolls 3x faster. Shift is hidden from the Mac while it scrolls, because macOS turns Shift + scroll into sideways scrolling; it comes back afterwards for Shift + arrows.
 - The scroll keys replace [Homerow](https://www.homerow.app)'s scroll mode (Cmd + Shift + J), which locked the arrow keys into scrolling.
-- Homerow (U): Cmd + Shift + Space, Homerow's default shortcut for its click labels. Type a label on Base to click.
+- Homerow (U): F16, set as Homerow's click-labels shortcut in home-manager-config (`programs/homerow.nix`) instead of its default Cmd + Shift + Space. The Mac has no F16 key and nothing else uses it, so the shortcut can't clash with an app's. Type a label on Base to click.
 - No Page Up / Page Down: I prefer fast, smooth scrolling to jumping a page at a time.
 - No Home / End: I use `g` / `G` in Vimium in the browser, and Cmd + arrows in other apps.
 
@@ -369,6 +369,7 @@ In order. PR numbers are in this repo.
 91. **No Hyper on V; scroll on Nav; touchpads turn on Mouse directly (#9).** The V hold for Hyper went, since the one-shot Hyper on the left middle thumb covers every letter; V is a plain V. The scroll keys moved from Mouse's right top row to Nav's (Y ← U ↓ I ↑ O →, directly above the arrows), where nothing was mapped, so they're held with the other hand (Esc) and Principle 11 holds again. The touchpads now turn on the Mouse layer itself instead of the MouseHold flag layer, so KeyPeek can tell a touch from holding Enter and show the overlay only for the hold (see the KeyPeek settings in the home-manager module, PR #7).
 92. **Num's operators drawn as plain characters; scroll below Nav's arrows; dictation above Next (#9).** Num's - + * / were drawn as icons (− + × ÷), a different size from the numbers; they're now the plain characters. Nav's scroll keys moved from the top row (Y U I O) to the bottom row, directly below the arrows (N ← M ↓ , ↑ . →). Media's dictation key moved from the inner index home key (G) to the top row above the index home key (R), next to screen brightness.
 93. **Principle 21; fast scroll and Homerow on Nav (#9).** Added Principle 21: group by concept, but don't let a group own a layer. On Nav, Shift + a scroll key scrolls 3x faster (a mod-morph and macro that hide Shift from the Mac, since macOS turns Shift + scroll sideways); the scroll keys replace Homerow's scroll mode (Cmd + Shift + J). U on Nav sends Cmd + Shift + Space for Homerow's click labels: on the right hand, held from the left thumb (Principle 11). Noted why there's no Page Up/Down (fast smooth scrolling instead) or Home/End (Vimium's g / G, or Cmd + arrows).
+94. **Homerow on F16 (#9).** Nav's Homerow key sends F16 instead of Cmd + Shift + Space, and Homerow's click-labels shortcut is set to F16 in home-manager-config. F16 isn't on the Mac's keyboard and nothing else uses it, so it can't clash with an app's shortcut.
 
 ## Open questions
 
