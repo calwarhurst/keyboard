@@ -356,12 +356,17 @@ In order. PR numbers are in this repo.
 85. **Symbol layer principles; ../ and ./ on SymbolR; no , or . on SymbolR (#9).** Added Principles 15–18 from Getreuer's symbol layer design principles (inward rolls for common bigrams, outward for rare ones, grouped bracket pairs, no double taps on the pinkies), and listed what the symbol layers are tuned for (Nix, Nushell, Markdown, Helix, then Python and F#). , and . left SymbolR because Base has them one key below the home row, and their keys now type `../` and `./` as one key each. Their mod-morphs (`ns_comma`, `ns_dot`) are labelled unused.
 86. **$ on a thumb, ' below ( on SymbolR; TUI keybindings (#9).** From the suggestions in 85: $ and @ swapped, so $ (common in Nushell and Nix, and in Nushell's `($`) is on the right middle thumb and @ on the ring top key; ' moved from the pinky's bottom key to the index's, below (, so Nix's `''` is no longer a pinky double tap. The symbol layers are now also tuned for common TUI keybindings, where `?` opens help or a command palette; with its use when prompting AI agents, that's why `?` keeps its thumb key instead of swapping with `` ` ``.
 87. **Symbols next to a space moved to SymbolR; ` off the pinky (#9).** `` ` `` and `%` swapped on SymbolL, so the three backticks of a Markdown code block are typed with the index finger. `=` (next to a space 89% of the time in your files) swapped with `'`, and `|` (91%, Nushell's ` | ` pipes) with `@`, so both are on SymbolR, held by the left thumb instead of the Space thumb. Added Principle 19 on why. Space still doesn't pass through on SymbolR: `:` keeps the right home thumb, as you chose.
+88. **Keylogger idea noted (#9).** Added a Possible future improvements section: measure symbol frequency with a keylogger and put the most frequent symbols on the easiest keys. Documentation only.
 
 ## Open questions
 
 - Symbol layer, left as they are: `};` and `);` are outward rolls (219 together), but making them inward would mean swapping `(` `)` or `{` `}`, which breaks the bracket grouping (Principle 17). Pairs that cross the two layers, like `="` and `:/`, need a thumb change and can't be fixed without merging the layers back.
 - Which right-hand keys should Vicinae's left-hand Hyper shortcuts move to? Hyper + A (System Settings), D (Do Not Disturb), F (fullscreen), S (snippets) and V (clipboard history, which can't be typed now that V holds Hyper). Free right-hand keys: H O P U Y , . /
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
+
+## Possible future improvements
+
+- **Measure symbol use with a keylogger.** The symbol layers are tuned from symbol counts in the files in my repos (Principles 15–19), which miss what I type interactively: shell commands, Helix's normal-mode keys, TUI shortcuts, prompts to AI agents. Gathering real symbol frequency data with a keylogger, then putting the most frequent symbols on the easiest keys (home row, primary thumbs, strong fingers), would ground the layout in how I actually type. To keep it private, count only symbol keys (or key positions per layer) rather than recording text, so passwords and messages are never stored. (88)
 
 ## External references
 
