@@ -136,11 +136,11 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - '`'
+  - '%'
   - {t: <, type: cmp}
   - {t: '>', type: cmp}
   - {t: '-', type: arith}
-  - '|'
+  - '@'
   - {type: none}
   - {type: none}
   - {type: none}
@@ -151,7 +151,7 @@ layers:
   - {t: '!', type: cmp}
   - {t: '*', type: arith}
   - {t: /, type: arith}
-  - {t: '=', type: cmp}
+  - ''''
   - '&'
   - {type: none}
   - {t: Shift, type: mod}
@@ -164,7 +164,7 @@ layers:
   - {t: +, type: arith}
   - {t: '[', type: bracket}
   - {t: ']', type: bracket}
-  - '%'
+  - '`'
   - {type: none}
   - {type: none}
   - {type: none}
@@ -1364,7 +1364,7 @@ layers:
   - {type: none}
   - {t: '{', type: bracket}
   - {t: '}', type: bracket}
-  - '@'
+  - '|'
   - ^
   - {type: none}
   - {t: Lock, s: SymbolR, type: layer}
@@ -1386,7 +1386,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - ''''
+  - {t: '=', type: cmp}
   - {t: ../, type: sym}
   - {t: ./, type: sym}
   - {type: none}
