@@ -133,7 +133,7 @@ Hold Esc (left lower-row inner key).
 
 ```
 left home row:   Ctrl Opt Cmd Shift   (A S D F)
-right top row:   Homerow labels       (U, above the index home key)
+right top row:   Homerow labels, Homerow scroll   (U above the index home key, I next to it)
 right home row:  ←  ↓  ↑  →           (H J K L, as in Vim)
 right bottom row: scroll ← ↓ ↑ →      (N M , ., below the arrows; Shift + them: 3x faster)
 right home thumb: R click             (Space on Base)
@@ -144,8 +144,9 @@ The right click on the right home thumb opens the context menu. macOS has no con
 - Modifiers are plain ones, held like Num's (Shift + arrows selects, Opt + arrows moves by word, Cmd + arrows to line or document ends).
 - Lock on the left outer home-row key, as on the other held layers.
 - Scroll: Shift (F) + a scroll key scrolls 3x faster. Shift is hidden from the Mac while it scrolls, because macOS turns Shift + scroll into sideways scrolling; it comes back afterwards for Shift + arrows.
-- The scroll keys replace [Homerow](https://www.homerow.app)'s scroll mode (Cmd + Shift + J), which locked the arrow keys into scrolling.
+- The scroll keys replace [Homerow](https://www.homerow.app)'s scroll mode for everyday scrolling: they scroll whatever is under the pointer, from Nav, without a mode to enter and leave.
 - Homerow (U): F16, set as Homerow's click-labels shortcut in home-manager-config (`programs/homerow.nix`) instead of its default Cmd + Shift + Space. The Mac has no F16 key and nothing else uses it, so the shortcut can't clash with an app's. Type a label on Base to click.
+- Homerow scroll (I): F17, set as Homerow's scroll-mode shortcut in home-manager-config instead of its default Cmd + Shift + J. For picking which pane scrolls: in scroll mode, Tab (or a number) moves to the next scrollable pane in the active window. Let go of Nav after tapping it; while scroll mode is on, Homerow's keys work as normal on Base.
 - No Page Up / Page Down: I prefer fast, smooth scrolling to jumping a page at a time.
 - No Home / End: I use `g` / `G` in Vimium in the browser, and Cmd + arrows in other apps.
 
@@ -370,6 +371,7 @@ In order. PR numbers are in this repo.
 92. **Num's operators drawn as plain characters; scroll below Nav's arrows; dictation above Next (#9).** Num's - + * / were drawn as icons (− + × ÷), a different size from the numbers; they're now the plain characters. Nav's scroll keys moved from the top row (Y U I O) to the bottom row, directly below the arrows (N ← M ↓ , ↑ . →). Media's dictation key moved from the inner index home key (G) to the top row above the index home key (R), next to screen brightness.
 93. **Principle 21; fast scroll and Homerow on Nav (#9).** Added Principle 21: group by concept, but don't let a group own a layer. On Nav, Shift + a scroll key scrolls 3x faster (a mod-morph and macro that hide Shift from the Mac, since macOS turns Shift + scroll sideways); the scroll keys replace Homerow's scroll mode (Cmd + Shift + J). U on Nav sends Cmd + Shift + Space for Homerow's click labels: on the right hand, held from the left thumb (Principle 11). Noted why there's no Page Up/Down (fast smooth scrolling instead) or Home/End (Vimium's g / G, or Cmd + arrows).
 94. **Homerow on F16 (#9).** Nav's Homerow key sends F16 instead of Cmd + Shift + Space, and Homerow's click-labels shortcut is set to F16 in home-manager-config. F16 isn't on the Mac's keyboard and nothing else uses it, so it can't clash with an app's shortcut.
+95. **Homerow scroll mode on Nav (#9).** I on Nav sends F17, Homerow's scroll-mode shortcut (set in home-manager-config), next to the click-labels key on U. Scroll mode's Tab switches between the scrollable panes in the active window, which Nav's scroll keys can't do; while it's on, Homerow's keys work on Base. Nav's scroll keys stay for everyday scrolling.
 
 ## Open questions
 

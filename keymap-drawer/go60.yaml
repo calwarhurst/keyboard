@@ -1180,7 +1180,7 @@ layers:
   - {type: none}
   - {type: none}
   - {t: Homerow, type: nav}
-  - {type: none}
+  - {t: Homerow scroll, type: nav}
   - {type: none}
   - {type: none}
   - {type: none}

@@ -947,11 +947,11 @@
   &trans     &trans     &trans     &trans     &trans     &trans
             >;
         };
-        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →), scroll directly below them (N ← M ↓ , ↑ . →; Shift + them: 3x faster), Homerow's click labels (F16, set as Homerow's shortcut in home-manager-config's programs/homerow.nix) above the index home key (U), and a right click on the right home thumb (Space on Base) for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
+        // Nav layer (hold Esc, the left lower-row inner key): Vim-style arrows on the right home row (H ← J ↓ K ↑ L →), scroll directly below them (N ← M ↓ , ↑ . →; Shift + them: 3x faster), Homerow's click labels (F16, set as Homerow's shortcut in home-manager-config's programs/homerow.nix) above the index home key (U) and Homerow's scroll mode (F17) next to it (I), and a right click on the right home thumb (Space on Base) for the context menu (macOS has no context-menu key; it opens at the mouse pointer), Ctrl Opt Cmd Shift on the left home row (Base's home-row-mod order, held like normal modifiers), lock on the left outer home-row key.
         layer_Nav {
             bindings = <
   &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none       &none
-  &none       &none       &none       &none       &none       &none       &none       &kp F16     &none       &none       &none       &none
+  &none       &none       &none       &none       &none       &none       &none       &kp F16     &kp F17     &none       &none       &none
   &lock_on LAYER_NavLock LOCK_GREEN  &kp LCTRL   &kp LALT    &kp LGUI    &kp LSHFT   &none       &kp LEFT    &kp DOWN    &kp UP      &kp RIGHT   &none       &none
   &none       &none       &none       &none       &none       &none       &nav_scroll_left  &nav_scroll_down  &nav_scroll_up  &nav_scroll_right  &none       &none
   &none       &none       &trans      &none       &none       &none

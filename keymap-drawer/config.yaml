@@ -97,6 +97,8 @@ parse_config:
     "&nav_scroll_right": {t: "Scroll →", s: "⇧ fast", type: mouse}
     # Homerow (homerow.app): F16 is its shortcut for the click labels (set in home-manager-config's programs/homerow.nix); F16 isn't used anywhere else
     "&kp F16": {t: "Homerow", type: nav}
+    # Homerow scroll mode: F17 is its shortcut (set in home-manager-config's programs/homerow.nix)
+    "&kp F17": {t: "Homerow scroll", type: nav}
     # Keys with no mapping, drawn gray
     "&none": {t: "", type: none}
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here

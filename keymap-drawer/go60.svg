@@ -5890,9 +5890,12 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key nav"/>
 <text x="0" y="-4" class="key nav tap">Homerow</text>
 </g>
-<g transform="translate(810, 90)" class="key none keypos-20">
-<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
-<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
+<g transform="translate(810, 90)" class="key nav keypos-20">
+<rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key nav side"/>
+<rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key nav"/>
+<text x="0" y="-4" class="key nav tap">
+<tspan x="0" dy="-0.6em">Homerow</tspan><tspan x="0" dy="1.2em">scroll</tspan>
+</text>
 </g>
 <g transform="translate(870, 105)" class="key none keypos-21">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
