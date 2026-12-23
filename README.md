@@ -4,6 +4,8 @@ Declarative config for my MoErgo Go60, and the tools to manage it. Cloned to `~/
 
 The keymap starts from [TailorKey](https://sites.google.com/view/tailorkey) 4.2m macOS (Standard home-row mods) by @moosy, exported from [MoErgo's layout editor](https://my.moergo.com/go60/#/layout/user/65d83019-c714-4b3b-9172-23fad8be19f6). From here on, `go60/go60.keymap` is the source of truth, not the layout editor.
 
+[LAYOUT.md](LAYOUT.md) describes the current layout, every change from TailorKey and why it was made, the sources behind it, and which keyboard techniques (home-row mods, Hands Down's smart-keyboard features) are used or not ([Techniques](LAYOUT.md#techniques)).
+
 ## Commands
 
 The Home Manager module (below) installs these.
@@ -12,7 +14,7 @@ The Home Manager module (below) installs these.
 |---|---|
 | `kb flash` | Build the firmware from this checkout, then flash both halves: put each half in bootloader mode when asked |
 | `kb build` | Build only. The firmware is `result/go60.uf2` |
-| `kb draw` | Draw every layer to `keymap-drawer/go60.svg` |
+| `kb draw` | Draw every layer to `keymap-drawer/go60.svg` and the combos to `keymap-drawer/combos.svg` |
 | `kb export` | Write the keymap's layers to `export/go60.json`, in the MoErgo layout editor's JSON format, for the training tools below |
 | KeyPeek (app) | On-screen overlay of the active layers. Its editor changes the keyboard directly, so copy changes you keep into `go60.keymap` |
 
@@ -35,7 +37,7 @@ Each push also builds the firmware on GitHub Actions: download `go60.uf2` from t
 
 - `go60/go60.keymap`: layers, behaviours, combos, macros and touchpad settings ([ZMK docs](https://zmk.dev/docs/keymaps))
 - `go60/go60.conf`: firmware settings (Kconfig) for both halves
-- `keymap-drawer/`: `kb draw`'s output (`go60.svg`), and `config.yaml` with the labels it uses for TailorKey's keys, macros and modifiers
+- `keymap-drawer/`: `kb draw`'s output (`go60.svg`, `combos.svg`), and `config.yaml` with the labels it uses for TailorKey's keys, macros and modifiers
 - `go60/info.json`: physical key positions, for tools that draw or edit the layout
 - `layouts/`: the original TailorKey export from MoErgo's layout editor, kept for reference when TailorKey updates. For the training tools, use `kb export` instead: it has your edits
 - `nix/firmware.nix`: the firmware build

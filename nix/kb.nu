@@ -29,14 +29,19 @@ def "main flash" [] {
   }
 }
 
-# Draw every layer of the keymap to keymap-drawer/go60.svg, with the labels in keymap-drawer/config.yaml
+# Draw every layer of the keymap to keymap-drawer/go60.svg and the combos to keymap-drawer/combos.svg, with the labels in keymap-drawer/config.yaml
 def "main draw" [] {
   let out = ($dir | path join keymap-drawer)
   let config = ($out | path join config.yaml)
   ^$keymap --config $config parse --zmk-keymap ($dir | path join go60 go60.keymap) | save --force ($out | path join go60.yaml)
   # Keys only: combos drawn between keys cover the key labels
   ^$keymap --config $config draw --keys-only ($out | path join go60.yaml) | save --force ($out | path join go60.svg)
-  $out | path join go60.svg
+  # Combos as their own picture: one small flat keyboard per combo with the pressed keys highlighted. The temporary config is written as JSON (valid YAML) because `to yaml` leaves a bare `=` that PyYAML rejects
+  let combo_config = (mktemp --tmpdir --suffix .yaml)
+  open $config | upsert draw_config.separate_combo_diagrams true | upsert draw_config.combo_diagrams_scale 2 | upsert draw_config.draw_key_sides false | to json | save --force $combo_config
+  ^$keymap --config $combo_config draw ($out | path join go60.yaml) --combos-only --select-layers HRM_macOS | save --force ($out | path join combos.svg)
+  rm $combo_config
+  [($out | path join go60.svg) ($out | path join combos.svg)]
 }
 
 # Export the keymap's layers to export/go60.json in MoErgo's layout format, for training tools that take a MoErgo layout upload (moosytype, GridFlux, CORTEX, Galactic Keystroke)
