@@ -39,15 +39,15 @@ in
           size = 75; # "Key unit size", in pixels. The Go60 is 6.5 keys tall, so 75 makes the overlay about 490 px tall: half the height of a 982 px tall screen (14" MacBook Pro at its default scaling). For half of another screen: its height in points / 13.
           timeout = 0; # ms the overlay stays up after the layer is let go (KeyPeek's default 2000 shows Base for 2 s); 0 hides it at once
           activation_delay = 250; # ms a layer must be held before the overlay shows, so quick taps on a layer don't flash it
-          visible_layers = "0xfffffe1f"; # Bitmask of layers that may show the overlay (bit i = layer i): every layer except Mouse (5) and MouseSlow, MouseFast and MouseWarp (6-8), so touching a touchpad (which turns on Mouse itself) shows nothing, while holding Enter (the MouseHold flag layer, 12, which turns Mouse on) or locking Mouse still shows it. Update it if go60.keymap's layer numbers change.
-          # Key colours as "r,g,b,a": KeyPeek's own default colours, with opacity (a, 0-255) lowered from its default 239 to 150 (about 60%) so what's under the overlay shows through. 0-5 are layers 0-5; 6 is every layer from 6 up. Labels (font_color) stay solid white.
-          layer_color_0 = "83,83,83,150";
-          layer_color_1 = "80,140,115,150";
-          layer_color_2 = "100,115,150,150";
-          layer_color_3 = "140,110,150,150";
-          layer_color_4 = "95,121,127,150";
-          layer_color_5 = "147,137,110,150";
-          layer_color_6 = "127,127,127,150";
+          visible_layers = "0xfffffc3f"; # Bitmask of layers that may show the overlay (bit i = layer i): every layer except Mouse (6) and MouseSlow, MouseFast and MouseWarp (7-9), so touching a touchpad (which turns on Mouse itself) shows nothing, while holding Enter (the MouseHold flag layer, 21, which turns Mouse on) or locking Mouse still shows it. Update it if go60.keymap's layer numbers change.
+          # Key colours as "r,g,b,a", one per layer: 0-5 are layers 0-5, and 6 is every layer from 6 up. Opacity (a, 0-255) is 150 (about 60%), lowered from KeyPeek's 239 so what's under the overlay shows through. Layers 2-6 use the colours of go60.keymap's layer lock lights (same hue, toned down to 60% saturation and 65% brightness so the white labels stay readable), so the overlay and the lights agree. Labels (font_color) stay solid white. These follow go60.keymap's layer numbers, so update them if those change.
+          layer_color_0 = "83,83,83,150"; # Base: KeyPeek's default grey
+          layer_color_1 = "80,140,115,150"; # Prose: KeyPeek's default green
+          layer_color_2 = "166,66,66,150"; # SymbolL: red
+          layer_color_3 = "166,116,66,150"; # SymbolR: orange
+          layer_color_4 = "166,166,66,150"; # Num: yellow
+          layer_color_5 = "66,166,66,150"; # Nav: green
+          layer_color_6 = "66,66,166,150"; # Mouse: blue. Also every later layer (Function, Media, Gaming): KeyPeek has no more colours
         };
         description = ''
           KeyPeek settings, written into the [settings] section of its settings.ini on each switch. Only these keys are set: anything else changed in KeyPeek's Settings window is kept. The names are the keys KeyPeek writes to the file (`cat ~/Library/Application\ Support/dev.srwi.KeyPeek/settings.ini`).
