@@ -21,8 +21,8 @@ parse_config:
     "&sk LALT": {t: "Sticky Opt", type: mod}
     "&sk LGUI": {t: "Sticky Cmd", type: mod}
     "&sk LSHFT": {t: "Sticky Shift", type: mod}
-    "&lock_on LAYER_FunctionLock LOCK_PURPLE": {t: "Lock", s: "Function", type: layer}
-    "&mo LAYER_FunctionHold": {t: "Function", type: layer}
+    "&lock_on LAYER_FunctionLock LOCK_PURPLE": {t: "Lock", s: "Fn", type: layer}
+    "&mo LAYER_FunctionHold": {t: "Fn", type: layer}
     "&lock_on LAYER_MouseLock LOCK_BLUE": {t: "Lock", s: "Mouse", type: layer}
     "&bspc_del": {t: "Bksp", s: "Del", type: text}
     # Symbol layer keys that ignore Shift: no Shift label

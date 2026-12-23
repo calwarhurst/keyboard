@@ -1520,9 +1520,8 @@ rect.key.punct { fill: #a9c1e8; }
 <g transform="translate(270, 219)" class="key layer keypos-40">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key layer"/>
-<a href="#Function">
-<text x="0" y="-4" class="key layer tap layer-activator"><tspan style="font-size: 62%">Function</tspan></text>
-</a></g>
+<text x="0" y="-4" class="key layer tap">Fn</text>
+</g>
 <g transform="translate(330, 225)" class="key none keypos-41">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key none side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key none"/>
@@ -5036,9 +5035,8 @@ rect.key.punct { fill: #a9c1e8; }
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key layer side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key layer"/>
 <text x="0" y="-4" class="key layer tap">Lock</text>
-<a href="#Function">
-<text x="0" y="-26" class="key layer shifted layer-activator"><tspan style="font-size: 62%">Function</tspan></text>
-</a></g>
+<text x="0" y="-26" class="key layer shifted">Fn</text>
+</g>
 <g transform="translate(90, 204)" class="key trans keypos-25">
 <rect rx="6" ry="6" x="-28" y="-28" width="56" height="56" class="key trans side"/>
 <rect rx="4" ry="4" x="-22" y="-26" width="44" height="44" class="key trans"/>

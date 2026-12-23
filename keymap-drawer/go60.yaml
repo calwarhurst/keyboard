@@ -285,7 +285,7 @@ layers:
   - {type: none}
   - {type: none}
   - {type: none}
-  - {t: Function, type: layer}
+  - {t: Fn, type: layer}
   - {type: none}
   - {t: ., type: arith}
   - {t: '1', type: num}
@@ -1001,7 +1001,7 @@ layers:
   - {t: F9, type: fn}
   - {t: F10, type: fn}
   - {type: none}
-  - {t: Lock, s: Function, type: layer}
+  - {t: Lock, s: Fn, type: layer}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}

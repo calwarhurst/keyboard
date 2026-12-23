@@ -373,6 +373,7 @@ In order. PR numbers are in this repo.
 94. **Homerow on F16 (#9).** Nav's Homerow key sends F16 instead of Cmd + Shift + Space, and Homerow's click-labels shortcut is set to F16 in home-manager-config. F16 isn't on the Mac's keyboard and nothing else uses it, so it can't clash with an app's shortcut.
 95. **Homerow scroll mode on Nav (#9).** I on Nav sends F17, Homerow's scroll-mode shortcut (set in home-manager-config), next to the click-labels key on U. Scroll mode's Tab switches between the scrollable panes in the active window, which Nav's scroll keys can't do; while it's on, Homerow's keys work on Base. Nav's scroll keys stay for everyday scrolling.
 96. **Drawing: long labels shrink to fit (#9).** Labels wider than 5 characters are drawn smaller so they stay inside the key (keymap-drawer's `shrink_wide_legends`, lowered from its default of 7). Before, 6- and 7-letter words like Scroll and Homerow spilled over the key edges. Drawing only; the keymap is unchanged.
+97. **Drawing: Function's keys labelled Fn (#9).** Num's key that holds Function (V) and Function's lock key are drawn as "Fn" instead of "Function", which only fit at a small size. Drawing only; the layer is still named Function in the keymap.
 
 ## Open questions
 
