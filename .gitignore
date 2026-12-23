@@ -4,3 +4,6 @@ result-*
 
 # `kb export` output
 export
+
+# macOS
+.DS_Store
