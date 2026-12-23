@@ -63,3 +63,5 @@ keyboard.homeManagerModules.default
 ```
 
 `keyboard.configDir` sets where the checkout is (default `~/userdata/config/keyboard`). `kb` builds from that checkout, so keymap changes don't need a Home Manager switch. Changes to the module itself (`nix/`) reach Home Manager once pushed and `nix flake update keyboard` is run in the Home Manager config.
+
+KeyPeek opens at login (`keyboard.keypeek.startAtLogin`, default on). Its position, distance from the screen edge, key size and when the overlay shows (only while a layer is held for 250 ms or locked, gone as soon as it's let go, never for a touchpad touch) are set in `keyboard.keypeek.settings`, in `nix/home-module.nix`, and written into its `settings.ini` on each switch; if KeyPeek is running and a value changed, it's restarted so it picks them up. Other settings changed in KeyPeek's window are kept. Connecting to the Go60 is still manual: KeyPeek has no auto-connect.
