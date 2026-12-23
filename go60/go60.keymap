@@ -175,6 +175,8 @@
 #define LAYER_MouseLock 22
 #define LAYER_FunctionHold 23
 #define LAYER_FunctionLock 24
+#define LAYER_MouseTouch 25
+#define LAYER_MouseStick 26
 
 /* Layer lock colours (hue, saturation, brightness): full saturation at the lowest brightness, 2%. The two symbol layers are neighbours on the colour wheel. */
 #define LOCK_RED RGB_COLOR_HSB_VAL(0, 100, 2) /* SymbolL */
@@ -213,7 +215,7 @@
     };
 };
 
-// Touchpad Mouse layer: a touch turns Mouse on for 250 ms (&zip_temp_layer in the touchpad listeners above). Pressing any key other than Mouse's own keys turns it off at once, so the next key, a layer hold included, goes to the layers below. Mouse's own keys (excluded here) keep it on: Lock, sticky Ctrl Opt Cmd Shift, Slow Warp Fast, left and right click. Holding Enter (MouseHold) and locking Mouse turn Mouse on through the conditional layers instead, so they aren't affected. Update this list if Mouse's keys move.
+// Touchpad Mouse layer: a touch turns on the MouseTouch flag layer, and through it Mouse, for 250 ms (&zip_temp_layer in the touchpad listeners above). Not Mouse itself: Mouse is a conditional layer's then-layer, and ZMK's conditional layers turn a then-layer off whenever none of its if-layers is on, so a Mouse turned on directly would go straight off. Pressing any key other than Mouse's own keys turns MouseTouch off at once, so the next key, a layer hold included, goes to the layers below. Mouse's own keys (excluded here) keep it on: Lock, sticky Ctrl Opt Cmd Shift, Slow Warp Fast, left and right click. Holding Enter (MouseHold) and locking Mouse turn Mouse on through the conditional layers instead, so they aren't affected. Update this list if Mouse's keys move.
 &zip_temp_layer {
     excluded-positions = <24 25 26 27 28 38 39 40 54 55>;
 };
@@ -238,7 +240,7 @@
 
 // Left touchpad scroll speed: TailorKey sent its movement to scroll unscaled, which scrolls far too fast on macOS. Everything below is divided by about 16 (base 1/16, MouseSlow 1/40, MouseFast 3/32, MouseWarp 9/32, keeping TailorKey's order slow < base < fast < warp). Raise or lower the base 1 16 to tune it.
 &cirque_lh_listener {
-    input-processors = <&zip_xy_scaler 1 16>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_Mouse 250>;
+    input-processors = <&zip_xy_scaler 1 16>, <&zip_xy_to_scroll_mapper>, <&zip_temp_layer LAYER_MouseTouch 250>;
     layer_MouseSlow {
         layers = <LAYER_MouseSlow>;
         input-processors = <&zip_xy_scaler 1 40>, <&zip_xy_transform INPUT_TRANSFORM_Y_INVERT>, <&zip_xy_to_scroll_mapper>;
@@ -255,7 +257,7 @@
 
 // Right touchpad pointer speed: TailorKey's MouseFast speed (4x) is the normal speed here. MouseSlow is TailorKey's old normal speed (1x), MouseFast is its old MouseWarp (6x) and MouseWarp is 12x.
 &cirque_rh_listener {
-    input-processors = <&zip_xy_scaler 4 1>, <&zip_temp_layer LAYER_Mouse 250>;
+    input-processors = <&zip_xy_scaler 4 1>, <&zip_temp_layer LAYER_MouseTouch 250>;
     layer_MouseSlow {
         layers = <LAYER_MouseSlow>;
         input-processors = <&zip_xy_scaler 1 1>;
@@ -383,6 +385,60 @@
                 = <&macro_press &kp LSHFT &msc MOVE_X(30)>
                 , <&macro_pause_for_release>
                 , <&macro_release &msc MOVE_X(30) &kp LSHFT>
+                ;
+        };
+        // Mouse's sticky modifiers: tap the modifier (&mouse_sk) and keep Mouse on (&mouse_stick_layer), so the next click gets the modifier even if the touchpad's 250 ms has run out. Both end on a click or on any key Mouse doesn't use.
+        mouse_sticky_ctrl: mouse_sticky_ctrl {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings = <&macro_tap &mouse_sk LCTRL &mouse_stick_layer LAYER_MouseStick>;
+        };
+        mouse_sticky_opt: mouse_sticky_opt {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings = <&macro_tap &mouse_sk LALT &mouse_stick_layer LAYER_MouseStick>;
+        };
+        mouse_sticky_cmd: mouse_sticky_cmd {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings = <&macro_tap &mouse_sk LGUI &mouse_stick_layer LAYER_MouseStick>;
+        };
+        mouse_sticky_shift: mouse_sticky_shift {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings = <&macro_tap &mouse_sk LSHFT &mouse_stick_layer LAYER_MouseStick>;
+        };
+        // Mouse's clicks: press and hold the button like &mkp (so dragging works), then tap F24 when it's let go. F24 is a key the Mac doesn't have and nothing uses; tapping it ends Mouse's sticky modifiers and the MouseStick lock, since ZMK's sticky keys only end on a key press. The modifiers are still held during the click itself.
+        mouse_click_left: mouse_click_left {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings
+                = <&macro_press &mkp LCLK>
+                , <&macro_pause_for_release>
+                , <&macro_release &mkp LCLK>
+                , <&macro_tap &kp F24>
+                ;
+        };
+        mouse_click_right: mouse_click_right {
+            compatible = "zmk,behavior-macro";
+            #binding-cells = <0>;
+            wait-ms = <0>;
+            tap-ms = <0>;
+            bindings
+                = <&macro_press &mkp RCLK>
+                , <&macro_pause_for_release>
+                , <&macro_release &mkp RCLK>
+                , <&macro_tap &kp F24>
                 ;
         };
         bt_select_0: bt_select_0 {
@@ -664,6 +720,24 @@
             quick-tap-ms = <300>;
         };
 
+        // Mouse's sticky modifiers: like &sk, but they last until a click or a key press (30 s at most, in case nothing follows), not 1 s, so a modifier tapped before reaching for the click is still held. ignore-modifiers lets them stack. Clicks end them by tapping F24 (see mouse_click_*), because a mouse click isn't a key press to ZMK's sticky keys.
+        mouse_sk: mouse_sk {
+            compatible = "zmk,behavior-sticky-key";
+            #binding-cells = <1>;
+            release-after-ms = <30000>;
+            bindings = <&kp>;
+            ignore-modifiers;
+        };
+        // Keeps Mouse on after a sticky modifier is tapped on it: a sticky layer for the MouseStick flag layer, released right after the next key press that isn't a modifier (quick-release), a click's F24 included, or after 30 s.
+        mouse_stick_layer: mouse_stick_layer {
+            compatible = "zmk,behavior-sticky-key";
+            #binding-cells = <1>;
+            release-after-ms = <30000>;
+            bindings = <&mo>;
+            quick-release;
+            ignore-modifiers;
+        };
+
         // Nav's scroll keys: tap or hold to scroll; with Shift held, scroll 3x faster (fast_scroll_*), with Shift hidden from the Mac.
         nav_scroll_up: nav_scroll_up {
             compatible = "zmk,behavior-mod-morph";
@@ -807,15 +881,15 @@
             >;
         };
 
-        // Mouse layer (hold Enter, or touch a touchpad; a touch's Mouse layer turns off when any other key is pressed, see &zip_temp_layer): every key it doesn't use is transparent, so it never blocks the layers below (except the inner thumbs, which are empty on every layer). sticky Ctrl Opt Cmd Shift on A S D F where Base has its home-row mods; Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb.
+        // Mouse layer (hold Enter, or touch a touchpad; a touch's Mouse layer turns off when any other key is pressed, see &zip_temp_layer): every key it doesn't use is transparent, so it never blocks the layers below (except the inner thumbs, which are empty on every layer). Sticky Ctrl Opt Cmd Shift on A S D F where Base has its home-row mods: tapping one also keeps Mouse on (MouseStick) until a click or a key Mouse doesn't use; Slow Warp Fast speed on X C V; left click on the left outer thumb and right click on the left middle thumb.
         layer_Mouse {
             bindings = <
   &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans
   &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans      &trans
-  &lock_on LAYER_MouseLock LOCK_BLUE  &sk LCTRL   &sk LALT    &sk LGUI    &sk LSHFT   &trans      &trans      &trans      &trans      &trans      &trans      &trans
+  &lock_on LAYER_MouseLock LOCK_BLUE  &mouse_sticky_ctrl  &mouse_sticky_opt  &mouse_sticky_cmd  &mouse_sticky_shift  &trans      &trans      &trans      &trans      &trans      &trans      &trans
   &trans      &trans      &mo LAYER_MouseSlow  &mo LAYER_MouseWarp  &mo LAYER_MouseFast  &trans      &trans      &trans      &trans      &trans      &trans      &trans
   &trans      &trans      &trans      &trans      &trans      &trans
-  &mkp LCLK   &mkp RCLK   &none       &none       &trans      &trans
+  &mouse_click_left  &mouse_click_right  &none       &none       &trans      &trans
             >;
         };
 
@@ -1030,6 +1104,30 @@
   &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans
   &trans     &trans     &trans     &trans     &trans     &trans
+            >;
+        };
+
+        // Flag layer (all transparent): a touchpad touch turns it on for 250 ms (&zip_temp_layer), and it turns on Mouse through the conditional layers below. KeyPeek hides it, so touches don't show the overlay.
+        layer_MouseTouch {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+            >;
+        };
+
+        // Flag layer (all transparent): tapping a sticky modifier on Mouse turns it on as a sticky layer (&mouse_stick_layer), and it keeps Mouse on through the conditional layers below until a click or a key Mouse doesn't use. KeyPeek hides it.
+        layer_MouseStick {
+            bindings = <
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
+  &trans  &trans  &trans  &trans  &trans  &trans
             >;
         };
 
@@ -1249,6 +1347,8 @@
         num_lock { if-layers = <LAYER_NumLock>; then-layer = <LAYER_Num>; };
         mouse_hold { if-layers = <LAYER_MouseHold>; then-layer = <LAYER_Mouse>; };
         mouse_lock { if-layers = <LAYER_MouseLock>; then-layer = <LAYER_Mouse>; };
+        mouse_touch { if-layers = <LAYER_MouseTouch>; then-layer = <LAYER_Mouse>; };
+        mouse_stick { if-layers = <LAYER_MouseStick>; then-layer = <LAYER_Mouse>; };
         function_hold { if-layers = <LAYER_FunctionHold>; then-layer = <LAYER_Function>; };
         function_lock { if-layers = <LAYER_FunctionLock>; then-layer = <LAYER_Function>; };
         nav_hold { if-layers = <LAYER_NavHold>; then-layer = <LAYER_Nav>; };

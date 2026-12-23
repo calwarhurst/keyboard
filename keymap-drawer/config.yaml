@@ -17,10 +17,16 @@ parse_config:
     "&lock_on LAYER_SymbolRLock LOCK_ORANGE": {t: "Lock", s: "SymbolR", type: layer}
     "&lock_on LAYER_NumLock LOCK_YELLOW": {t: "Lock", s: "Num", type: layer}
     # Mouse layer: sticky (one-shot) modifiers, coloured as modifiers
+    # UNUSED (to remove after testing): these four &sk entries; Mouse uses &mouse_sticky_*
     "&sk LCTRL": {t: "Sticky Ctrl", type: mod}
     "&sk LALT": {t: "Sticky Opt", type: mod}
     "&sk LGUI": {t: "Sticky Cmd", type: mod}
     "&sk LSHFT": {t: "Sticky Shift", type: mod}
+    # Mouse's sticky modifiers: also keep Mouse on until a click or another key
+    "&mouse_sticky_ctrl": {t: "Sticky Ctrl", type: mod}
+    "&mouse_sticky_opt": {t: "Sticky Opt", type: mod}
+    "&mouse_sticky_cmd": {t: "Sticky Cmd", type: mod}
+    "&mouse_sticky_shift": {t: "Sticky Shift", type: mod}
     "&lock_on LAYER_FunctionLock LOCK_PURPLE": {t: "Lock", s: "Fn", type: layer}
     "&mo LAYER_FunctionHold": {t: "Fn", type: layer}
     "&lock_on LAYER_MouseLock LOCK_BLUE": {t: "Lock", s: "Mouse", type: layer}
@@ -71,6 +77,9 @@ parse_config:
     "&symb_dotdot_v1_TKZ": ".."
     "&mkp LCLK": {t: "L click", type: mouse}
     "&mkp RCLK": {t: "R click", type: mouse}
+    # Mouse's clicks: also end the sticky modifiers and Mouse's lock
+    "&mouse_click_left": {t: "L click", type: mouse}
+    "&mouse_click_right": {t: "R click", type: mouse}
     # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mkp MCLK": {t: "M click", type: mouse}
     # UNUSED (to remove after testing): no key in the keymap has this binding
