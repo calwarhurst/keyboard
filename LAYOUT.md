@@ -20,7 +20,7 @@ What the Go60 layout is, where it came from, and why each change was made. Updat
 | Media | Hold Tab (right lower-row inner key) | On the left hand: media keys, Bluetooth, lighting, layer switching, reset and bootloader |
 | Gaming | Nothing for now (the toggle was removed, 37); the right outer thumb returns to Base | Left half only, for playing with a mouse in the right hand |
 
-Prose (Base without home-row mods, and Space capitalizes sentences: see Techniques, Getreuer's keymap features), Autoshift (hold a key for its shifted character) and Gaming are still in the keymap, but nothing switches to them since their Media keys and the Gaming combo were removed (37). They're kept on purpose, for later.
+Prose (Base without home-row mods, and Space capitalizes sentences: see Techniques, Getreuer's keymap features) and Gaming are still in the keymap, but nothing switches to them since their Media keys and the Gaming combo were removed (37). They're kept on purpose, for later. Autoshift was removed (78).
 
 Hidden layers: MouseSlow, MouseFast and MouseWarp only change the touchpad speed, and ten all-transparent flag layers (`*Hold`, `*Lock`) make the layer lock work. They have no keys of their own.
 
@@ -46,7 +46,7 @@ Lock is the left outer home-row key, tapped while holding SymbolL, SymbolR, Num,
 
 **Primary thumb keys:** on each hand, the three outer keys of the thumb row are the primary thumb keys, because they are the easiest for me to reach: the outer thumb, the middle thumb, and the lower-row inner key next to them (left: under B's column; right: under M, Tab on Base). The inner thumb keys are left empty for now (see Principle 2). A layer whose lower-row inner key is free and whose inner thumb is used has its thumb keys shifted one key outward onto the primary three.
 
-**Layer lock:** while holding SymbolL, SymbolR, Num, Mouse, Function or Nav, tap the left outer home-row key to keep the layer on. The whole board lights up (dim red) while a layer is locked. Tap the key again to unlock, which turns the lights off.
+**Layer lock:** while holding SymbolL, SymbolR, Num, Mouse, Function or Nav, tap the left outer home-row key to keep the layer on. The whole board lights up while a layer is locked, in the layer's own colour (see Firmware settings). Tap the key again to unlock, which turns the lights off.
 
 ### Base
 
@@ -131,8 +131,10 @@ Hold Esc (left lower-row inner key). A start: arrows only, for now.
 
 ```
 left home row:   Ctrl Opt Cmd Shift   (A S D F)
-right home row:  ←  ↓  ↑  →           (H J K L, as in Vim)
+right home row:  ←  ↓  ↑  →  R click  (H J K L, as in Vim; right click on ;)
 ```
+
+The right click on ; opens the context menu. macOS has no context-menu key, so it's a mouse right click: the menu opens at the mouse pointer, not at the text cursor. On NixOS or Windows the Menu key (`K_APPLICATION`) would open it at the text cursor instead.
 
 - Modifiers are plain ones, held like Num's (Shift + arrows selects, Opt + arrows moves by word, Cmd + arrows to line or document ends).
 - Lock on the left outer home-row key, as on the other held layers.
@@ -157,11 +159,11 @@ Drawn in `keymap-drawer/combos.svg`.
 
 ### Drawing colours
 
-Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on SymbolL) and every non-number key of the numpad on Num (− + × ÷ = .). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base, Prose and Autoshift (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Media thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. Red: the thumb key held to reach the layer, drawn as a transparent ▽ on every layer (Symbol, Num, Function, Nav, Mouse, Media). On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. The small word on a key's bottom edge is always what holding the key does: a layer (Symbol, Num, Function, Nav, Mouse, Media) or a modifier (Ctrl, Opt, Cmd, Shift, Hyper). The small word on the top edge is what Shift does (or, on a Lock key, the layer it locks). Any other explanation sits on the key itself (Sticky Ctrl, Scroll ↑, Slow speed, Light on/off), or is left out where the icon says it (dictation's microphone). Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
+Gray: unmapped. Yellow: numbers. Green: arithmetic (- + * / on SymbolL) and every non-number key of the numpad on Num (− + × ÷ = .). Lavender: F-keys. Mint: navigation. Orange: editing (⌘Z/X/C/V). Pink: the text keys Space, Enter, Tab and Backspace, and every mapped thumb key on Base, the lower-row inner keys included (so the Launcher and Esc are pink there too). Bright orange: symbols on Base and Prose (= - \\ ; ' , . /). Blue: modifiers and Hyper. Salmon: keys whose only job is reaching or switching a layer (the Launcher/Media thumb, locks, layer switches). Teal: media, brightness and backlight. Tan: Bluetooth, output, reset, bootloader. Lime: mouse. Red: the thumb key held to reach the layer, drawn as a transparent ▽ on every layer (Symbol, Num, Function, Nav, Mouse, Media). On the Symbol layer, after Getreuer's drawing: pink comparisons (! < > =), green arithmetic, gold brackets, blue , and .; other symbols and letters are white. The small word on a key's bottom edge is always what holding the key does: a layer (Symbol, Num, Function, Nav, Mouse, Media) or a modifier (Ctrl, Opt, Cmd, Shift, Hyper). The small word on the top edge is what Shift does (or, on a Lock key, the layer it locks). Any other explanation sits on the key itself (Sticky Ctrl, Scroll ↑, Slow speed, Light on/off), or is left out where the icon says it (dictation's microphone). Keys are drawn as keycaps with a darker rim, like the keyboard-layout-editor drawings in Getreuer and Miryoku.
 
 ### Firmware settings
 
-- Backlight: solid red, full saturation, minimum brightness (2%), off at power-on. It's only used as the layer lock indicator: locking a layer turns it on, unlocking (or Media's Base key) turns it off. There are no other lighting keys. A lighting state saved on the keyboard can bring it back on at power-on (for example after switching off with a layer locked); lock and unlock any layer to clear it.
+- Backlight: full saturation, minimum brightness (2%), off at power-on. It's only used as the layer lock indicator, in a colour per layer: SymbolL red, SymbolR orange, Num yellow, Nav green, Mouse blue, Function purple (`LOCK_*` in the keymap). Locking a layer turns it on in that colour, unlocking (or Media's Base key) turns it off. There are no other lighting keys. A lighting state saved on the keyboard can bring it back on at power-on (for example after switching off with a layer locked); lock and unlock any layer to clear it.
 - Per-key lighting: the Go60's firmware (MoErgo's ZMK) can only light the whole board, so the lock indicator lights everything. **Change this** when per-key or per-layer lighting becomes available in the firmware, or on a different board that supports it: light only the inner index home keys (G and H) while a layer is locked.
 - ZMK Studio and KeyPeek's live layer overlay are enabled on the left half.
 
@@ -195,7 +197,7 @@ Checked against Getreuer's [Home row mods are hard to use](https://getreuer.info
 | ❌ | Comma-Media: comma then a letter capitalises it, double comma is Caps Word, hold comma is Caps Lock | [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Not here | |
 | ⏸️ | A gaming layer without HRMs, since HRMs add input lag | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Gaming exists | You removed its toggle for now and asked to keep the layer for later (37) |
 | ⏸️ | Prose layer: Base without HRMs | TailorKey | Exists | Same as Gaming (37) |
-| ⏸️ | Auto Shift (hold a key for its shifted character) instead of Shift | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | The Autoshift layer exists | Same as Gaming (37) |
+| 🚫 | Auto Shift (hold a key for its shifted character) instead of Shift | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Removed | Nothing switched to the layer, so you had it removed (78) |
 | 🟡 | Mods in the same positions on every layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html) | Num, Mouse and SymbolR have them on the left home row and Media and SymbolL on the right home row, in Base's order; Function shows Num's through | You asked for Mouse's to match Base, then moved them to the left hand (46, 47), and asked for them on Num (53) |
 | 🟡 | One-shot (Callum-style) mods on a layer | [Getreuer](https://getreuer.info/posts/keyboards/hrms-are-hard/index.html), [Hands Down](https://sites.google.com/alanreiser.com/handsdown) | Only Mouse's sticky Ctrl Opt Cmd Shift on the left home row | You asked for their Base positions, then the left hand (46, 47) |
 | 🚫 | One-shot Hyper and Meh (tap, then the letter) | TailorKey | Gone; Hyper is held on V | You asked for tap-then-letter Hyper on the right inner thumb (1), then moved Hyper to a hold on Esc and emptied that thumb (35), then removed the M + Tab one-shot Hyper because Hyper was already on a thumb and the one-shot Meh because you don't use it (36), then moved Hyper's hold to V (54) |
@@ -333,6 +335,9 @@ In order. PR numbers are in this repo.
 74. **Backlight keys removed (#9).** Media's backlight on/off, − and + keys went: they aren't needed for touch typing. The backlight is off at power-on, so it stays off, unless a lighting state saved on the keyboard turns it on (then reset the keyboard's settings).
 75. **Caps Word instead of Caps Lock (#9).** Backspace + Space now turns on Caps Word (ZMK's `&caps_word`): letters are capitals until a key that isn't a letter, digit, _, Backspace or Delete, such as Space or -. That covers constants like MAX_SIZE without having to switch Caps Lock off again. There's no Caps Lock key any more.
 76. **Layer lock lights (#9).** Locking a layer turns the whole board's lights on and unlocking turns them off (`lock_on` / `lock_off` macros: the lock toggle plus RGB on or off; Media's Base key turns them off too). You wanted only the inner index home keys (G and H) lit, but the Go60's firmware can only light the whole board; the Firmware settings section notes to change it if per-key lighting becomes possible.
+77. **A colour per locked layer (#9).** The lock lights now show which layer is locked: SymbolL red, SymbolR orange, Num yellow, Nav green, Mouse blue, Function purple, all at the lowest brightness. The lock key passes the colour to `lock_on`.
+78. **Autoshift removed (#9).** Nothing switched to the Autoshift layer since 37, so the layer, its three helper behaviours and its drawing labels went, and the layers after it moved down one number. Prose and Gaming stay for later.
+79. **Right click on Nav (#9).** A context-menu key went on Nav's ; (right pinky home), next to the arrows. macOS has no context-menu key, so it's a mouse right click, which opens the menu at the mouse pointer.
 
 ## Open questions
 

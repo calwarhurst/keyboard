@@ -122,67 +122,6 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: Space Aa, h: SymbolL, type: text}
-  Autoshift:
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {type: none}
-  - {t: '=', h: Shift, type: sym}
-  - {t: Q, h: Shift}
-  - {t: W, h: Shift}
-  - {t: E, h: Shift}
-  - {t: R, h: Shift}
-  - {t: T, h: Shift}
-  - {t: Y, h: Shift}
-  - {t: U, h: Shift}
-  - {t: I, h: Shift}
-  - {t: O, h: Shift}
-  - {t: P, h: Shift}
-  - {t: \, h: Shift, type: sym}
-  - {t: '-', h: Shift, type: sym}
-  - {t: A, h: Shift}
-  - {t: S, h: Shift}
-  - {t: D, h: Shift}
-  - {t: F, h: Shift}
-  - {t: G, h: Shift}
-  - {t: H, h: Shift}
-  - {t: J, h: Shift}
-  - {t: K, h: Shift}
-  - {t: L, h: Shift}
-  - {t: ;, h: Shift, type: sym}
-  - {t: '''', h: Shift, type: sym}
-  - {type: none}
-  - {t: Z, h: Shift}
-  - {t: X, h: Shift}
-  - {t: C, h: Shift}
-  - {t: V, h: Shift}
-  - {t: B, h: Shift}
-  - {t: N, h: Shift}
-  - {t: M, h: Shift}
-  - {t: ',', h: Shift, type: sym}
-  - {t: ., h: Shift, type: sym}
-  - {t: /, h: Shift, type: sym}
-  - {type: none}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
-  - {t: ▽, type: trans}
   SymbolL:
   - {type: none}
   - {type: none}
@@ -879,7 +818,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&lock_off 14'
+  - '&lock_off 13'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -940,7 +879,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&lock_off 15'
+  - '&lock_off 14'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1001,7 +940,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&lock_off 16'
+  - '&lock_off 15'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1184,7 +1123,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&lock_off 19'
+  - '&lock_off 18'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1255,7 +1194,7 @@ layers:
   - {t: ↓, type: nav}
   - {t: ↑, type: nav}
   - {t: →, type: nav}
-  - {type: none}
+  - {t: R click, type: mouse}
   - {type: none}
   - {type: none}
   - {type: none}
@@ -1367,7 +1306,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&lock_off 22'
+  - '&lock_off 21'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1550,7 +1489,7 @@ layers:
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
-  - '&lock_off 25'
+  - '&lock_off 24'
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
   - {t: ▽, type: trans}
@@ -1589,4 +1528,4 @@ layers:
 combos:
 - p: [54, 59]
   k: Caps Word
-  l: [HRM_macOS, Autoshift, Prose]
+  l: [HRM_macOS, Prose]
