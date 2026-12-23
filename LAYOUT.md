@@ -241,7 +241,8 @@ Derived from the changes below; new changes should follow them, or update them.
 9. **Comfortable defaults.** Fast actions shouldn't be twitchy: slow scrolling by default, dim red backlight at startup. (2, 10)
 10. **Drawings show what I think, not what the firmware calls it.** Label keys as I conceptualise them (⌘C, not Cmd+C or a clipboard icon), use icons where they're clearer than words (volume, media, brightness, operators), drop clutter (no "KP"), show what Shift does, gray out unmapped keys and colour groups of keys. (24, 26)
 11. **Hold with one hand, reach up with the other.** Inspired by Miryoku, where a layer's thumb key is on the opposite hand from the layer's keys: while a thumb holds a layer, avoid tapping keys above the home row on the same hand, because reaching up while that thumb is pressed in strains the hand. Do it only when it can't be avoided. Today Num, Function, Nav and Mouse follow it. Media's left bootloader key breaks it, but it's a rarely used key. Symbol breaks it: it's held by the right thumb and has ^ { } $ on the right top row (see Open questions). (65)
-12. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
+12. **Chords stay flat.** A chord (keys held together, including layer and modifier holds) shouldn't span more than 3 rows, and if it uses more than one finger, those fingers are all on the same row. Counted per hand, with the thumb keys (the thumb row and the lower-row inner key) as one row: a thumb hold plus home-row modifiers plus a home-row key is fine. Broken today: Function (V on the bottom row held together with Num's home-row modifiers, for Cmd + F5 and the like) and Hyper on V together with A, S, D or F (Vicinae has Hyper + A, D, F and S). See Open questions. (67)
+13. **Every change is written down.** This file is updated with each change and its reason, and any outside source goes under External references.
 
 ## Changes from TailorKey, and why
 
@@ -313,9 +314,12 @@ In order. PR numbers are in this repo.
 64. **Gaming: 1–5 back on the number row; no GamingNum (#9).** The GamingNum layer and its pinky hold (left of Z) went, and 1–5 are back on Gaming's number row for now. The drawing shows them without their Shift symbols.
 65. **Principle: hold with one hand, reach up with the other (#9).** Added Principle 11, from Miryoku: a thumb hold shouldn't be combined with taps above the home row on the same hand, if avoidable. Documentation only; Symbol's right top row breaks it and is an open question.
 66. **Function from Num + V; ( ) on 7 and 8; Tab plain (#9).** Function moved from holding Tab to holding V while on Num, with the F-keys on the right hand over Num's numbers (F1 on 1 and so on) and F10–F12 on the pinky column after F9, F6, F3. That follows Principle 11: the left hand holds both keys and the right hand taps. Tab is a plain Tab now. Shift + ( ) moved from Num's 4 and 5 to 7 and 8, because Shift + 4 and 5 broke Cmd + Shift + 4 and 5, the macOS screenshot shortcuts.
+67. **Principle: chords stay flat (#9).** Added Principle 12: chords span at most 3 rows, and the fingers in a multi-finger chord are all on one row. Documentation only; Function on V and Hyper on V break it and are open questions.
 
 ## Open questions
 
+- Make Function follow Principle 12? Holding V (bottom row) for Function together with Num's home-row modifiers puts two fingers on different rows. A home-row key (G, the free inner index key on Num) or a thumb would fix it.
+- Make Hyper follow Principle 12? Hyper is held on V (bottom row), so Hyper + A, S, D or F (Vicinae has a, d, f and s) puts two fingers on different rows. Moving Hyper to a thumb or a home-row key, or moving those Vicinae shortcuts to right-hand letters, would fix it.
 - Change Symbol to follow Principle 11? It's held by the right thumb (Space), but ^ { } $ sit on the right top row, above the home row on the same hand. Options include moving them to the left hand or the right home and bottom rows, or holding Symbol from a left thumb key instead.
 - How should Prose be switched on? Nothing switches to it yet, so its Sentence Case can't be used.
 
