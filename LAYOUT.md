@@ -340,6 +340,7 @@ In order. PR numbers are in this repo.
 78. **Autoshift removed (#9).** Nothing switched to the Autoshift layer since 37, so the layer, its three helper behaviours and its drawing labels went, and the layers after it moved down one number. Prose and Gaming stay for later.
 79. **Right click on Nav (#9).** A context-menu key went on Nav's ; (right pinky home), next to the arrows. macOS has no context-menu key, so it's a mouse right click, which opens the menu at the mouse pointer.
 80. **Nav's right click on the right home thumb (#9).** Moved from ; to the right home thumb (Space on Base), for now.
+81. **Unused code labelled (#9).** Everything in the config that nothing uses is marked `UNUSED (to remove after testing)` (keymap and keymap-drawer config), and Prose and Gaming are marked `UNREACHABLE`. Nothing was removed yet: you're testing the build first.
 
 ## Open questions
 

@@ -2,6 +2,7 @@
 parse_config:
   # Exact bindings drawn with a custom label
   raw_binding_map:
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&magic LAYER_Media 0": "Media"
     "&thumb_v2_TKZ LAYER_NavHold ESC": {t: "Esc", h: "Nav", type: text}
     "&v_hyper 0 V": {t: "V", h: "Hyper"}
@@ -50,8 +51,11 @@ parse_config:
     "&bt_m_2": {t: "BT 2", s: "clear", type: system}
     "&bt_m_3": {t: "BT 3", s: "clear", type: system}
     "&out_m": {t: "USB/BT", s: "USB", type: system}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&rgb_ug RGB_BRI": {t: "$$kbd_up$$", type: media}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&rgb_ug RGB_BRD": {t: "$$kbd_dn$$", type: media}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&rgb_ug RGB_TOG": {t: "Light on/off", type: media}
     "&dictation": {t: "$$mic$$", type: media}
     "&sys_reset": {t: "Reset", type: system}
@@ -60,16 +64,25 @@ parse_config:
     "&bt_1": {t: "BT 1", type: system}
     "&bt_2": {t: "BT 2", type: system}
     "&bt_3": {t: "BT 3", type: system}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mstr1_v1_TKZ": {t: "Sample macro"}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&symb_dotdot_v1_TKZ": ".."
     "&mkp LCLK": {t: "L click", type: mouse}
     "&mkp RCLK": {t: "R click", type: mouse}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mkp MCLK": {t: "M click", type: mouse}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mkp MB4": {t: "Back", type: mouse}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mkp MB5": {t: "Fwd", type: mouse}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mmv MOVE_UP": {t: "Mouse ↑", type: mouse}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mmv MOVE_DOWN": {t: "Mouse ↓", type: mouse}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mmv MOVE_LEFT": {t: "Mouse ←", type: mouse}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&mmv MOVE_RIGHT": {t: "Mouse →", type: mouse}
     "&msc SCRL_UP": {t: "Scroll ↑", type: mouse}
     "&msc SCRL_DOWN": {t: "Scroll ↓", type: mouse}
@@ -79,6 +92,7 @@ parse_config:
     "&none": {t: "", type: none}
     # Home-row mod on ; : the hold-tap drops the tap key's group, so it is set here
     "&HRM_right_pinky_v1_TKZ RCTRL SEMI": {t: ";", s: ":", h: "Ctrl", type: sym}
+    # UNUSED (to remove after testing): no key in the keymap has this binding
     "&to LAYER_Prose": {t: "Prose", type: layer}
     "&to_base": {t: "Base", type: layer}
     "&caps_word": "Caps Word"
