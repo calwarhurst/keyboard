@@ -15,14 +15,17 @@ let
     kconfig = ../go60/go60.conf;
   } // extra);
 
+  # Sentence Case (&sentence_space) on both halves: the keymap, which uses it, is built into each half, though only the left half runs it
+  sentenceCase = "${inputs.zmk-sentence-case}";
+
   # KeyPeek's live layer overlay: raw HID plus KeyPeek's layer notifier, on the left half only, since it's the half connected to the computer. See https://github.com/srwi/keypeek#zmk
   keypeek = {
     shield = "raw_hid_adapter";
     snippets = [ "studio-rpc-usb-uart" ];
-    extraModules = [ "${inputs.zmk-raw-hid}" "${inputs.zmk-keypeek-layer-notifier}" ];
+    extraModules = [ "${inputs.zmk-raw-hid}" "${inputs.zmk-keypeek-layer-notifier}" sentenceCase ];
   };
 
   left = half "go60_lh" keypeek;
-  right = half "go60_rh" { };
+  right = half "go60_rh" { extraModules = [ sentenceCase ]; };
 in
 firmware.combine_uf2 left right "go60"

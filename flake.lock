@@ -22,7 +22,8 @@
       "inputs": {
         "moergo-zmk": "moergo-zmk",
         "zmk-keypeek-layer-notifier": "zmk-keypeek-layer-notifier",
-        "zmk-raw-hid": "zmk-raw-hid"
+        "zmk-raw-hid": "zmk-raw-hid",
+        "zmk-sentence-case": "zmk-sentence-case"
       }
     },
     "zmk-keypeek-layer-notifier": {
@@ -57,6 +58,23 @@
         "shallow": true,
         "type": "git",
         "url": "https://github.com/zzeneg/zmk-raw-hid"
+      }
+    },
+    "zmk-sentence-case": {
+      "flake": false,
+      "locked": {
+        "lastModified": 1792751829,
+        "narHash": "sha256-OOQyAKDBFWXBZLLq3nfOx4BgEpcabk7BwNYMfes6bLU=",
+        "ref": "refs/heads/main",
+        "rev": "f9700973b37f2f5d414afc92fb165ad02b0f29b6",
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/rafaelromao/zmk-sentence-case"
+      },
+      "original": {
+        "shallow": true,
+        "type": "git",
+        "url": "https://github.com/rafaelromao/zmk-sentence-case"
       }
     }
   },
